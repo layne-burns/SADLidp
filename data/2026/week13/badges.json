@@ -1,6 +1,6 @@
 {
  "badges": {
-  "6528|UPGRADE|12713": {"action":"add_drop","active":true,"badge":"UPGRADE","drop":"12713","first_p":0.603,"first_seen":"2026-12-03T09:21:38-05:00","last_seen":"2026-12-03T09:21:38-05:00","lock_at":"2026-12-06T13:00:00-05:00","mu_over":6.802,"mu_w":8.661,"over":"12713","p":0.603,"reference":false,"sigma_out":5.0,"slot":"K","swing_over":4.66,"swing_w":5.24,"w":"6528","why":[]}
+  "6528|UPGRADE|12713": {"action":"add","active":true,"badge":"UPGRADE","drop":null,"first_p":0.603,"first_seen":"2026-12-03T09:21:38-05:00","last_seen":"2026-12-03T12:16:13-05:00","lock_at":"2026-12-06T13:00:00-05:00","mu_over":6.802,"mu_w":8.662,"over":"12713","p":0.603,"reference":false,"sigma_out":5.0,"slot":"K","swing_over":4.66,"swing_w":5.24,"w":"6528","why":[]}
  },
  "schema_version": 1
 }

@@ -1,4 +1,6 @@
 {
- "badges": {},
+ "badges": {
+  "GB|UPGRADE|KC": {"action":"add_drop","active":true,"badge":"UPGRADE","drop":"KC","first_p":0.608,"first_seen":"2026-12-03T12:16:13-05:00","last_seen":"2026-12-03T12:16:13-05:00","lock_at":"2026-12-03T20:15:00-05:00","mu_over":6.062,"mu_w":8.3,"over":"KC","p":0.608,"reference":false,"sigma_out":5.7,"slot":"DEF","swing_over":null,"swing_w":null,"w":"GB","why":[]}
+ },
  "schema_version": 1
 }

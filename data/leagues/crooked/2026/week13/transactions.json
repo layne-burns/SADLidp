@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T09:21:38-05:00",
+ "fetched_at": "2026-12-03T12:16:13-05:00",
  "leg": 13,
  "schema_version": 1,
  "transactions": [
@@ -179,6 +179,70 @@
    "status": "complete",
    "status_updated": 1796223523654,
    "transaction_id": "1433869019944869888",
+   "type": "free_agent"
+  },
+  {
+   "adds": null,
+   "bid": null,
+   "created": 1796316264996,
+   "drops": {
+    "4017": 5
+   },
+   "leg": 13,
+   "roster_ids": [
+    5
+   ],
+   "status": "complete",
+   "status_updated": 1796316264996,
+   "transaction_id": "1434258005326565376",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "8135": 5
+   },
+   "bid": null,
+   "created": 1796316364694,
+   "drops": null,
+   "leg": 13,
+   "roster_ids": [
+    5
+   ],
+   "status": "complete",
+   "status_updated": 1796316364694,
+   "transaction_id": "1434258423490289664",
+   "type": "free_agent"
+  },
+  {
+   "adds": null,
+   "bid": null,
+   "created": 1796316372613,
+   "drops": {
+    "11647": 5
+   },
+   "leg": 13,
+   "roster_ids": [
+    5
+   ],
+   "status": "complete",
+   "status_updated": 1796316372613,
+   "transaction_id": "1434258456700805120",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "4943": 5
+   },
+   "bid": null,
+   "created": 1796316504202,
+   "drops": null,
+   "leg": 13,
+   "roster_ids": [
+    5
+   ],
+   "status": "complete",
+   "status_updated": 1796316504202,
+   "transaction_id": "1434259008625065984",
    "type": "free_agent"
   }
  ]

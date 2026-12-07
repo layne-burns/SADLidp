@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T15:26:11-05:00",
+ "fetched_at": "2026-12-06T21:31:38-05:00",
  "leg": 13,
  "schema_version": 1,
  "transactions": [
@@ -229,6 +229,24 @@
    "status": "complete",
    "status_updated": 1796431416247,
    "transaction_id": "1434740984675041280",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "11435": 8
+   },
+   "bid": null,
+   "created": 1796524609583,
+   "drops": {
+    "13264": 8
+   },
+   "leg": 13,
+   "roster_ids": [
+    8
+   ],
+   "status": "complete",
+   "status_updated": 1796524609583,
+   "transaction_id": "1435131865861230592",
    "type": "free_agent"
   }
  ]

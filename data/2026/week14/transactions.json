@@ -1,6 +1,43 @@
 {
- "fetched_at": "2026-12-09T00:40:26-05:00",
+ "fetched_at": "2026-12-12T00:15:41-05:00",
  "leg": 14,
  "schema_version": 1,
- "transactions": []
+ "transactions": [
+  {
+   "adds": {
+    "8110": 8
+   },
+   "bid": 6,
+   "created": 1796828195229,
+   "drops": {
+    "11630": 8
+   },
+   "leg": 14,
+   "roster_ids": [
+    8
+   ],
+   "status": "complete",
+   "status_updated": 1796887564754,
+   "transaction_id": "1436405196346380288",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "11643": 5
+   },
+   "bid": null,
+   "created": 1797006321117,
+   "drops": {
+    "13348": 5
+   },
+   "leg": 14,
+   "roster_ids": [
+    5
+   ],
+   "status": "complete",
+   "status_updated": 1797006321117,
+   "transaction_id": "1437152310475104256",
+   "type": "free_agent"
+  }
+ ]
 }

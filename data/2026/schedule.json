@@ -1760,7 +1760,7 @@
    "game_id": "2026_14_NO_CAR",
    "home": "CAR",
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "spread_line": 5.5,
+   "spread_line": 6.0,
    "total_line": 45.5,
    "week": 14
   },
@@ -1770,7 +1770,7 @@
    "home": "CIN",
    "kickoff": "2026-12-13T13:00:00-05:00",
    "spread_line": -2.5,
-   "total_line": 48.5,
+   "total_line": 49.5,
    "week": 14
   },
   {
@@ -1778,8 +1778,8 @@
    "game_id": "2026_14_ATL_CLE",
    "home": "CLE",
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "spread_line": 3.0,
-   "total_line": 35.5,
+   "spread_line": 3.5,
+   "total_line": 37.5,
    "week": 14
   },
   {
@@ -1787,7 +1787,7 @@
    "game_id": "2026_14_TEN_DET",
    "home": "DET",
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "spread_line": 10.0,
+   "spread_line": 9.5,
    "total_line": 53.5,
    "week": 14
   },
@@ -1796,8 +1796,8 @@
    "game_id": "2026_14_CHI_MIA",
    "home": "MIA",
    "kickoff": "2026-12-13T13:00:00-05:00",
-   "spread_line": -15.5,
-   "total_line": 40.5,
+   "spread_line": -16.5,
+   "total_line": 39.5,
    "week": 14
   },
   {
@@ -1806,7 +1806,7 @@
    "home": "NYJ",
    "kickoff": "2026-12-13T13:00:00-05:00",
    "spread_line": -3.0,
-   "total_line": 42.5,
+   "total_line": 43.5,
    "week": 14
   },
   {
@@ -1815,7 +1815,7 @@
    "home": "PHI",
    "kickoff": "2026-12-13T13:00:00-05:00",
    "spread_line": 3.0,
-   "total_line": 42.5,
+   "total_line": 41.5,
    "week": 14
   },
   {
@@ -1824,7 +1824,7 @@
    "home": "WAS",
    "kickoff": "2026-12-13T13:00:00-05:00",
    "spread_line": -3.0,
-   "total_line": 45.5,
+   "total_line": 44.5,
    "week": 14
   },
   {
@@ -1850,7 +1850,7 @@
    "game_id": "2026_14_LA_SF",
    "home": "SF",
    "kickoff": "2026-12-13T16:25:00-05:00",
-   "spread_line": 5.5,
+   "spread_line": 4.5,
    "total_line": 46.5,
    "week": 14
   },
@@ -1860,7 +1860,7 @@
    "home": "GB",
    "kickoff": "2026-12-13T20:20:00-05:00",
    "spread_line": -2.5,
-   "total_line": 50.5,
+   "total_line": 51.5,
    "week": 14
   },
   {
@@ -1869,7 +1869,7 @@
    "home": "JAX",
    "kickoff": "2026-12-14T20:15:00-05:00",
    "spread_line": 6.5,
-   "total_line": 38.5,
+   "total_line": 37.5,
    "week": 14
   },
   {
@@ -1877,8 +1877,8 @@
    "game_id": "2026_15_SF_LAC",
    "home": "LAC",
    "kickoff": "2026-12-17T20:15:00-05:00",
-   "spread_line": -13.5,
-   "total_line": 46.5,
+   "spread_line": -12.5,
+   "total_line": 47.5,
    "week": 15
   },
   {
@@ -1886,8 +1886,8 @@
    "game_id": "2026_15_SEA_PHI",
    "home": "PHI",
    "kickoff": "2026-12-19T17:00:00-05:00",
-   "spread_line": -7.5,
-   "total_line": 40.5,
+   "spread_line": -8.5,
+   "total_line": 38.5,
    "week": 15
   },
   {
@@ -1895,8 +1895,8 @@
    "game_id": "2026_15_CHI_BUF",
    "home": "BUF",
    "kickoff": "2026-12-19T20:20:00-05:00",
-   "spread_line": 1.5,
-   "total_line": 52.5,
+   "spread_line": 2.5,
+   "total_line": 51.5,
    "week": 15
   },
   {
@@ -1904,8 +1904,8 @@
    "game_id": "2026_15_CIN_CAR",
    "home": "CAR",
    "kickoff": "2026-12-20T13:00:00-05:00",
-   "spread_line": -3.5,
-   "total_line": 50.5,
+   "spread_line": -3.0,
+   "total_line": 52.5,
    "week": 15
   },
   {
@@ -1913,8 +1913,8 @@
    "game_id": "2026_15_MIA_GB",
    "home": "GB",
    "kickoff": "2026-12-20T13:00:00-05:00",
-   "spread_line": 14.5,
-   "total_line": 42.5,
+   "spread_line": 13.5,
+   "total_line": 41.5,
    "week": 15
   },
   {
@@ -1931,8 +1931,8 @@
    "game_id": "2026_15_CLE_NYG",
    "home": "NYG",
    "kickoff": "2026-12-20T13:00:00-05:00",
-   "spread_line": 3.0,
-   "total_line": 40.5,
+   "spread_line": 2.5,
+   "total_line": 38.5,
    "week": 15
   },
   {
@@ -1940,7 +1940,7 @@
    "game_id": "2026_15_BAL_PIT",
    "home": "PIT",
    "kickoff": "2026-12-20T13:00:00-05:00",
-   "spread_line": 2.5,
+   "spread_line": 3.0,
    "total_line": 40.5,
    "week": 15
   },
@@ -1949,8 +1949,8 @@
    "game_id": "2026_15_NO_TB",
    "home": "TB",
    "kickoff": "2026-12-20T13:00:00-05:00",
-   "spread_line": 6.0,
-   "total_line": 42.5,
+   "spread_line": 6.5,
+   "total_line": 44.5,
    "week": 15
   },
   {
@@ -1958,7 +1958,7 @@
    "game_id": "2026_15_IND_TEN",
    "home": "TEN",
    "kickoff": "2026-12-20T13:00:00-05:00",
-   "spread_line": 2.5,
+   "spread_line": 1.5,
    "total_line": 46.5,
    "week": 15
   },
@@ -1967,8 +1967,8 @@
    "game_id": "2026_15_ATL_WAS",
    "home": "WAS",
    "kickoff": "2026-12-20T13:00:00-05:00",
-   "spread_line": 5.5,
-   "total_line": 42.5,
+   "spread_line": 6.0,
+   "total_line": 40.5,
    "week": 15
   },
   {
@@ -1985,7 +1985,7 @@
    "game_id": "2026_15_DAL_LA",
    "home": "LAR",
    "kickoff": "2026-12-20T16:25:00-05:00",
-   "spread_line": 6.5,
+   "spread_line": 6.0,
    "total_line": 51.5,
    "week": 15
   },
@@ -1994,8 +1994,8 @@
    "game_id": "2026_15_DEN_LV",
    "home": "LV",
    "kickoff": "2026-12-20T16:25:00-05:00",
-   "spread_line": -4.5,
-   "total_line": 43.5,
+   "spread_line": -5.5,
+   "total_line": 44.5,
    "week": 15
   },
   {
@@ -2003,8 +2003,8 @@
    "game_id": "2026_15_DET_MIN",
    "home": "MIN",
    "kickoff": "2026-12-20T20:20:00-05:00",
-   "spread_line": 2.5,
-   "total_line": 45.5,
+   "spread_line": 3.0,
+   "total_line": 46.5,
    "week": 15
   },
   {
@@ -2012,8 +2012,8 @@
    "game_id": "2026_15_NE_KC",
    "home": "KC",
    "kickoff": "2026-12-21T20:15:00-05:00",
-   "spread_line": 8.5,
-   "total_line": 41.5,
+   "spread_line": 10.5,
+   "total_line": 39.5,
    "week": 15
   },
   {

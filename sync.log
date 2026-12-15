@@ -1,0 +1,6 @@
+sync: season 2026, target week 15, forced
+backfill: rotoballer_k week 1: not_yet_published (no week-1 article in the feed's first 3 pages); retried next sync
+backfill: rotoballer_k week 2: not_yet_published (no week-2 article in the feed's first 3 pages); retried next sync
+warning: fp_ecr: week 15 not posted yet (DL: DL list shows week 15, 0 players; LB: LB list shows week 15, 0 players; DB: DB list shows week 15, 0 players)
+sync: synced (synced); season 2026, week 15
+sync: league crooked: rendered

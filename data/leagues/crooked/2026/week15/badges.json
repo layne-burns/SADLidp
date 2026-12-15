@@ -1,0 +1,6 @@
+{
+ "badges": {
+  "5119|START|11539": {"action":"swap","active":true,"badge":"START","drop":"11539","first_p":0.608,"first_seen":"2026-12-15T10:02:47-05:00","last_seen":"2026-12-15T10:02:47-05:00","lock_at":"2026-12-20T16:05:00-05:00","mu_over":8.623,"mu_w":10.799,"over":"11539","p":0.608,"reference":false,"sigma_out":5.0,"slot":"K","swing_over":4.97,"swing_w":5.93,"w":"5119","why":[]}
+ },
+ "schema_version": 1
+}

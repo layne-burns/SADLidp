@@ -1,0 +1,615 @@
+{
+ "fetched_at": "2026-12-03T09:21:38-05:00",
+ "leg": 9,
+ "schema_version": 1,
+ "transactions": [
+  {
+   "adds": {
+    "13294": 4
+   },
+   "bid": 100,
+   "created": 1793784498366,
+   "drops": {
+    "4147": 4
+   },
+   "leg": 9,
+   "roster_ids": [
+    4
+   ],
+   "status": "complete",
+   "status_updated": 1793949947819,
+   "transaction_id": "1423639006419177472",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "9758": 9
+   },
+   "bid": 0,
+   "created": 1793798807125,
+   "drops": {
+    "11563": 9
+   },
+   "leg": 9,
+   "roster_ids": [
+    9
+   ],
+   "status": "complete",
+   "status_updated": 1793802962045,
+   "transaction_id": "1423699021704257536",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "2020": 3
+   },
+   "bid": null,
+   "created": 1793817456256,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    3
+   ],
+   "status": "complete",
+   "status_updated": 1793817456256,
+   "transaction_id": "1423777241829068800",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "13294": 10
+   },
+   "bid": 77,
+   "created": 1793833008317,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    10
+   ],
+   "status": "failed",
+   "status_updated": 1793949947819,
+   "transaction_id": "1423842471900684288",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "DET": 8
+   },
+   "bid": null,
+   "created": 1793839421999,
+   "drops": {
+    "ATL": 8
+   },
+   "leg": 9,
+   "roster_ids": [
+    8
+   ],
+   "status": "complete",
+   "status_updated": 1793839421999,
+   "transaction_id": "1423869372832772096",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "4037": 11
+   },
+   "bid": null,
+   "created": 1793897476268,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    11
+   ],
+   "status": "complete",
+   "status_updated": 1793897476268,
+   "transaction_id": "1424112870089670656",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "3286": 7
+   },
+   "bid": null,
+   "created": 1793904923426,
+   "drops": {
+    "5849": 7
+   },
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "complete",
+   "status_updated": 1793904923426,
+   "transaction_id": "1424144105734225920",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "5189": 7
+   },
+   "bid": null,
+   "created": 1793904999236,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "complete",
+   "status_updated": 1793904999236,
+   "transaction_id": "1424144423700180992",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "11557": 2
+   },
+   "bid": null,
+   "created": 1793922339176,
+   "drops": {
+    "4943": 2
+   },
+   "leg": 9,
+   "roster_ids": [
+    2
+   ],
+   "status": "complete",
+   "status_updated": 1793922339176,
+   "transaction_id": "1424217152684064768",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "11539": 7
+   },
+   "bid": null,
+   "created": 1793929732739,
+   "drops": {
+    "5189": 7
+   },
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "complete",
+   "status_updated": 1793929732739,
+   "transaction_id": "1424248163530805248",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "8119": 3
+   },
+   "bid": null,
+   "created": 1793982051764,
+   "drops": {
+    "9486": 3
+   },
+   "leg": 9,
+   "roster_ids": [
+    3
+   ],
+   "status": "complete",
+   "status_updated": 1793982051764,
+   "transaction_id": "1424467605430792192",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "4177": 8
+   },
+   "bid": null,
+   "created": 1794065775947,
+   "drops": {
+    "12497": 8
+   },
+   "leg": 9,
+   "roster_ids": [
+    8
+   ],
+   "status": "complete",
+   "status_updated": 1794065775947,
+   "transaction_id": "1424818770102296576",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "11579": 4
+   },
+   "bid": null,
+   "created": 1794086728163,
+   "drops": {
+    "9757": 4
+   },
+   "leg": 9,
+   "roster_ids": [
+    4
+   ],
+   "status": "complete",
+   "status_updated": 1794086728163,
+   "transaction_id": "1424906650069880832",
+   "type": "free_agent"
+  },
+  {
+   "adds": null,
+   "bid": null,
+   "created": 1794246172676,
+   "drops": {
+    "11565": 4
+   },
+   "leg": 9,
+   "roster_ids": [
+    4
+   ],
+   "status": "complete",
+   "status_updated": 1794246172676,
+   "transaction_id": "1425575408828424192",
+   "type": "free_agent"
+  },
+  {
+   "adds": null,
+   "bid": null,
+   "created": 1794246180571,
+   "drops": {
+    "8142": 4
+   },
+   "leg": 9,
+   "roster_ids": [
+    4
+   ],
+   "status": "complete",
+   "status_updated": 1794246180571,
+   "transaction_id": "1425575441942560768",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "11630": 4
+   },
+   "bid": null,
+   "created": 1794246194796,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    4
+   ],
+   "status": "complete",
+   "status_updated": 1794246194796,
+   "transaction_id": "1425575501606424576",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "6039": 4
+   },
+   "bid": null,
+   "created": 1794246303828,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    4
+   ],
+   "status": "complete",
+   "status_updated": 1794246303828,
+   "transaction_id": "1425575958915584000",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "11786": 6
+   },
+   "bid": 3,
+   "created": 1794283246854,
+   "drops": {
+    "2747": 6
+   },
+   "leg": 9,
+   "roster_ids": [
+    6
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1425730909197320192",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "8116": 11
+   },
+   "bid": 56,
+   "created": 1794312398963,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    11
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1425853182008889344",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "12491": 11
+   },
+   "bid": 88,
+   "created": 1794314716606,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    11
+   ],
+   "status": "failed",
+   "status_updated": 1794384934350,
+   "transaction_id": "1425862902908194816",
+   "type": "waiver"
+  },
+  {
+   "adds": null,
+   "bid": null,
+   "created": 1794337453391,
+   "drops": {
+    "10232": 7
+   },
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "complete",
+   "status_updated": 1794337453391,
+   "transaction_id": "1425958267892289536",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "GB": 7
+   },
+   "bid": 6,
+   "created": 1794354892825,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "failed",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426031414180089856",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "BAL": 7
+   },
+   "bid": 0,
+   "created": 1794354978454,
+   "drops": {
+    "DEN": 7
+   },
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426031773334142989",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "12491": 7
+   },
+   "bid": 82,
+   "created": 1794355049071,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "failed",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426032069519093760",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "GB": 12
+   },
+   "bid": 37,
+   "created": 1794356891204,
+   "drops": {
+    "NO": 12
+   },
+   "leg": 9,
+   "roster_ids": [
+    12
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426039795993280512",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "BAL": 12
+   },
+   "bid": 27,
+   "created": 1794356918754,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    12
+   ],
+   "status": "failed",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426039911546363904",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "BUF": 12
+   },
+   "bid": 17,
+   "created": 1794357012173,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    12
+   ],
+   "status": "failed",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426040303369867264",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "7002": 12
+   },
+   "bid": 23,
+   "created": 1794357126647,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    12
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426040783508623360",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "12491": 12
+   },
+   "bid": 170,
+   "created": 1794357250676,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    12
+   ],
+   "status": "failed",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426041303728164864",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "12718": 12
+   },
+   "bid": 171,
+   "created": 1794366285362,
+   "drops": {
+    "13424": 12
+   },
+   "leg": 9,
+   "roster_ids": [
+    12
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426079197947785216",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "3214": 7
+   },
+   "bid": 0,
+   "created": 1794367722331,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "failed",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426085225028411392",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "12491": 4
+   },
+   "bid": 302,
+   "created": 1794367852818,
+   "drops": {
+    "6039": 4
+   },
+   "leg": 9,
+   "roster_ids": [
+    4
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426085772330561536",
+   "type": "waiver"
+  },
+  {
+   "adds": null,
+   "bid": null,
+   "created": 1794368704251,
+   "drops": {
+    "13150": 10
+   },
+   "leg": 9,
+   "roster_ids": [
+    10
+   ],
+   "status": "complete",
+   "status_updated": 1794368704251,
+   "transaction_id": "1426089343503568897",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "12504": 6
+   },
+   "bid": 42,
+   "created": 1794369265825,
+   "drops": {
+    "11435": 6
+   },
+   "leg": 9,
+   "roster_ids": [
+    6
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426091698911473664",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "8116": 6
+   },
+   "bid": 40,
+   "created": 1794369415640,
+   "drops": null,
+   "leg": 9,
+   "roster_ids": [
+    6
+   ],
+   "status": "failed",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426092327285321728",
+   "type": "waiver"
+  },
+  {
+   "adds": {
+    "2505": 7
+   },
+   "bid": 28,
+   "created": 1794372495359,
+   "drops": {
+    "9480": 7
+   },
+   "leg": 9,
+   "roster_ids": [
+    7
+   ],
+   "status": "complete",
+   "status_updated": 1794384934350,
+   "transaction_id": "1426105244563013632",
+   "type": "waiver"
+  }
+ ]
+}

@@ -94,7 +94,7 @@ def test_registry_keeps_the_idp_sources_and_declares_the_kicker_ones():
     assert sync.warn_label("espn_k") == "ESPN kickers" and sync.warn_label("espn_proj") == "ESPN"
     for name in registry.names_for("k"):  # every declared kicker source has its config table
         assert name in CFG["sources"], name
-    assert CFG["accuracy"]["untrusted"][:4] == ["sleeper_k", "espn_k", "fp_k", "rotoballer_k"]
+    assert CFG["accuracy"]["untrusted"][:3] == ["sleeper_k", "espn_k", "fp_k"]  # rotoballer_k passed K1 (2026-12-15)
 
 
 # ---- the Sleeper kicker adapter ----------------------------------------------------------------------------

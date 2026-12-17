@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T00:55:15-05:00",
+ "generated_at": "2026-12-17T14:43:35-05:00",
  "kicker": {
   "one_point_edge": 0.554,
   "sigma_out": 5.0,
-  "swing": 5.19
+  "swing": 5.16
  },
  "last_week": null,
  "league": {
@@ -29,33 +29,33 @@
      "badge": null,
      "breakdown": {
       "est": false,
-      "mu": 8.66,
+      "mu": 10.86,
       "parts": [
        {
         "kind": "projection",
         "late": false,
-        "pts": 8.94,
+        "pts": 11.88,
         "share": 0.6,
         "source": "Sleeper",
         "stats": [
          [
           "pts allowed",
-          14.0,
+          13.5,
           false
          ],
          [
           "sack",
-          2.89,
+          2.87,
           false
          ],
          [
           "INT",
-          0.81,
+          0.8,
           false
          ],
          [
           "FR",
-          0.61,
+          0.6,
           false
          ],
          [
@@ -81,8 +81,8 @@
         "kind": "rank",
         "late": false,
         "list": "DEF",
-        "pts": 8.25,
-        "rank": 6,
+        "pts": 9.33,
+        "rank": 3,
         "share": 0.4,
         "source": "FantasyPros",
         "stats": [],
@@ -96,22 +96,22 @@
      "id": "KC",
      "kickoff": "2026-12-21T20:15:00-05:00",
      "late": false,
-     "max": 8.94,
-     "min": 8.25,
+     "max": 11.88,
+     "min": 9.33,
      "mine": true,
-     "mu": 8.66,
+     "mu": 10.86,
      "n": 2,
      "name": "Kansas City Chiefs",
      "opp": "NE",
      "reserve": false,
      "result": null,
      "role": "starter",
-     "sigma": 0.84,
+     "sigma": 1.09,
      "slot": "DEF",
      "swing": null,
      "taxi": false,
      "team": "KC",
-     "tier": 1,
+     "tier": "above",
      "unavailable": []
     },
     {
@@ -119,23 +119,23 @@
      "badge": null,
      "breakdown": {
       "est": false,
-      "mu": 7.95,
+      "mu": 7.9,
       "parts": [
        {
         "kind": "projection",
         "late": false,
-        "pts": 7.93,
+        "pts": 7.88,
         "share": 0.6,
         "source": "Sleeper",
         "stats": [
          [
           "pts allowed",
-          20.5,
+          20.0,
           false
          ],
          [
           "sack",
-          2.45,
+          2.43,
           false
          ],
          [
@@ -145,12 +145,12 @@
          ],
          [
           "FR",
-          0.56,
+          0.55,
           false
          ],
          [
           "FF",
-          0.78,
+          0.77,
           false
          ],
          [
@@ -171,8 +171,8 @@
         "kind": "rank",
         "late": false,
         "list": "DEF",
-        "pts": 7.99,
-        "rank": 9,
+        "pts": 7.94,
+        "rank": 10,
         "share": 0.4,
         "source": "FantasyPros",
         "stats": [],
@@ -186,10 +186,10 @@
      "id": "MIN",
      "kickoff": "2026-12-20T20:20:00-05:00",
      "late": false,
-     "max": 7.99,
-     "min": 7.93,
+     "max": 7.94,
+     "min": 7.88,
      "mine": true,
-     "mu": 7.95,
+     "mu": 7.9,
      "n": 2,
      "name": "Minnesota Vikings",
      "opp": "DET",
@@ -201,7 +201,7 @@
      "swing": null,
      "taxi": false,
      "team": "MIN",
-     "tier": 1,
+     "tier": "above",
      "unavailable": []
     }
    ],
@@ -224,33 +224,33 @@
      "badge": null,
      "breakdown": {
       "est": true,
-      "mu": 8.54,
+      "mu": 8.32,
       "parts": [
        {
         "kind": "projection",
         "late": false,
-        "pts": 7.99,
+        "pts": 7.94,
         "share": 0.2313,
         "source": "Sleeper",
         "stats": [
          [
           "FG yards",
-          58.11,
+          57.58,
           false
          ],
          [
           "XP",
-          2.59,
+          2.57,
           false
          ],
          [
           "missed FG",
-          0.29,
+          0.28,
           true
          ],
          [
           "missed XP",
-          0.12,
+          0.11,
           false
          ]
         ],
@@ -289,7 +289,7 @@
        {
         "kind": "projection",
         "late": false,
-        "pts": 7.29,
+        "pts": 7.49,
         "share": 0.2316,
         "source": "CBS",
         "stats": [
@@ -300,17 +300,12 @@
          ],
          [
           "XP",
-          1.9,
+          2.0,
           false
          ],
          [
           "missed FG",
           0.2,
-          true
-         ],
-         [
-          "missed XP",
-          0.1,
           true
          ]
         ],
@@ -321,8 +316,8 @@
         "kind": "rank",
         "late": false,
         "list": "K",
-        "pts": 8.99,
-        "rank": 17,
+        "pts": 8.84,
+        "rank": 19,
         "share": 0.1571,
         "source": "FantasyPros",
         "stats": [],
@@ -333,8 +328,8 @@
         "kind": "rank",
         "late": false,
         "list": "K",
-        "pts": 11.35,
-        "rank": 1,
+        "pts": 8.3,
+        "rank": 22,
         "share": 0.079,
         "source": "FantasyData",
         "stats": [],
@@ -345,7 +340,7 @@
         "kind": "rank",
         "late": false,
         "list": "K",
-        "pts": 9.16,
+        "pts": 9.24,
         "rank": 15,
         "share": 0.0783,
         "source": "RotoBaller",
@@ -354,195 +349,33 @@
        }
       ]
      },
-     "ceiling": 12.9,
+     "ceiling": 12.6,
      "flags": [],
-     "floor": 4.2,
+     "floor": 4.0,
      "id": "11539",
      "kickoff": "2026-12-20T20:20:00-05:00",
      "late": false,
-     "max": 11.35,
-     "min": 7.29,
+     "max": 9.24,
+     "min": 7.49,
      "mine": true,
-     "mu": 8.54,
+     "mu": 8.32,
      "n": 6,
      "name": "Jake Bates",
      "opp": "@MIN",
      "reserve": false,
      "result": null,
      "role": "starter",
-     "sigma": 0.99,
+     "sigma": 0.75,
      "slot": "K",
-     "swing": 4.96,
+     "swing": 4.95,
      "taxi": false,
      "team": "DET",
-     "tier": 3,
+     "tier": 2,
      "unavailable": []
     }
    ],
    "starter_locked": false,
-   "suggestions": [
-    {
-     "action": "swap",
-     "badge": "START",
-     "drop": "11539",
-     "others": [],
-     "over": "11539",
-     "p": 0.612,
-     "player": {
-      "also": [],
-      "badge": null,
-      "breakdown": {
-       "est": true,
-       "mu": 10.81,
-       "parts": [
-        {
-         "kind": "projection",
-         "late": false,
-         "pts": 9.12,
-         "share": 0.2313,
-         "source": "Sleeper",
-         "stats": [
-          [
-           "FG yards",
-           68.37,
-           false
-          ],
-          [
-           "XP",
-           2.74,
-           false
-          ],
-          [
-           "missed FG",
-           0.38,
-           true
-          ],
-          [
-           "missed XP",
-           0.08,
-           false
-          ]
-         ],
-         "zero": false
-        },
-        {
-         "kind": "projection",
-         "late": false,
-         "pts": 13.79,
-         "share": 0.2227,
-         "source": "ESPN",
-         "stats": [
-          [
-           "FG yards",
-           118.71,
-           false
-          ],
-          [
-           "XP",
-           2.41,
-           false
-          ],
-          [
-           "missed FG",
-           0.44,
-           false
-          ]
-         ],
-         "zero": false
-        },
-        {
-         "kind": "projection",
-         "late": false,
-         "pts": 10.6,
-         "share": 0.2316,
-         "source": "CBS",
-         "stats": [
-          [
-           "FG yards",
-           83.98,
-           true
-          ],
-          [
-           "XP",
-           2.7,
-           false
-          ],
-          [
-           "missed FG",
-           0.3,
-           true
-          ],
-          [
-           "missed XP",
-           0.2,
-           true
-          ]
-         ],
-         "zero": false
-        },
-        {
-         "censored": false,
-         "kind": "rank",
-         "late": false,
-         "list": "K",
-         "pts": 9.93,
-         "rank": 5,
-         "share": 0.1571,
-         "source": "FantasyPros",
-         "stats": [],
-         "zero": false
-        },
-        {
-         "censored": false,
-         "kind": "rank",
-         "late": false,
-         "list": "K",
-         "pts": 9.2,
-         "rank": 13,
-         "share": 0.079,
-         "source": "FantasyData",
-         "stats": [],
-         "zero": false
-        },
-        {
-         "censored": false,
-         "kind": "rank",
-         "late": false,
-         "list": "K",
-         "pts": 11.35,
-         "rank": 1,
-         "share": 0.0783,
-         "source": "RotoBaller",
-         "stats": [],
-         "zero": false
-        }
-       ]
-      },
-      "ceiling": 16.0,
-      "flags": [],
-      "floor": 5.6,
-      "id": "5119",
-      "kickoff": "2026-12-20T16:05:00-05:00",
-      "late": false,
-      "max": 13.79,
-      "min": 9.12,
-      "mine": false,
-      "mu": 10.81,
-      "n": 6,
-      "name": "Jason Sanders",
-      "opp": "@ARI",
-      "result": null,
-      "sigma": 1.52,
-      "slot": "K",
-      "swing": 5.95,
-      "team": "NYJ",
-      "tier": null,
-      "unavailable": []
-     },
-     "reference": false,
-     "why": []
-    }
-   ]
+   "suggestions": []
   }
  },
  "positions": {
@@ -551,470 +384,62 @@
    "no_projection": 0,
    "played": [],
    "played_hidden": 0,
-   "since_tuesday": null,
-   "tier_count": 5,
+   "since_tuesday": [
+    {
+     "changes": [
+      "claimed by another team"
+     ],
+     "id": "WAS",
+     "mu": 8.13,
+     "mu_tue": 8.104,
+     "name": "Washington Commanders",
+     "rank": 1
+    },
+    {
+     "changes": [
+      "claimed by another team"
+     ],
+     "id": "BAL",
+     "mu": 6.64,
+     "mu_tue": 7.014,
+     "name": "Baltimore Ravens",
+     "rank": 2
+    },
+    {
+     "changes": [
+      "new in the top 5 (Tuesday #7)"
+     ],
+     "id": "ATL",
+     "mu": 5.69,
+     "name": "Atlanta Falcons",
+     "rank": null
+    },
+    {
+     "changes": [
+      "new in the top 5 (Tuesday #8)"
+     ],
+     "id": "ARI",
+     "mu": 5.47,
+     "name": "Arizona Cardinals",
+     "rank": null
+    }
+   ],
+   "tier_count": 3,
    "tiers": [
     {
-     "anchor_mu": 8.1,
+     "anchor_mu": 6.32,
      "players": [
       {
        "also": [],
        "badge": null,
        "breakdown": {
         "est": false,
-        "mu": 8.1,
+        "mu": 6.32,
         "parts": [
          {
           "kind": "projection",
           "late": false,
-          "pts": 8.22,
-          "share": 0.6,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "pts allowed",
-            18.0,
-            false
-           ],
-           [
-            "sack",
-            3.14,
-            false
-           ],
-           [
-            "INT",
-            0.8,
-            false
-           ],
-           [
-            "FR",
-            0.56,
-            false
-           ],
-           [
-            "FF",
-            0.72,
-            false
-           ],
-           [
-            "TD",
-            0.08,
-            false
-           ],
-           [
-            "blocked kick",
-            0.08,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DEF",
-          "pts": 7.93,
-          "rank": 10,
-          "share": 0.4,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": null,
-       "flags": [],
-       "floor": null,
-       "id": "WAS",
-       "kickoff": "2026-12-20T13:00:00-05:00",
-       "late": false,
-       "max": 8.22,
-       "min": 7.93,
-       "mine": false,
-       "mu": 8.1,
-       "n": 2,
-       "name": "Washington Commanders",
-       "opp": "ATL",
-       "result": null,
-       "sigma": 0.82,
-       "slot": "DEF",
-       "swing": null,
-       "team": "WAS",
-       "tier": 1,
-       "unavailable": []
-      }
-     ],
-     "tier": 1
-    },
-    {
-     "anchor_mu": 7.01,
-     "players": [
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": false,
-        "mu": 7.01,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 7.63,
-          "share": 0.6,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "pts allowed",
-            20.75,
-            false
-           ],
-           [
-            "sack",
-            2.34,
-            false
-           ],
-           [
-            "INT",
-            0.73,
-            false
-           ],
-           [
-            "FR",
-            0.52,
-            false
-           ],
-           [
-            "FF",
-            0.73,
-            false
-           ],
-           [
-            "TD",
-            0.16,
-            false
-           ],
-           [
-            "blocked kick",
-            0.05,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DEF",
-          "pts": 6.09,
-          "rank": 16,
-          "share": 0.4,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": null,
-       "flags": [],
-       "floor": null,
-       "id": "BAL",
-       "kickoff": "2026-12-20T13:00:00-05:00",
-       "late": false,
-       "max": 7.63,
-       "min": 6.09,
-       "mine": false,
-       "mu": 7.01,
-       "n": 2,
-       "name": "Baltimore Ravens",
-       "opp": "@PIT",
-       "result": null,
-       "sigma": 0.93,
-       "slot": "DEF",
-       "swing": null,
-       "team": "BAL",
-       "tier": 2,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": false,
-        "mu": 6.13,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 6.55,
-          "share": 0.6,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "pts allowed",
-            22.75,
-            false
-           ],
-           [
-            "sack",
-            2.6,
-            false
-           ],
-           [
-            "INT",
-            0.71,
-            false
-           ],
-           [
-            "FR",
-            0.55,
-            false
-           ],
-           [
-            "FF",
-            0.79,
-            false
-           ],
-           [
-            "TD",
-            0.08,
-            false
-           ],
-           [
-            "blocked kick",
-            0.08,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DEF",
-          "pts": 5.5,
-          "rank": 25,
-          "share": 0.4,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": null,
-       "flags": [],
-       "floor": null,
-       "id": "TEN",
-       "kickoff": "2026-12-20T13:00:00-05:00",
-       "late": false,
-       "max": 6.55,
-       "min": 5.5,
-       "mine": false,
-       "mu": 6.13,
-       "n": 2,
-       "name": "Tennessee Titans",
-       "opp": "IND",
-       "result": null,
-       "sigma": 0.87,
-       "slot": "DEF",
-       "swing": null,
-       "team": "TEN",
-       "tier": 2,
-       "unavailable": []
-      }
-     ],
-     "tier": 2
-    },
-    {
-     "anchor_mu": 6.03,
-     "players": [
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": false,
-        "mu": 6.03,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 5.69,
-          "share": 0.6,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "pts allowed",
-            25.0,
-            false
-           ],
-           [
-            "sack",
-            1.97,
-            false
-           ],
-           [
-            "INT",
-            0.61,
-            false
-           ],
-           [
-            "FR",
-            0.52,
-            false
-           ],
-           [
-            "FF",
-            0.52,
-            false
-           ],
-           [
-            "TD",
-            0.09,
-            false
-           ],
-           [
-            "blocked kick",
-            0.05,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DEF",
-          "pts": 6.55,
-          "rank": 15,
-          "share": 0.4,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": null,
-       "flags": [],
-       "floor": null,
-       "id": "DET",
-       "kickoff": "2026-12-20T20:20:00-05:00",
-       "late": false,
-       "max": 6.55,
-       "min": 5.69,
-       "mine": false,
-       "mu": 6.03,
-       "n": 2,
-       "name": "Detroit Lions",
-       "opp": "@MIN",
-       "result": null,
-       "sigma": 0.85,
-       "slot": "DEF",
-       "swing": null,
-       "team": "DET",
-       "tier": 3,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": false,
-        "mu": 5.69,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 5.97,
-          "share": 0.6,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "pts allowed",
-            22.75,
-            false
-           ],
-           [
-            "sack",
-            2.24,
-            false
-           ],
-           [
-            "INT",
-            0.67,
-            false
-           ],
-           [
-            "FR",
-            0.5,
-            false
-           ],
-           [
-            "FF",
-            0.61,
-            false
-           ],
-           [
-            "TD",
-            0.11,
-            false
-           ],
-           [
-            "blocked kick",
-            0.06,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DEF",
-          "pts": 5.26,
-          "rank": 26,
-          "share": 0.4,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": null,
-       "flags": [],
-       "floor": null,
-       "id": "IND",
-       "kickoff": "2026-12-20T13:00:00-05:00",
-       "late": false,
-       "max": 5.97,
-       "min": 5.26,
-       "mine": false,
-       "mu": 5.69,
-       "n": 2,
-       "name": "Indianapolis Colts",
-       "opp": "@TEN",
-       "result": null,
-       "sigma": 0.84,
-       "slot": "DEF",
-       "swing": null,
-       "team": "IND",
-       "tier": 3,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": false,
-        "mu": 5.64,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 5.5,
+          "pts": 6.64,
           "share": 0.6,
           "source": "Sleeper",
           "stats": [
@@ -1025,27 +450,32 @@
            ],
            [
             "sack",
-            2.31,
+            2.64,
             false
            ],
            [
             "INT",
-            0.59,
+            0.72,
             false
            ],
            [
             "FR",
-            0.47,
+            0.56,
             false
            ],
            [
             "FF",
-            0.59,
+            0.8,
+            false
+           ],
+           [
+            "TD",
+            0.08,
             false
            ],
            [
             "blocked kick",
-            0.06,
+            0.08,
             false
            ]
           ],
@@ -1068,22 +498,22 @@
        "ceiling": null,
        "flags": [],
        "floor": null,
-       "id": "NO",
+       "id": "TEN",
        "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
-       "max": 5.84,
-       "min": 5.5,
+       "max": 6.64,
+       "min": 5.84,
        "mine": false,
-       "mu": 5.64,
+       "mu": 6.32,
        "n": 2,
-       "name": "New Orleans Saints",
-       "opp": "@TB",
+       "name": "Tennessee Titans",
+       "opp": "IND",
        "result": null,
-       "sigma": 0.82,
+       "sigma": 0.85,
        "slot": "DEF",
        "swing": null,
-       "team": "NO",
-       "tier": 3,
+       "team": "TEN",
+       "tier": 1,
        "unavailable": []
       },
       {
@@ -1091,7 +521,181 @@
        "badge": null,
        "breakdown": {
         "est": false,
-        "mu": 5.44,
+        "mu": 6.07,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 6.19,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "pts allowed",
+            23.5,
+            false
+           ],
+           [
+            "sack",
+            2.3,
+            false
+           ],
+           [
+            "INT",
+            0.69,
+            false
+           ],
+           [
+            "FR",
+            0.52,
+            false
+           ],
+           [
+            "FF",
+            0.63,
+            false
+           ],
+           [
+            "TD",
+            0.12,
+            false
+           ],
+           [
+            "blocked kick",
+            0.06,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "DEF",
+          "pts": 5.88,
+          "rank": 21,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": null,
+       "flags": [],
+       "floor": null,
+       "id": "IND",
+       "kickoff": "2026-12-20T13:00:00-05:00",
+       "late": false,
+       "max": 6.19,
+       "min": 5.88,
+       "mine": false,
+       "mu": 6.07,
+       "n": 2,
+       "name": "Indianapolis Colts",
+       "opp": "@TEN",
+       "result": null,
+       "sigma": 0.82,
+       "slot": "DEF",
+       "swing": null,
+       "team": "IND",
+       "tier": 1,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 5.85,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.62,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "pts allowed",
+            24.5,
+            false
+           ],
+           [
+            "sack",
+            1.95,
+            false
+           ],
+           [
+            "INT",
+            0.6,
+            false
+           ],
+           [
+            "FR",
+            0.51,
+            false
+           ],
+           [
+            "FF",
+            0.51,
+            false
+           ],
+           [
+            "TD",
+            0.09,
+            false
+           ],
+           [
+            "blocked kick",
+            0.05,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "DEF",
+          "pts": 6.19,
+          "rank": 16,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": null,
+       "flags": [],
+       "floor": null,
+       "id": "DET",
+       "kickoff": "2026-12-20T20:20:00-05:00",
+       "late": false,
+       "max": 6.19,
+       "min": 5.62,
+       "mine": false,
+       "mu": 5.85,
+       "n": 2,
+       "name": "Detroit Lions",
+       "opp": "@MIN",
+       "result": null,
+       "sigma": 0.83,
+       "slot": "DEF",
+       "swing": null,
+       "team": "DET",
+       "tier": 1,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 5.69,
         "parts": [
          {
           "kind": "projection",
@@ -1143,8 +747,8 @@
           "kind": "rank",
           "late": false,
           "list": "DEF",
-          "pts": 4.88,
-          "rank": 27,
+          "pts": 5.5,
+          "rank": 25,
           "share": 0.4,
           "source": "FantasyPros",
           "stats": [],
@@ -1159,18 +763,18 @@
        "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
        "max": 5.82,
-       "min": 4.88,
+       "min": 5.5,
        "mine": false,
-       "mu": 5.44,
+       "mu": 5.69,
        "n": 2,
        "name": "Atlanta Falcons",
        "opp": "@WAS",
        "result": null,
-       "sigma": 0.86,
+       "sigma": 0.82,
        "slot": "DEF",
        "swing": null,
        "team": "ATL",
-       "tier": 3,
+       "tier": 1,
        "unavailable": []
       },
       {
@@ -1178,33 +782,33 @@
        "badge": null,
        "breakdown": {
         "est": false,
-        "mu": 5.4,
+        "mu": 5.47,
         "parts": [
          {
           "kind": "projection",
           "late": false,
-          "pts": 5.95,
+          "pts": 5.88,
           "share": 0.6,
           "source": "Sleeper",
           "stats": [
            [
             "pts allowed",
-            24.0,
+            24.5,
             false
            ],
            [
             "sack",
-            2.51,
+            2.48,
             false
            ],
            [
             "INT",
-            0.59,
+            0.58,
             false
            ],
            [
             "FR",
-            0.52,
+            0.51,
             false
            ],
            [
@@ -1230,8 +834,8 @@
           "kind": "rank",
           "late": false,
           "list": "DEF",
-          "pts": 4.57,
-          "rank": 29,
+          "pts": 4.85,
+          "rank": 27,
           "share": 0.4,
           "source": "FantasyPros",
           "stats": [],
@@ -1245,19 +849,112 @@
        "id": "ARI",
        "kickoff": "2026-12-20T16:05:00-05:00",
        "late": false,
-       "max": 5.95,
-       "min": 4.57,
+       "max": 5.88,
+       "min": 4.85,
        "mine": false,
-       "mu": 5.4,
+       "mu": 5.47,
        "n": 2,
        "name": "Arizona Cardinals",
        "opp": "NYJ",
        "result": null,
-       "sigma": 0.9,
+       "sigma": 0.87,
        "slot": "DEF",
        "swing": null,
        "team": "ARI",
-       "tier": 3,
+       "tier": 1,
+       "unavailable": []
+      }
+     ],
+     "tier": 1
+    },
+    {
+     "anchor_mu": 5.37,
+     "players": [
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 5.37,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.84,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "pts allowed",
+            26.25,
+            false
+           ],
+           [
+            "sack",
+            2.42,
+            false
+           ],
+           [
+            "INT",
+            0.59,
+            false
+           ],
+           [
+            "FR",
+            0.51,
+            false
+           ],
+           [
+            "FF",
+            0.66,
+            false
+           ],
+           [
+            "TD",
+            0.07,
+            false
+           ],
+           [
+            "blocked kick",
+            0.07,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "DEF",
+          "pts": 4.67,
+          "rank": 28,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": null,
+       "flags": [],
+       "floor": null,
+       "id": "LV",
+       "kickoff": "2026-12-20T16:25:00-05:00",
+       "late": false,
+       "max": 5.84,
+       "min": 4.67,
+       "mine": false,
+       "mu": 5.37,
+       "n": 2,
+       "name": "Las Vegas Raiders",
+       "opp": "DEN",
+       "result": null,
+       "sigma": 0.88,
+       "slot": "DEF",
+       "swing": null,
+       "team": "LV",
+       "tier": 2,
        "unavailable": []
       },
       {
@@ -1265,23 +962,23 @@
        "badge": null,
        "breakdown": {
         "est": false,
-        "mu": 5.29,
+        "mu": 5.27,
         "parts": [
          {
           "kind": "projection",
           "late": false,
-          "pts": 4.88,
+          "pts": 4.85,
           "share": 0.6,
           "source": "Sleeper",
           "stats": [
            [
             "pts allowed",
-            24.5,
+            24.0,
             false
            ],
            [
             "sack",
-            1.73,
+            1.71,
             false
            ],
            [
@@ -1296,7 +993,7 @@
            ],
            [
             "FF",
-            0.55,
+            0.54,
             false
            ],
            [
@@ -1313,7 +1010,7 @@
           "late": false,
           "list": "DEF",
           "pts": 5.91,
-          "rank": 21,
+          "rank": 20,
           "share": 0.4,
           "source": "FantasyPros",
           "stats": [],
@@ -1328,9 +1025,9 @@
        "kickoff": "2026-12-21T20:15:00-05:00",
        "late": false,
        "max": 5.91,
-       "min": 4.88,
+       "min": 4.85,
        "mine": false,
-       "mu": 5.29,
+       "mu": 5.27,
        "n": 2,
        "name": "New England Patriots",
        "opp": "@KC",
@@ -1339,21 +1036,15 @@
        "slot": "DEF",
        "swing": null,
        "team": "NE",
-       "tier": 3,
+       "tier": 2,
        "unavailable": []
-      }
-     ],
-     "tier": 3
-    },
-    {
-     "anchor_mu": 4.12,
-     "players": [
+      },
       {
        "also": [],
        "badge": null,
        "breakdown": {
         "est": false,
-        "mu": 4.12,
+        "mu": 4.51,
         "parts": [
          {
           "kind": "projection",
@@ -1395,8 +1086,8 @@
           "kind": "rank",
           "late": false,
           "list": "DEF",
-          "pts": 3.53,
-          "rank": 31,
+          "pts": 4.51,
+          "rank": 30,
           "share": 0.4,
           "source": "FantasyPros",
           "stats": [],
@@ -1411,31 +1102,37 @@
        "kickoff": "2026-12-20T16:25:00-05:00",
        "late": false,
        "max": 4.51,
-       "min": 3.53,
+       "min": 4.51,
        "mine": false,
-       "mu": 4.12,
+       "mu": 4.51,
        "n": 2,
        "name": "Dallas Cowboys",
        "opp": "@LAR",
        "result": null,
-       "sigma": 0.86,
+       "sigma": 0.82,
        "slot": "DEF",
        "swing": null,
        "team": "DAL",
-       "tier": 4,
+       "tier": 2,
        "unavailable": []
-      },
+      }
+     ],
+     "tier": 2
+    },
+    {
+     "anchor_mu": 3.57,
+     "players": [
       {
        "also": [],
        "badge": null,
        "breakdown": {
         "est": false,
-        "mu": 3.92,
+        "mu": 3.57,
         "parts": [
          {
           "kind": "projection",
           "late": false,
-          "pts": 3.53,
+          "pts": 3.57,
           "share": 0.6,
           "source": "Sleeper",
           "stats": [
@@ -1446,12 +1143,12 @@
            ],
            [
             "sack",
-            1.9,
+            1.92,
             false
            ],
            [
             "INT",
-            0.54,
+            0.55,
             false
            ],
            [
@@ -1482,8 +1179,8 @@
           "kind": "rank",
           "late": false,
           "list": "DEF",
-          "pts": 4.51,
-          "rank": 30,
+          "pts": 3.57,
+          "rank": 31,
           "share": 0.4,
           "source": "FantasyPros",
           "stats": [],
@@ -1497,27 +1194,21 @@
        "id": "LAC",
        "kickoff": "2026-12-17T20:15:00-05:00",
        "late": false,
-       "max": 4.51,
-       "min": 3.53,
+       "max": 3.57,
+       "min": 3.57,
        "mine": false,
-       "mu": 3.92,
+       "mu": 3.57,
        "n": 2,
        "name": "Los Angeles Chargers",
        "opp": "SF",
        "result": null,
-       "sigma": 0.86,
+       "sigma": 0.82,
        "slot": "DEF",
        "swing": null,
        "team": "LAC",
-       "tier": 4,
+       "tier": 3,
        "unavailable": []
-      }
-     ],
-     "tier": 4
-    },
-    {
-     "anchor_mu": 3.01,
-     "players": [
+      },
       {
        "also": [],
        "badge": null,
@@ -1602,190 +1293,51 @@
        "slot": "DEF",
        "swing": null,
        "team": "MIA",
-       "tier": 5,
+       "tier": 3,
        "unavailable": []
       }
      ],
-     "tier": 5
+     "tier": 3
     }
    ]
   },
   "K": {
    "hidden": 0,
-   "no_projection": 4,
+   "no_projection": 2,
    "played": [],
    "played_hidden": 0,
-   "since_tuesday": null,
-   "tier_count": 7,
+   "since_tuesday": [
+    {
+     "changes": [
+      "claimed by another team"
+     ],
+     "id": "5119",
+     "mu": 10.99,
+     "mu_tue": 10.81,
+     "name": "Jason Sanders",
+     "rank": 1
+    },
+    {
+     "changes": [
+      "new in the top 5"
+     ],
+     "id": "1945",
+     "mu": 9.34,
+     "name": "Chris Boswell",
+     "rank": null
+    }
+   ],
+   "tier_count": 5,
    "tiers": [
     {
-     "anchor_mu": 10.81,
+     "anchor_mu": 9.62,
      "players": [
-      {
-       "also": [],
-       "badge": {
-        "action": "swap",
-        "badge": "START",
-        "drop": "11539",
-        "over": "11539",
-        "p": 0.612,
-        "reference": false,
-        "why": []
-       },
-       "breakdown": {
-        "est": true,
-        "mu": 10.81,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 9.12,
-          "share": 0.2313,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "FG yards",
-            68.37,
-            false
-           ],
-           [
-            "XP",
-            2.74,
-            false
-           ],
-           [
-            "missed FG",
-            0.38,
-            true
-           ],
-           [
-            "missed XP",
-            0.08,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 13.79,
-          "share": 0.2227,
-          "source": "ESPN",
-          "stats": [
-           [
-            "FG yards",
-            118.71,
-            false
-           ],
-           [
-            "XP",
-            2.41,
-            false
-           ],
-           [
-            "missed FG",
-            0.44,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 10.6,
-          "share": 0.2316,
-          "source": "CBS",
-          "stats": [
-           [
-            "FG yards",
-            83.98,
-            true
-           ],
-           [
-            "XP",
-            2.7,
-            false
-           ],
-           [
-            "missed FG",
-            0.3,
-            true
-           ],
-           [
-            "missed XP",
-            0.2,
-            true
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 9.93,
-          "rank": 5,
-          "share": 0.1571,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 9.2,
-          "rank": 13,
-          "share": 0.079,
-          "source": "FantasyData",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 11.35,
-          "rank": 1,
-          "share": 0.0783,
-          "source": "RotoBaller",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": 16.0,
-       "flags": [],
-       "floor": 5.6,
-       "id": "5119",
-       "kickoff": "2026-12-20T16:05:00-05:00",
-       "late": false,
-       "max": 13.79,
-       "min": 9.12,
-       "mine": false,
-       "mu": 10.81,
-       "n": 6,
-       "name": "Jason Sanders",
-       "opp": "@ARI",
-       "result": null,
-       "sigma": 1.52,
-       "slot": "K",
-       "swing": 5.95,
-       "team": "NYJ",
-       "tier": 1,
-       "unavailable": []
-      },
       {
        "also": [],
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 9.54,
+        "mu": 9.62,
         "parts": [
          {
           "kind": "projection",
@@ -1850,7 +1402,7 @@
          {
           "kind": "projection",
           "late": false,
-          "pts": 8.67,
+          "pts": 8.77,
           "share": 0.2316,
           "source": "CBS",
           "stats": [
@@ -1861,17 +1413,17 @@
            ],
            [
             "XP",
-            2.1,
+            2.2,
             false
            ],
            [
             "missed FG",
-            0.3,
+            0.4,
             true
            ],
            [
             "missed XP",
-            0.4,
+            0.3,
             true
            ]
           ],
@@ -1882,8 +1434,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 9.21,
-          "rank": 12,
+          "pts": 9.25,
+          "rank": 13,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -1894,8 +1446,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 9.19,
-          "rank": 14,
+          "pts": 9.7,
+          "rank": 7,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -1906,7 +1458,7 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 9.69,
+          "pts": 9.7,
           "rank": 7,
           "share": 0.0783,
           "source": "RotoBaller",
@@ -1915,182 +1467,25 @@
          }
         ]
        },
-       "ceiling": 14.3,
+       "ceiling": 14.4,
        "flags": [],
        "floor": 4.8,
        "id": "13968",
        "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
        "max": 11.27,
-       "min": 8.67,
+       "min": 8.77,
        "mine": false,
-       "mu": 9.54,
+       "mu": 9.62,
        "n": 6,
        "name": "Drew Stevens",
        "opp": "ATL",
        "result": null,
-       "sigma": 0.9,
+       "sigma": 0.85,
        "slot": "K",
        "swing": 5.45,
        "team": "WAS",
        "tier": 1,
-       "unavailable": []
-      }
-     ],
-     "tier": 1
-    },
-    {
-     "anchor_mu": 9.49,
-     "players": [
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": true,
-        "mu": 9.49,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 8.8,
-          "share": 0.2313,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "FG yards",
-            66.35,
-            false
-           ],
-           [
-            "XP",
-            2.63,
-            false
-           ],
-           [
-            "missed FG",
-            0.33,
-            true
-           ],
-           [
-            "missed XP",
-            0.13,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 9.67,
-          "share": 0.2227,
-          "source": "ESPN",
-          "stats": [
-           [
-            "FG yards",
-            70.69,
-            false
-           ],
-           [
-            "XP",
-            3.04,
-            false
-           ],
-           [
-            "missed FG",
-            0.31,
-            false
-           ],
-           [
-            "missed XP",
-            0.12,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 10.61,
-          "share": 0.2316,
-          "source": "CBS",
-          "stats": [
-           [
-            "FG yards",
-            77.05,
-            true
-           ],
-           [
-            "XP",
-            3.2,
-            false
-           ],
-           [
-            "missed FG",
-            0.3,
-            true
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 9.16,
-          "rank": 15,
-          "share": 0.1571,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 8.7,
-          "rank": 19,
-          "share": 0.079,
-          "source": "FantasyData",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 9.12,
-          "rank": 16,
-          "share": 0.0783,
-          "source": "RotoBaller",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": 14.2,
-       "flags": [],
-       "floor": 4.7,
-       "id": "3678",
-       "kickoff": "2026-12-20T16:25:00-05:00",
-       "late": false,
-       "max": 10.61,
-       "min": 8.7,
-       "mine": false,
-       "mu": 9.49,
-       "n": 6,
-       "name": "Wil Lutz",
-       "opp": "@LV",
-       "result": null,
-       "sigma": 0.75,
-       "slot": "K",
-       "swing": 5.43,
-       "team": "DEN",
-       "tier": 2,
        "unavailable": []
       },
       {
@@ -2098,7 +1493,7 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 9.12,
+        "mu": 9.4,
         "parts": [
          {
           "kind": "projection",
@@ -2163,13 +1558,13 @@
          {
           "kind": "projection",
           "late": false,
-          "pts": 9.95,
+          "pts": 10.54,
           "share": 0.2316,
           "source": "CBS",
           "stats": [
            [
             "FG yards",
-            63.47,
+            69.45,
             true
            ],
            [
@@ -2195,8 +1590,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 9.2,
-          "rank": 13,
+          "pts": 9.27,
+          "rank": 12,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -2207,8 +1602,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.06,
-          "rank": 25,
+          "pts": 9.74,
+          "rank": 6,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -2219,7 +1614,7 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.88,
+          "pts": 8.84,
           "rank": 19,
           "share": 0.0783,
           "source": "RotoBaller",
@@ -2228,25 +1623,25 @@
          }
         ]
        },
-       "ceiling": 13.6,
+       "ceiling": 13.8,
        "flags": [],
-       "floor": 4.6,
+       "floor": 4.9,
        "id": "1433",
        "kickoff": "2026-12-20T16:25:00-05:00",
        "late": false,
-       "max": 9.95,
-       "min": 8.06,
+       "max": 10.54,
+       "min": 8.07,
        "mine": false,
-       "mu": 9.12,
+       "mu": 9.4,
        "n": 6,
        "name": "Brandon McManus",
        "opp": "DAL",
        "result": null,
-       "sigma": 0.76,
+       "sigma": 0.82,
        "slot": "K",
-       "swing": 5.14,
+       "swing": 5.11,
        "team": "LAR",
-       "tier": 2,
+       "tier": 1,
        "unavailable": []
       },
       {
@@ -2254,28 +1649,337 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 9.1,
+        "mu": 9.34,
         "parts": [
          {
           "kind": "projection",
           "late": false,
-          "pts": 8.37,
+          "pts": 8.4,
           "share": 0.2313,
           "source": "Sleeper",
           "stats": [
            [
             "FG yards",
-            65.04,
+            65.32,
             false
            ],
            [
             "XP",
-            2.3,
+            2.25,
             false
            ],
            [
             "missed FG",
-            0.36,
+            0.32,
+            true
+           ],
+           [
+            "missed XP",
+            0.06,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 10.38,
+          "share": 0.2227,
+          "source": "ESPN",
+          "stats": [
+           [
+            "FG yards",
+            89.14,
+            false
+           ],
+           [
+            "XP",
+            1.8,
+            false
+           ],
+           [
+            "missed FG",
+            0.3,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 9.51,
+          "share": 0.2316,
+          "source": "CBS",
+          "stats": [
+           [
+            "FG yards",
+            77.1,
+            true
+           ],
+           [
+            "XP",
+            2.2,
+            false
+           ],
+           [
+            "missed FG",
+            0.3,
+            true
+           ],
+           [
+            "missed XP",
+            0.1,
+            true
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 9.43,
+          "rank": 10,
+          "share": 0.1571,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 9.48,
+          "rank": 8,
+          "share": 0.079,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 8.27,
+          "rank": 23,
+          "share": 0.0783,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 14.2,
+       "flags": [
+        "Q"
+       ],
+       "floor": 4.4,
+       "id": "1945",
+       "kickoff": "2026-12-20T13:00:00-05:00",
+       "late": false,
+       "max": 10.38,
+       "min": 8.27,
+       "mine": false,
+       "mu": 9.34,
+       "n": 6,
+       "name": "Chris Boswell",
+       "opp": "BAL",
+       "result": null,
+       "sigma": 0.75,
+       "slot": "K",
+       "swing": 5.57,
+       "team": "PIT",
+       "tier": 1,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": true,
+        "mu": 9.24,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 8.87,
+          "share": 0.2313,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "FG yards",
+            66.9,
+            false
+           ],
+           [
+            "XP",
+            2.65,
+            false
+           ],
+           [
+            "missed FG",
+            0.34,
+            true
+           ],
+           [
+            "missed XP",
+            0.13,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 9.67,
+          "share": 0.2227,
+          "source": "ESPN",
+          "stats": [
+           [
+            "FG yards",
+            70.69,
+            false
+           ],
+           [
+            "XP",
+            3.04,
+            false
+           ],
+           [
+            "missed FG",
+            0.31,
+            false
+           ],
+           [
+            "missed XP",
+            0.12,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 9.22,
+          "share": 0.2316,
+          "source": "CBS",
+          "stats": [
+           [
+            "FG yards",
+            67.22,
+            true
+           ],
+           [
+            "XP",
+            2.9,
+            false
+           ],
+           [
+            "missed FG",
+            0.3,
+            true
+           ],
+           [
+            "missed XP",
+            0.1,
+            true
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 9.24,
+          "rank": 14,
+          "share": 0.1571,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 9.24,
+          "rank": 14,
+          "share": 0.079,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 9.16,
+          "rank": 16,
+          "share": 0.0783,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 13.8,
+       "flags": [],
+       "floor": 4.6,
+       "id": "3678",
+       "kickoff": "2026-12-20T16:25:00-05:00",
+       "late": false,
+       "max": 9.67,
+       "min": 8.87,
+       "mine": false,
+       "mu": 9.24,
+       "n": 6,
+       "name": "Wil Lutz",
+       "opp": "@LV",
+       "result": null,
+       "sigma": 0.75,
+       "slot": "K",
+       "swing": 5.25,
+       "team": "DEN",
+       "tier": 1,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": true,
+        "mu": 9.13,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 8.48,
+          "share": 0.2313,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "FG yards",
+            65.9,
+            false
+           ],
+           [
+            "XP",
+            2.33,
+            false
+           ],
+           [
+            "missed FG",
+            0.37,
             true
            ],
            [
@@ -2319,7 +2023,7 @@
          {
           "kind": "projection",
           "late": false,
-          "pts": 10.01,
+          "pts": 10.21,
           "share": 0.2316,
           "source": "CBS",
           "stats": [
@@ -2331,6 +2035,157 @@
            [
             "XP",
             2.7,
+            false
+           ],
+           [
+            "missed FG",
+            0.2,
+            true
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 8.51,
+          "rank": 21,
+          "share": 0.1571,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 8.97,
+          "rank": 17,
+          "share": 0.079,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 9.25,
+          "rank": 13,
+          "share": 0.0783,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 13.8,
+       "flags": [],
+       "floor": 4.4,
+       "id": "6528",
+       "kickoff": "2026-12-20T13:00:00-05:00",
+       "late": false,
+       "max": 10.21,
+       "min": 8.48,
+       "mine": false,
+       "mu": 9.13,
+       "n": 6,
+       "name": "Joey Slye",
+       "opp": "IND",
+       "result": null,
+       "sigma": 0.75,
+       "slot": "K",
+       "swing": 5.38,
+       "team": "TEN",
+       "tier": 1,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": true,
+        "mu": 8.97,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 7.79,
+          "share": 0.2313,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "FG yards",
+            58.69,
+            false
+           ],
+           [
+            "XP",
+            2.33,
+            false
+           ],
+           [
+            "missed FG",
+            0.29,
+            true
+           ],
+           [
+            "missed XP",
+            0.12,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 9.73,
+          "share": 0.2227,
+          "source": "ESPN",
+          "stats": [
+           [
+            "FG yards",
+            75.65,
+            false
+           ],
+           [
+            "XP",
+            2.62,
+            false
+           ],
+           [
+            "missed FG",
+            0.35,
+            false
+           ],
+           [
+            "missed XP",
+            0.12,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 9.02,
+          "share": 0.2316,
+          "source": "CBS",
+          "stats": [
+           [
+            "FG yards",
+            70.17,
+            true
+           ],
+           [
+            "XP",
+            2.4,
             false
            ],
            [
@@ -2351,8 +2206,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.88,
-          "rank": 19,
+          "pts": 9.32,
+          "rank": 11,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -2363,8 +2218,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.88,
-          "rank": 18,
+          "pts": 9.16,
+          "rank": 16,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -2375,8 +2230,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 9.2,
-          "rank": 13,
+          "pts": 9.27,
+          "rank": 12,
           "share": 0.0783,
           "source": "RotoBaller",
           "stats": [],
@@ -2384,55 +2239,55 @@
          }
         ]
        },
-       "ceiling": 13.8,
+       "ceiling": 13.5,
        "flags": [],
        "floor": 4.4,
-       "id": "6528",
-       "kickoff": "2026-12-20T13:00:00-05:00",
+       "id": "2020",
+       "kickoff": "2026-12-19T20:20:00-05:00",
        "late": false,
-       "max": 10.01,
-       "min": 8.37,
+       "max": 9.73,
+       "min": 7.79,
        "mine": false,
-       "mu": 9.1,
+       "mu": 8.97,
        "n": 6,
-       "name": "Joey Slye",
-       "opp": "IND",
+       "name": "Cairo Santos",
+       "opp": "@BUF",
        "result": null,
        "sigma": 0.75,
        "slot": "K",
-       "swing": 5.38,
-       "team": "TEN",
-       "tier": 2,
+       "swing": 5.24,
+       "team": "CHI",
+       "tier": 1,
        "unavailable": []
       }
      ],
-     "tier": 2
+     "tier": 1
     },
     {
-     "anchor_mu": 8.59,
+     "anchor_mu": 8.54,
      "players": [
       {
        "also": [],
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 8.59,
+        "mu": 8.54,
         "parts": [
          {
           "kind": "projection",
           "late": false,
-          "pts": 7.81,
+          "pts": 7.88,
           "share": 0.2313,
           "source": "Sleeper",
           "stats": [
            [
             "FG yards",
-            62.14,
+            62.71,
             false
            ],
            [
             "XP",
-            1.94,
+            1.95,
             false
            ],
            [
@@ -2503,8 +2358,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.08,
-          "rank": 25,
+          "pts": 8.11,
+          "rank": 24,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -2515,8 +2370,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 9.21,
-          "rank": 12,
+          "pts": 8.27,
+          "rank": 23,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -2527,8 +2382,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.08,
-          "rank": 25,
+          "pts": 8.11,
+          "rank": 24,
           "share": 0.0783,
           "source": "RotoBaller",
           "stats": [],
@@ -2538,23 +2393,23 @@
        },
        "ceiling": 13.1,
        "flags": [],
-       "floor": 4.0,
+       "floor": 3.9,
        "id": "8259",
        "kickoff": "2026-12-17T20:15:00-05:00",
        "late": false,
        "max": 9.36,
-       "min": 7.81,
+       "min": 7.88,
        "mine": false,
-       "mu": 8.59,
+       "mu": 8.54,
        "n": 6,
        "name": "Cameron Dicker",
        "opp": "SF",
        "result": null,
        "sigma": 0.75,
        "slot": "K",
-       "swing": 5.21,
+       "swing": 5.22,
        "team": "LAC",
-       "tier": 3,
+       "tier": 2,
        "unavailable": []
       },
       {
@@ -2562,163 +2417,7 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 8.47,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 8.56,
-          "share": 0.2313,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "FG yards",
-            66.2,
-            false
-           ],
-           [
-            "XP",
-            2.41,
-            false
-           ],
-           [
-            "missed FG",
-            0.4,
-            true
-           ],
-           [
-            "missed XP",
-            0.07,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 9.03,
-          "share": 0.2227,
-          "source": "ESPN",
-          "stats": [
-           [
-            "FG yards",
-            77.22,
-            false
-           ],
-           [
-            "XP",
-            1.82,
-            false
-           ],
-           [
-            "missed FG",
-            0.4,
-            false
-           ],
-           [
-            "missed XP",
-            0.12,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 8.27,
-          "share": 0.2316,
-          "source": "CBS",
-          "stats": [
-           [
-            "FG yards",
-            64.73,
-            true
-           ],
-           [
-            "XP",
-            2.4,
-            false
-           ],
-           [
-            "missed FG",
-            0.5,
-            true
-           ],
-           [
-            "missed XP",
-            0.1,
-            true
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 8.42,
-          "rank": 22,
-          "share": 0.1571,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 7.41,
-          "rank": 26,
-          "share": 0.079,
-          "source": "FantasyData",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 8.33,
-          "rank": 23,
-          "share": 0.0783,
-          "source": "RotoBaller",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": 13.0,
-       "flags": [],
-       "floor": 3.9,
-       "id": "13833",
-       "kickoff": "2026-12-20T13:00:00-05:00",
-       "late": false,
-       "max": 9.03,
-       "min": 7.41,
-       "mine": false,
-       "mu": 8.47,
-       "n": 6,
-       "name": "Dominic Zvada",
-       "opp": "CLE",
-       "result": null,
-       "sigma": 0.75,
-       "slot": "K",
-       "swing": 5.17,
-       "team": "NYG",
-       "tier": 3,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": true,
-        "mu": 8.41,
+        "mu": 8.51,
         "parts": [
          {
           "kind": "projection",
@@ -2815,8 +2514,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.7,
-          "rank": 20,
+          "pts": 9.16,
+          "rank": 16,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -2827,8 +2526,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.42,
-          "rank": 21,
+          "pts": 8.84,
+          "rank": 19,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -2839,7 +2538,7 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.99,
+          "pts": 8.97,
           "rank": 17,
           "share": 0.0783,
           "source": "RotoBaller",
@@ -2848,16 +2547,16 @@
          }
         ]
        },
-       "ceiling": 12.7,
+       "ceiling": 12.8,
        "flags": [],
-       "floor": 4.1,
+       "floor": 4.2,
        "id": "5189",
        "kickoff": "2026-12-17T20:15:00-05:00",
        "late": false,
-       "max": 8.99,
+       "max": 9.16,
        "min": 8.23,
        "mine": false,
-       "mu": 8.41,
+       "mu": 8.51,
        "n": 6,
        "name": "Eddy Pineiro",
        "opp": "@LAC",
@@ -2866,7 +2565,7 @@
        "slot": "K",
        "swing": 4.93,
        "team": "SF",
-       "tier": 3,
+       "tier": 2,
        "unavailable": []
       },
       {
@@ -2874,7 +2573,163 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 8.4,
+        "mu": 8.33,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 7.42,
+          "share": 0.2313,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "FG yards",
+            57.78,
+            false
+           ],
+           [
+            "XP",
+            2.06,
+            false
+           ],
+           [
+            "missed FG",
+            0.3,
+            true
+           ],
+           [
+            "missed XP",
+            0.12,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 8.6,
+          "share": 0.2227,
+          "source": "ESPN",
+          "stats": [
+           [
+            "FG yards",
+            68.98,
+            false
+           ],
+           [
+            "XP",
+            2.06,
+            false
+           ],
+           [
+            "missed FG",
+            0.29,
+            false
+           ],
+           [
+            "missed XP",
+            0.07,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 9.52,
+          "share": 0.2316,
+          "source": "CBS",
+          "stats": [
+           [
+            "FG yards",
+            75.2,
+            true
+           ],
+           [
+            "XP",
+            2.4,
+            false
+           ],
+           [
+            "missed FG",
+            0.3,
+            true
+           ],
+           [
+            "missed XP",
+            0.1,
+            true
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 8.1,
+          "rank": 25,
+          "share": 0.1571,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 8.1,
+          "rank": 25,
+          "share": 0.079,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 7.46,
+          "rank": 26,
+          "share": 0.0783,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 12.8,
+       "flags": [],
+       "floor": 3.9,
+       "id": "10955",
+       "kickoff": "2026-12-20T16:05:00-05:00",
+       "late": false,
+       "max": 9.52,
+       "min": 7.42,
+       "mine": false,
+       "mu": 8.33,
+       "n": 6,
+       "name": "Chad Ryland",
+       "opp": "NYJ",
+       "result": null,
+       "sigma": 0.75,
+       "slot": "K",
+       "swing": 5.09,
+       "team": "ARI",
+       "tier": 2,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": true,
+        "mu": 8.32,
         "parts": [
          {
           "kind": "projection",
@@ -2934,7 +2789,7 @@
          {
           "kind": "projection",
           "late": false,
-          "pts": 7.68,
+          "pts": 7.58,
           "share": 0.2316,
           "source": "CBS",
           "stats": [
@@ -2946,162 +2801,6 @@
            [
             "XP",
             2.1,
-            false
-           ],
-           [
-            "missed FG",
-            0.1,
-            true
-           ],
-           [
-            "missed XP",
-            0.1,
-            true
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 8.27,
-          "rank": 24,
-          "share": 0.1571,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 9.12,
-          "rank": 16,
-          "share": 0.079,
-          "source": "FantasyData",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 8.62,
-          "rank": 21,
-          "share": 0.0783,
-          "source": "RotoBaller",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": 12.8,
-       "flags": [],
-       "floor": 3.9,
-       "id": "11261",
-       "kickoff": "2026-12-20T13:00:00-05:00",
-       "late": false,
-       "max": 9.83,
-       "min": 7.5,
-       "mine": false,
-       "mu": 8.4,
-       "n": 6,
-       "name": "Andre Szmyt",
-       "opp": "@NYG",
-       "result": null,
-       "sigma": 0.85,
-       "slot": "K",
-       "swing": 5.11,
-       "team": "CLE",
-       "tier": 3,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": true,
-        "mu": 8.32,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 7.48,
-          "share": 0.2313,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "FG yards",
-            58.33,
-            false
-           ],
-           [
-            "XP",
-            2.08,
-            false
-           ],
-           [
-            "missed FG",
-            0.31,
-            true
-           ],
-           [
-            "missed XP",
-            0.12,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 8.6,
-          "share": 0.2227,
-          "source": "ESPN",
-          "stats": [
-           [
-            "FG yards",
-            68.98,
-            false
-           ],
-           [
-            "XP",
-            2.06,
-            false
-           ],
-           [
-            "missed FG",
-            0.29,
-            false
-           ],
-           [
-            "missed XP",
-            0.07,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 9.18,
-          "share": 0.2316,
-          "source": "CBS",
-          "stats": [
-           [
-            "FG yards",
-            70.76,
-            true
-           ],
-           [
-            "XP",
-            2.4,
             false
            ],
            [
@@ -3122,8 +2821,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.06,
-          "rank": 26,
+          "pts": 8.27,
+          "rank": 23,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -3134,8 +2833,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.27,
-          "rank": 23,
+          "pts": 8.51,
+          "rank": 21,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -3146,8 +2845,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.06,
-          "rank": 26,
+          "pts": 8.51,
+          "rank": 21,
           "share": 0.0783,
           "source": "RotoBaller",
           "stats": [],
@@ -3158,22 +2857,22 @@
        "ceiling": 12.7,
        "flags": [],
        "floor": 3.9,
-       "id": "10955",
-       "kickoff": "2026-12-20T16:05:00-05:00",
+       "id": "11261",
+       "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
-       "max": 9.18,
-       "min": 7.48,
+       "max": 9.83,
+       "min": 7.5,
        "mine": false,
        "mu": 8.32,
        "n": 6,
-       "name": "Chad Ryland",
-       "opp": "NYJ",
+       "name": "Andre Szmyt",
+       "opp": "@NYG",
        "result": null,
-       "sigma": 0.75,
+       "sigma": 0.82,
        "slot": "K",
-       "swing": 5.08,
-       "team": "ARI",
-       "tier": 3,
+       "swing": 5.07,
+       "team": "CLE",
+       "tier": 2,
        "unavailable": []
       },
       {
@@ -3181,7 +2880,7 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 8.21,
+        "mu": 8.16,
         "parts": [
          {
           "kind": "projection",
@@ -3246,7 +2945,7 @@
          {
           "kind": "projection",
           "late": false,
-          "pts": 7.67,
+          "pts": 7.78,
           "share": 0.2316,
           "source": "CBS",
           "stats": [
@@ -3262,7 +2961,7 @@
            ],
            [
             "missed FG",
-            0.3,
+            0.2,
             true
            ],
            [
@@ -3278,8 +2977,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.33,
-          "rank": 23,
+          "pts": 8.3,
+          "rank": 22,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -3290,8 +2989,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.92,
-          "rank": 17,
+          "pts": 8.11,
+          "rank": 24,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -3302,7 +3001,7 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.42,
+          "pts": 8.3,
           "rank": 22,
           "share": 0.0783,
           "source": "RotoBaller",
@@ -3317,23 +3016,23 @@
        "id": "12961",
        "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
-       "max": 8.92,
-       "min": 7.67,
+       "max": 8.47,
+       "min": 7.78,
        "mine": false,
-       "mu": 8.21,
+       "mu": 8.16,
        "n": 6,
        "name": "Ryan Fitzgerald",
        "opp": "CIN",
        "result": null,
        "sigma": 0.75,
        "slot": "K",
-       "swing": 4.96,
+       "swing": 5.0,
        "team": "CAR",
-       "tier": 3,
+       "tier": 2,
        "unavailable": []
       }
      ],
-     "tier": 3
+     "tier": 2
     },
     {
      "anchor_mu": 7.23,
@@ -3408,7 +3107,7 @@
          {
           "kind": "projection",
           "late": false,
-          "pts": 7.94,
+          "pts": 8.04,
           "share": 0.2316,
           "source": "CBS",
           "stats": [
@@ -3424,7 +3123,7 @@
            ],
            [
             "missed FG",
-            0.4,
+            0.3,
             true
            ]
           ],
@@ -3435,8 +3134,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 6.3,
-          "rank": 29,
+          "pts": 6.07,
+          "rank": 30,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -3447,7 +3146,7 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 7.38,
+          "pts": 7.44,
           "rank": 27,
           "share": 0.079,
           "source": "FantasyData",
@@ -3459,7 +3158,7 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 7.41,
+          "pts": 7.44,
           "rank": 27,
           "share": 0.0783,
           "source": "RotoBaller",
@@ -3468,14 +3167,16 @@
          }
         ]
        },
-       "ceiling": 11.4,
-       "flags": [],
+       "ceiling": 11.3,
+       "flags": [
+        "Q"
+       ],
        "floor": 3.1,
        "id": "11653",
        "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
-       "max": 7.94,
-       "min": 6.3,
+       "max": 8.04,
+       "min": 6.07,
        "mine": false,
        "mu": 7.23,
        "n": 6,
@@ -3484,9 +3185,9 @@
        "result": null,
        "sigma": 0.75,
        "slot": "K",
-       "swing": 4.74,
+       "swing": 4.73,
        "team": "NO",
-       "tier": 4,
+       "tier": 3,
        "unavailable": []
       },
       {
@@ -3494,137 +3195,7 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 5.97,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 5.91,
-          "share": 0.3493,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "FG yards",
-            43.45,
-            false
-           ],
-           [
-            "XP",
-            1.93,
-            false
-           ],
-           [
-            "missed FG",
-            0.28,
-            true
-           ],
-           [
-            "missed XP",
-            0.09,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 6.69,
-          "share": 0.3364,
-          "source": "ESPN",
-          "stats": [
-           [
-            "FG yards",
-            58.5,
-            false
-           ],
-           [
-            "XP",
-            1.2,
-            false
-           ],
-           [
-            "missed FG",
-            0.29,
-            false
-           ],
-           [
-            "missed XP",
-            0.07,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "missing": "no projection for him",
-          "source": "CBS"
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 7.41,
-          "rank": 27,
-          "share": 0.1571,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 6.3,
-          "rank": 28,
-          "share": 0.079,
-          "source": "FantasyData",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 0.0,
-          "rank": 32,
-          "share": 0.0783,
-          "source": "RotoBaller",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": 9.9,
-       "flags": [],
-       "floor": 2.0,
-       "id": "12713",
-       "kickoff": "2026-12-21T20:15:00-05:00",
-       "late": false,
-       "max": 7.41,
-       "min": 0.0,
-       "mine": false,
-       "mu": 5.97,
-       "n": 5,
-       "name": "Andy Borregales",
-       "opp": "@KC",
-       "result": null,
-       "sigma": 1.54,
-       "slot": "K",
-       "swing": 4.54,
-       "team": "NE",
-       "tier": 4,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": true,
-        "mu": 5.96,
+        "mu": 7.07,
         "parts": [
          {
           "kind": "projection",
@@ -3689,13 +3260,13 @@
          {
           "kind": "projection",
           "late": false,
-          "pts": 7.1,
+          "pts": 7.34,
           "share": 0.2316,
           "source": "CBS",
           "stats": [
            [
             "FG yards",
-            55.95,
+            60.39,
             true
            ],
            [
@@ -3705,12 +3276,12 @@
            ],
            [
             "missed FG",
-            0.2,
+            0.3,
             true
            ],
            [
             "missed XP",
-            0.1,
+            0.2,
             true
            ]
           ],
@@ -3721,8 +3292,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 0.0,
-          "rank": 32,
+          "pts": 5.98,
+          "rank": 31,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -3733,8 +3304,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 5.98,
-          "rank": 29,
+          "pts": 7.46,
+          "rank": 26,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -3745,7 +3316,7 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 5.56,
+          "pts": 5.54,
           "rank": 31,
           "share": 0.0783,
           "source": "RotoBaller",
@@ -3754,185 +3325,39 @@
          }
         ]
        },
-       "ceiling": 10.2,
+       "ceiling": 11.3,
        "flags": [],
-       "floor": 1.7,
+       "floor": 2.8,
        "id": "5095",
        "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
        "max": 8.44,
-       "min": 0.0,
+       "min": 5.54,
        "mine": false,
-       "mu": 5.96,
+       "mu": 7.07,
        "n": 6,
        "name": "Daniel Carlson",
        "opp": "@GB",
        "result": null,
-       "sigma": 2.33,
+       "sigma": 0.85,
        "slot": "K",
-       "swing": 4.85,
+       "swing": 4.87,
        "team": "MIA",
-       "tier": 4,
+       "tier": 3,
        "unavailable": []
       }
      ],
-     "tier": 4
+     "tier": 3
     },
     {
-     "anchor_mu": 5.79,
+     "anchor_mu": 6.04,
      "players": [
       {
        "also": [],
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 5.79,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 6.21,
-          "share": 0.2313,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "FG yards",
-            45.47,
-            false
-           ],
-           [
-            "XP",
-            1.96,
-            false
-           ],
-           [
-            "missed FG",
-            0.2,
-            true
-           ],
-           [
-            "missed XP",
-            0.1,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 5.01,
-          "share": 0.2227,
-          "source": "ESPN",
-          "stats": [
-           [
-            "FG yards",
-            41.29,
-            false
-           ],
-           [
-            "XP",
-            1.09,
-            false
-           ],
-           [
-            "missed FG",
-            0.18,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 5.45,
-          "share": 0.2316,
-          "source": "CBS",
-          "stats": [
-           [
-            "FG yards",
-            39.5,
-            true
-           ],
-           [
-            "XP",
-            1.6,
-            false
-           ],
-           [
-            "missed FG",
-            0.1,
-            true
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 5.56,
-          "rank": 31,
-          "share": 0.1571,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 8.08,
-          "rank": 24,
-          "share": 0.079,
-          "source": "FantasyData",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "K",
-          "pts": 5.98,
-          "rank": 30,
-          "share": 0.0783,
-          "source": "RotoBaller",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": 9.4,
-       "flags": [],
-       "floor": 2.2,
-       "id": "4195",
-       "kickoff": "2026-12-19T17:00:00-05:00",
-       "late": false,
-       "max": 8.08,
-       "min": 5.01,
-       "mine": false,
-       "mu": 5.79,
-       "n": 6,
-       "name": "Jake Elliott",
-       "opp": "SEA",
-       "result": null,
-       "sigma": 0.78,
-       "slot": "K",
-       "swing": 4.13,
-       "team": "PHI",
-       "tier": 5,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "est": true,
-        "mu": 5.54,
+        "mu": 6.04,
         "parts": [
          {
           "kind": "projection",
@@ -4029,9 +3454,363 @@
           "kind": "rank",
           "late": false,
           "list": "K",
+          "pts": 6.27,
+          "rank": 29,
+          "share": 0.1571,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 5.98,
+          "rank": 29,
+          "share": 0.079,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 6.07,
+          "rank": 29,
+          "share": 0.0783,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 9.8,
+       "flags": [],
+       "floor": 2.2,
+       "id": "10937",
+       "kickoff": "2026-12-20T13:00:00-05:00",
+       "late": false,
+       "max": 6.76,
+       "min": 5.56,
+       "mine": false,
+       "mu": 6.04,
+       "n": 6,
+       "name": "Jake Moody",
+       "opp": "@WAS",
+       "result": null,
+       "sigma": 0.75,
+       "slot": "K",
+       "swing": 4.35,
+       "team": "ATL",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": true,
+        "mu": 5.88,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.84,
+          "share": 0.3493,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "FG yards",
+            43.0,
+            false
+           ],
+           [
+            "XP",
+            1.91,
+            false
+           ],
+           [
+            "missed FG",
+            0.28,
+            true
+           ],
+           [
+            "missed XP",
+            0.09,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 6.69,
+          "share": 0.3364,
+          "source": "ESPN",
+          "stats": [
+           [
+            "FG yards",
+            58.5,
+            false
+           ],
+           [
+            "XP",
+            1.2,
+            false
+           ],
+           [
+            "missed FG",
+            0.29,
+            false
+           ],
+           [
+            "missed XP",
+            0.07,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "missing": "no projection for him",
+          "source": "CBS"
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 6.94,
+          "rank": 28,
+          "share": 0.1571,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 6.27,
+          "rank": 28,
+          "share": 0.079,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 0.0,
+          "rank": 32,
+          "share": 0.0783,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 9.8,
+       "flags": [],
+       "floor": 1.9,
+       "id": "12713",
+       "kickoff": "2026-12-21T20:15:00-05:00",
+       "late": false,
+       "max": 6.94,
+       "min": 0.0,
+       "mine": false,
+       "mu": 5.88,
+       "n": 5,
+       "name": "Andy Borregales",
+       "opp": "@KC",
+       "result": null,
+       "sigma": 1.48,
+       "slot": "K",
+       "swing": 4.53,
+       "team": "NE",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": true,
+        "mu": 5.58,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 6.17,
+          "share": 0.2313,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "FG yards",
+            45.23,
+            false
+           ],
+           [
+            "XP",
+            1.95,
+            false
+           ],
+           [
+            "missed FG",
+            0.2,
+            true
+           ],
+           [
+            "missed XP",
+            0.1,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.01,
+          "share": 0.2227,
+          "source": "ESPN",
+          "stats": [
+           [
+            "FG yards",
+            41.29,
+            false
+           ],
+           [
+            "XP",
+            1.09,
+            false
+           ],
+           [
+            "missed FG",
+            0.18,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.45,
+          "share": 0.2316,
+          "source": "CBS",
+          "stats": [
+           [
+            "FG yards",
+            39.5,
+            true
+           ],
+           [
+            "XP",
+            1.7,
+            false
+           ],
+           [
+            "missed FG",
+            0.2,
+            true
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 5.54,
+          "rank": 32,
+          "share": 0.1571,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 5.54,
+          "rank": 30,
+          "share": 0.079,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
           "pts": 5.98,
           "rank": 30,
-          "share": 0.1571,
+          "share": 0.0783,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 9.2,
+       "flags": [],
+       "floor": 1.9,
+       "id": "4195",
+       "kickoff": "2026-12-19T17:00:00-05:00",
+       "late": false,
+       "max": 6.17,
+       "min": 5.01,
+       "mine": false,
+       "mu": 5.58,
+       "n": 6,
+       "name": "Jake Elliott",
+       "opp": "SEA",
+       "result": null,
+       "sigma": 0.75,
+       "slot": "K",
+       "swing": 4.13,
+       "team": "PHI",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.95,
+        "parts": [
+         {
+          "missing": "no projection for him",
+          "source": "Sleeper"
+         },
+         {
+          "missing": "no projection for him",
+          "source": "ESPN"
+         },
+         {
+          "missing": "no projection for him",
+          "source": "CBS"
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 7.44,
+          "rank": 27,
+          "share": 0.6654,
           "source": "FantasyPros",
           "stats": [],
           "zero": false
@@ -4043,6 +3822,144 @@
           "list": "K",
           "pts": 0.0,
           "rank": 31,
+          "share": 0.3346,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "missing": "not on its rankings, and not projected near their end",
+          "source": "RotoBaller"
+         }
+        ]
+       },
+       "ceiling": null,
+       "flags": [],
+       "floor": null,
+       "id": "13833",
+       "kickoff": "2026-12-20T13:00:00-05:00",
+       "late": false,
+       "max": 7.44,
+       "min": 0.0,
+       "mine": false,
+       "mu": 4.95,
+       "n": 2,
+       "name": "Dominic Zvada",
+       "opp": "CLE",
+       "result": null,
+       "sigma": 2.09,
+       "slot": "K",
+       "swing": null,
+       "team": "NYG",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": true,
+        "mu": 4.77,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 0.47,
+          "share": 0.2313,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "FG yards",
+            3.49,
+            false
+           ],
+           [
+            "XP",
+            0.12,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 9.51,
+          "share": 0.2227,
+          "source": "ESPN",
+          "stats": [
+           [
+            "FG yards",
+            80.15,
+            false
+           ],
+           [
+            "XP",
+            1.88,
+            false
+           ],
+           [
+            "missed FG",
+            0.33,
+            false
+           ],
+           [
+            "missed XP",
+            0.06,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 8.23,
+          "share": 0.2316,
+          "source": "CBS",
+          "stats": [
+           [
+            "FG yards",
+            66.32,
+            true
+           ],
+           [
+            "XP",
+            2.2,
+            false
+           ],
+           [
+            "missed FG",
+            0.3,
+            true
+           ],
+           [
+            "missed XP",
+            0.3,
+            true
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 0.0,
+          "rank": 33,
+          "share": 0.1571,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": true,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 0.0,
+          "rank": 34,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -4053,8 +3970,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 6.3,
-          "rank": 29,
+          "pts": 8.1,
+          "rank": 25,
           "share": 0.0783,
           "source": "RotoBaller",
           "stats": [],
@@ -4062,39 +3979,39 @@
          }
         ]
        },
-       "ceiling": 9.4,
+       "ceiling": 8.6,
        "flags": [],
-       "floor": 1.7,
-       "id": "10937",
+       "floor": 0.9,
+       "id": "13066",
        "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
-       "max": 6.76,
+       "max": 9.51,
        "min": 0.0,
        "mine": false,
-       "mu": 5.54,
+       "mu": 4.77,
        "n": 6,
-       "name": "Jake Moody",
-       "opp": "@WAS",
+       "name": "Ben Sauls",
+       "opp": "CLE",
        "result": null,
-       "sigma": 1.48,
+       "sigma": 3.63,
        "slot": "K",
        "swing": 4.4,
-       "team": "ATL",
-       "tier": 5,
+       "team": "NYG",
+       "tier": 4,
        "unavailable": []
       }
      ],
-     "tier": 5
+     "tier": 4
     },
     {
-     "anchor_mu": 2.17,
+     "anchor_mu": 1.66,
      "players": [
       {
        "also": [],
        "badge": null,
        "breakdown": {
         "est": false,
-        "mu": 2.17,
+        "mu": 1.66,
         "parts": [
          {
           "missing": "no projection for him",
@@ -4118,8 +4035,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 7.38,
-          "rank": 28,
+          "pts": 7.46,
+          "rank": 26,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -4130,8 +4047,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 5.56,
-          "rank": 30,
+          "pts": 0.0,
+          "rank": 32,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -4142,7 +4059,7 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 7.38,
+          "pts": 6.27,
           "rank": 28,
           "share": 0.0783,
           "source": "RotoBaller",
@@ -4157,27 +4074,21 @@
        "id": "7922",
        "kickoff": "2026-12-20T13:00:00-05:00",
        "late": false,
-       "max": 7.38,
+       "max": 7.46,
        "min": 0.0,
        "mine": false,
-       "mu": 2.17,
+       "mu": 1.66,
        "n": 4,
        "name": "Riley Patterson",
        "opp": "@PIT",
        "result": null,
-       "sigma": 2.55,
+       "sigma": 2.36,
        "slot": "K",
        "swing": null,
        "team": "BAL",
-       "tier": 6,
+       "tier": 5,
        "unavailable": []
-      }
-     ],
-     "tier": 6
-    },
-    {
-     "anchor_mu": 0.0,
-     "players": [
+      },
       {
        "also": [],
        "badge": null,
@@ -4208,7 +4119,7 @@
           "late": false,
           "list": "K",
           "pts": 0.0,
-          "rank": 33,
+          "rank": 35,
           "share": 0.1571,
           "source": "FantasyPros",
           "stats": [],
@@ -4220,7 +4131,7 @@
           "late": false,
           "list": "K",
           "pts": 0.0,
-          "rank": 33,
+          "rank": 34,
           "share": 0.079,
           "source": "FantasyData",
           "stats": [],
@@ -4258,11 +4169,73 @@
        "slot": "K",
        "swing": null,
        "team": "LAR",
-       "tier": 7,
+       "tier": 5,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 0.0,
+        "parts": [
+         {
+          "missing": "no projection for him",
+          "source": "Sleeper"
+         },
+         {
+          "missing": "no projection for him",
+          "source": "ESPN"
+         },
+         {
+          "missing": "no projection for him",
+          "source": "CBS"
+         },
+         {
+          "missing": "not on its rankings, and not projected near their end",
+          "source": "FantasyPros"
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "K",
+          "pts": 0.0,
+          "rank": 33,
+          "share": 1.0,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "missing": "not on its rankings, and not projected near their end",
+          "source": "RotoBaller"
+         }
+        ]
+       },
+       "ceiling": null,
+       "flags": [],
+       "floor": null,
+       "id": "4227",
+       "kickoff": "2026-12-21T20:15:00-05:00",
+       "late": false,
+       "max": 0.0,
+       "min": 0.0,
+       "mine": false,
+       "mu": 0.0,
+       "n": 1,
+       "name": "Harrison Butker",
+       "opp": "NE",
+       "result": null,
+       "sigma": 0.75,
+       "slot": "K",
+       "swing": null,
+       "team": "KC",
+       "tier": 5,
        "unavailable": []
       }
      ],
-     "tier": 7
+     "tier": 5
     }
    ]
   }
@@ -4275,11 +4248,11 @@
  "sources": {
   "cbs_k": {
    "error": null,
-   "fetched_at": "2026-12-16T00:55:15-05:00",
+   "fetched_at": "2026-12-17T14:43:35-05:00",
    "group": "k",
    "kind": "projection",
    "label": "CBS",
-   "last_success": "2026-12-16T00:55:15-05:00",
+   "last_success": "2026-12-17T14:43:35-05:00",
    "match": {
     "names": [
      "Andres Borregales NE K"
@@ -4288,13 +4261,13 @@
     "unmatched": 1
    },
    "merge": {
-    "added": 33,
-    "deleted": 0,
+    "added": 1,
+    "deleted": 1,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 11,
+    "updated": 21
    },
    "no_projection": 0,
    "observed_after": "2026-12-16T00:55:15-05:00",
@@ -4307,24 +4280,24 @@
   },
   "espn_k": {
    "error": null,
-   "fetched_at": "2026-12-16T00:55:15-05:00",
+   "fetched_at": "2026-12-17T14:43:35-05:00",
    "group": "k",
    "kind": "projection",
    "label": "ESPN",
-   "last_success": "2026-12-16T00:55:15-05:00",
+   "last_success": "2026-12-17T14:43:35-05:00",
    "match": {
     "names": [],
     "rate": 1.0,
     "unmatched": 0
    },
    "merge": {
-    "added": 32,
-    "deleted": 0,
+    "added": 1,
+    "deleted": 1,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 30,
+    "updated": 1
    },
    "no_projection": 16,
    "observed_after": "2026-12-16T00:55:15-05:00",
@@ -4338,42 +4311,42 @@
   "fantasydata_k": {
    "censored": 3,
    "error": null,
-   "fetched_at": "2026-12-16T00:55:15-05:00",
+   "fetched_at": "2026-12-17T14:43:35-05:00",
    "group": "k",
    "kind": "rank",
    "label": "FantasyData",
-   "last_success": "2026-12-16T00:55:15-05:00",
-   "mapped": 31,
+   "last_success": "2026-12-17T14:43:35-05:00",
+   "mapped": 33,
    "match": {
     "names": [],
     "rate": 1.0,
     "unmatched": 0
    },
    "merge": {
-    "added": 31,
+    "added": 2,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 3,
+    "updated": 28
    },
    "no_projection": 0,
    "observed_after": "2026-12-16T00:55:15-05:00",
    "published_at": null,
-   "rows": 31,
-   "rows_used": 31,
+   "rows": 33,
+   "rows_used": 33,
    "status": "ok",
    "week": 15
   },
   "fp_def": {
    "censored": 0,
    "error": null,
-   "fetched_at": "2026-12-16T00:55:15-05:00",
+   "fetched_at": "2026-12-17T14:43:35-05:00",
    "group": "def",
    "kind": "rank",
    "label": "FantasyPros",
-   "last_success": "2026-12-16T00:55:15-05:00",
+   "last_success": "2026-12-17T14:43:35-05:00",
    "mapped": 32,
    "match": {
     "names": [],
@@ -4381,61 +4354,61 @@
     "unmatched": 0
    },
    "merge": {
-    "added": 32,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
     "unchanged": 0,
-    "updated": 0
+    "updated": 32
    },
    "no_projection": 0,
-   "observed_after": "2026-12-16T00:55:15-05:00",
-   "published_at": "2026-12-16T00:26:21+00:00",
+   "observed_after": "2026-12-17T19:39:06+00:00",
+   "published_at": "2026-12-17T19:39:06+00:00",
    "rows": 32,
    "rows_used": 32,
    "status": "ok",
    "week": 15
   },
   "fp_k": {
-   "censored": 2,
+   "censored": 1,
    "error": null,
-   "fetched_at": "2026-12-16T00:55:15-05:00",
+   "fetched_at": "2026-12-17T14:43:35-05:00",
    "group": "k",
    "kind": "rank",
    "label": "FantasyPros",
-   "last_success": "2026-12-16T00:55:15-05:00",
-   "mapped": 32,
+   "last_success": "2026-12-17T14:43:35-05:00",
+   "mapped": 34,
    "match": {
     "names": [],
     "rate": 1.0,
     "unmatched": 0
    },
    "merge": {
-    "added": 32,
+    "added": 2,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
     "unchanged": 0,
-    "updated": 0
+    "updated": 32
    },
    "no_projection": 0,
-   "observed_after": "2026-12-16T00:55:15-05:00",
-   "published_at": "2026-12-16T05:50:23+00:00",
-   "rows": 32,
-   "rows_used": 32,
+   "observed_after": "2026-12-17T19:39:06+00:00",
+   "published_at": "2026-12-17T19:39:06+00:00",
+   "rows": 34,
+   "rows_used": 34,
    "status": "ok",
    "week": 15
   },
   "rotoballer_k": {
    "censored": 2,
    "error": null,
-   "fetched_at": "2026-12-16T00:55:15-05:00",
+   "fetched_at": "2026-12-17T14:43:35-05:00",
    "group": "k",
    "kind": "rank",
    "label": "RotoBaller",
-   "last_success": "2026-12-16T00:55:15-05:00",
+   "last_success": "2026-12-17T14:43:35-05:00",
    "mapped": 32,
    "match": {
     "names": [],
@@ -4443,13 +4416,13 @@
     "unmatched": 0
    },
    "merge": {
-    "added": 32,
-    "deleted": 0,
+    "added": 1,
+    "deleted": 1,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 29,
+    "updated": 2
    },
    "no_projection": 0,
    "observed_after": "2026-12-16T00:55:15-05:00",
@@ -4461,19 +4434,19 @@
   },
   "sleeper_def": {
    "error": null,
-   "fetched_at": "2026-12-16T00:55:15-05:00",
+   "fetched_at": "2026-12-17T14:43:35-05:00",
    "group": "def",
    "kind": "projection",
    "label": "Sleeper",
-   "last_success": "2026-12-16T00:55:15-05:00",
+   "last_success": "2026-12-17T14:43:35-05:00",
    "merge": {
-    "added": 32,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 1,
+    "updated": 31
    },
    "no_projection": 0,
    "observed_after": "2026-12-16T00:55:15-05:00",
@@ -4486,19 +4459,19 @@
   },
   "sleeper_k": {
    "error": null,
-   "fetched_at": "2026-12-16T00:55:15-05:00",
+   "fetched_at": "2026-12-17T14:43:35-05:00",
    "group": "k",
    "kind": "projection",
    "label": "Sleeper",
-   "last_success": "2026-12-16T00:55:15-05:00",
+   "last_success": "2026-12-17T14:43:35-05:00",
    "merge": {
-    "added": 32,
-    "deleted": 0,
+    "added": 1,
+    "deleted": 1,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 15,
+    "updated": 16
    },
    "no_projection": 121,
    "observed_after": "2026-12-16T00:55:15-05:00",

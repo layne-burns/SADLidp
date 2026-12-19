@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-17T14:43:35-05:00",
+ "captured_at": "2026-12-19T16:14:06-05:00",
  "stats": {
   "1052": {"def_snp":55.0,"gms_active":1.0,"gp":1.0,"gs":1.0,"idp_tkl":7.0,"idp_tkl_ast":2.0,"idp_tkl_solo":5.0,"pos_rank_half_ppr":999.0,"pos_rank_ppr":999.0,"pos_rank_std":999.0,"pts_idp":12.0,"tm_def_snp":63.0,"tm_off_snp":74.0,"tm_st_snp":36.0},
   "10872": {"def_snp":30.0,"gms_active":1.0,"gp":1.0,"gs":1.0,"pos_rank_half_ppr":999.0,"pos_rank_ppr":999.0,"pos_rank_std":999.0,"tm_def_snp":73.0,"tm_off_snp":62.0,"tm_st_snp":25.0},

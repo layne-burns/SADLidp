@@ -43,7 +43,7 @@
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 986,
-   "waiver_position": 12,
+   "waiver_position": 11,
    "wins": 8
   },
   "starters": [
@@ -114,12 +114,12 @@
   "starters": [
    "11566",
    "8138",
-   "12481",
+   "8228",
    "11646",
    "6794",
    "9487",
    "10236",
-   "8228",
+   "12481",
    "12185",
    "CHI"
   ],
@@ -194,7 +194,7 @@
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 1000,
-   "waiver_position": 9,
+   "waiver_position": 8,
    "wins": 4
   },
   "starters": [
@@ -400,7 +400,7 @@
   "starters": [
    "3294",
    "12490",
-   "12495",
+   "8132",
    "6786",
    "8144",
    "2449",
@@ -441,6 +441,7 @@
    "12517",
    "13279",
    "13298",
+   "13317",
    "13345",
    "13417",
    "13670",
@@ -451,7 +452,6 @@
    "8205",
    "9224",
    "9229",
-   "BAL",
    "DEN"
   ],
   "reserve": [
@@ -468,8 +468,8 @@
    "ppts_decimal": 52,
    "ties": 0,
    "total_moves": 0,
-   "waiver_budget_used": 954,
-   "waiver_position": 6,
+   "waiver_budget_used": 1000,
+   "waiver_position": 12,
    "wins": 6
   },
   "starters": [
@@ -571,7 +571,7 @@
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 1000,
-   "waiver_position": 7,
+   "waiver_position": 6,
    "wins": 5
   },
   "starters": [
@@ -721,7 +721,7 @@
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 1000,
-   "waiver_position": 8,
+   "waiver_position": 7,
    "wins": 8
   },
   "starters": [
@@ -784,7 +784,7 @@
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 828,
-   "waiver_position": 11,
+   "waiver_position": 10,
    "wins": 9
   },
   "starters": [
@@ -833,15 +833,13 @@
    "6790",
    "8112",
    "8126",
-   "8161",
    "9228",
    "9500",
    "9754",
    "WAS"
   ],
   "reserve": [
-   "8126",
-   "8161"
+   "8126"
   ],
   "roster_id": 12,
   "settings": {
@@ -855,11 +853,11 @@
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 1000,
-   "waiver_position": 10,
+   "waiver_position": 9,
    "wins": 5
   },
   "starters": [
-   "4046",
+   "9228",
    "6790",
    "4034",
    "12519",

@@ -1,0 +1,56 @@
+{
+ "covered_keys": [],
+ "fetches": [
+  "2026-12-22T18:01:47-05:00"
+ ],
+ "kind": "rank",
+ "last_success": "2026-12-22T18:01:47-05:00",
+ "lists": {
+  "DEF": {"ARI":30,"ATL":21,"BAL":10,"BUF":22,"CAR":13,"CHI":18,"CIN":8,"CLE":9,"DAL":32,"DEN":19,"DET":5,"GB":24,"HOU":1,"IND":31,"JAX":17,"KC":25,"LAC":12,"LAR":16,"LV":27,"MIA":26,"MIN":2,"NE":15,"NO":6,"NYG":29,"NYJ":7,"PHI":28,"PIT":11,"SEA":4,"SF":14,"TB":3,"TEN":23,"WAS":20}
+ },
+ "no_projection_ids": [],
+ "published_at": "2026-12-22T22:45:01+00:00",
+ "rows": {
+  "ARI": {"ave":{"DEF":30.0},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8000","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":30},"std":{"DEF":0.58},"team":"ARI"},
+  "ATL": {"ave":{"DEF":20.83},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8010","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":21},"std":{"DEF":1.86},"team":"ATL"},
+  "BAL": {"ave":{"DEF":10.5},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8020","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":10},"std":{"DEF":1.5},"team":"BAL"},
+  "BUF": {"ave":{"DEF":22.33},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8030","kickoff":"2026-12-25T16:30:00-05:00","ranks":{"DEF":22},"std":{"DEF":1.7},"team":"BUF"},
+  "CAR": {"ave":{"DEF":11.67},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8040","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":13},"std":{"DEF":2.13},"team":"CAR"},
+  "CHI": {"ave":{"DEF":19.17},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8050","kickoff":"2026-12-25T13:00:00-05:00","ranks":{"DEF":18},"std":{"DEF":1.57},"team":"CHI"},
+  "CIN": {"ave":{"DEF":9.17},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8060","kickoff":"2026-12-26T16:30:00-05:00","ranks":{"DEF":8},"std":{"DEF":1.57},"team":"CIN"},
+  "CLE": {"ave":{"DEF":10.17},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8070","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":9},"std":{"DEF":2.67},"team":"CLE"},
+  "DAL": {"ave":{"DEF":31.5},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8080","kickoff":"2026-12-27T20:20:00-05:00","ranks":{"DEF":32},"std":{"DEF":0.5},"team":"DAL"},
+  "DEN": {"ave":{"DEF":19.33},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8090","kickoff":"2026-12-25T16:30:00-05:00","ranks":{"DEF":19},"std":{"DEF":1.11},"team":"DEN"},
+  "DET": {"ave":{"DEF":5.5},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8100","kickoff":"2026-12-28T20:15:00-05:00","ranks":{"DEF":5},"std":{"DEF":0.76},"team":"DET"},
+  "GB": {"ave":{"DEF":23.83},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8110","kickoff":"2026-12-25T13:00:00-05:00","ranks":{"DEF":24},"std":{"DEF":0.69},"team":"GB"},
+  "HOU": {"ave":{"DEF":1.33},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8120","kickoff":"2026-12-24T20:15:00-05:00","ranks":{"DEF":1},"std":{"DEF":0.75},"team":"HOU"},
+  "IND": {"ave":{"DEF":31.5},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8130","kickoff":"2026-12-26T16:30:00-05:00","ranks":{"DEF":31},"std":{"DEF":0.76},"team":"IND"},
+  "JAX": {"ave":{"DEF":17.5},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8140","kickoff":"2026-12-27T20:20:00-05:00","ranks":{"DEF":17},"std":{"DEF":1.61},"team":"JAX"},
+  "KC": {"ave":{"DEF":24.33},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8150","kickoff":"2026-12-27T16:25:00-05:00","ranks":{"DEF":25},"std":{"DEF":1.37},"team":"KC"},
+  "LAC": {"ave":{"DEF":11.33},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8250","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":12},"std":{"DEF":2.75},"team":"LAC"},
+  "LAR": {"ave":{"DEF":14.5},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8280","kickoff":"2026-12-25T20:15:00-05:00","ranks":{"DEF":16},"std":{"DEF":0.96},"team":"LAR"},
+  "LV": {"ave":{"DEF":26.67},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8220","kickoff":"2026-12-27T16:05:00-05:00","ranks":{"DEF":27},"std":{"DEF":0.94},"team":"LV"},
+  "MIA": {"ave":{"DEF":25.17},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8160","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":26},"std":{"DEF":2.73},"team":"MIA"},
+  "MIN": {"ave":{"DEF":2.0},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8170","kickoff":"2026-12-26T20:00:00-05:00","ranks":{"DEF":2},"std":{"DEF":0.0},"team":"MIN"},
+  "NE": {"ave":{"DEF":13.67},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8180","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":15},"std":{"DEF":1.7},"team":"NE"},
+  "NO": {"ave":{"DEF":6.17},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8190","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":6},"std":{"DEF":1.57},"team":"NO"},
+  "NYG": {"ave":{"DEF":28.0},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8200","kickoff":"2026-12-28T20:15:00-05:00","ranks":{"DEF":29},"std":{"DEF":0.58},"team":"NYG"},
+  "NYJ": {"ave":{"DEF":8.33},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8210","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":7},"std":{"DEF":2.81},"team":"NYJ"},
+  "PHI": {"ave":{"DEF":28.0},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8230","kickoff":"2026-12-24T20:15:00-05:00","ranks":{"DEF":28},"std":{"DEF":2.0},"team":"PHI"},
+  "PIT": {"ave":{"DEF":11.17},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8240","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":11},"std":{"DEF":2.03},"team":"PIT"},
+  "SEA": {"ave":{"DEF":4.5},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8260","kickoff":"2026-12-25T20:15:00-05:00","ranks":{"DEF":4},"std":{"DEF":1.12},"team":"SEA"},
+  "SF": {"ave":{"DEF":13.33},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8270","kickoff":"2026-12-27T16:25:00-05:00","ranks":{"DEF":14},"std":{"DEF":2.56},"team":"SF"},
+  "TB": {"ave":{"DEF":4.5},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8290","kickoff":"2026-12-27T13:00:00-05:00","ranks":{"DEF":3},"std":{"DEF":2.14},"team":"TB"},
+  "TEN": {"ave":{"DEF":23.83},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8300","kickoff":"2026-12-27T16:05:00-05:00","ranks":{"DEF":23},"std":{"DEF":1.07},"team":"TEN"},
+  "WAS": {"ave":{"DEF":19.33},"fetched_at":"2026-12-22T18:01:47-05:00","fp_id":"8310","kickoff":"2026-12-26T20:00:00-05:00","ranks":{"DEF":20},"std":{"DEF":1.25},"team":"WAS"}
+ },
+ "schema_version": 2,
+ "source": "fp_def",
+ "universe": {
+  "DEF": {
+   "complete": false,
+   "depth": 32
+  }
+ },
+ "week": 16
+}

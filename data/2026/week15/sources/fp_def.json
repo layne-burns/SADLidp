@@ -1,0 +1,56 @@
+{
+ "covered_keys": [],
+ "fetches": [
+  "2026-12-22T22:10:10-05:00"
+ ],
+ "kind": "rank",
+ "last_success": "2026-12-22T22:10:10-05:00",
+ "lists": {
+  "DEF": {"ARI":25,"ATL":22,"BAL":15,"BUF":26,"CAR":29,"CHI":27,"CIN":18,"CLE":10,"DAL":32,"DEN":4,"DET":16,"GB":3,"HOU":9,"IND":20,"JAX":14,"KC":2,"LAC":31,"LAR":17,"LV":28,"MIA":30,"MIN":12,"NE":21,"NO":19,"NYG":13,"NYJ":11,"PHI":24,"PIT":7,"SEA":1,"SF":5,"TB":6,"TEN":23,"WAS":8}
+ },
+ "no_projection_ids": [],
+ "published_at": "2026-12-20T17:58:09+00:00",
+ "rows": {
+  "ARI": {"ave":{"DEF":23.58},"backfill":true,"fp_id":"8000","ranks":{"DEF":25},"std":{"DEF":2.65},"team":"ARI"},
+  "ATL": {"ave":{"DEF":22.11},"backfill":true,"fp_id":"8010","ranks":{"DEF":22},"std":{"DEF":3.09},"team":"ATL"},
+  "BAL": {"ave":{"DEF":14.81},"backfill":true,"fp_id":"8020","ranks":{"DEF":15},"std":{"DEF":1.41},"team":"BAL"},
+  "BUF": {"ave":{"DEF":24.35},"backfill":true,"fp_id":"8030","ranks":{"DEF":26},"std":{"DEF":2.08},"team":"BUF"},
+  "CAR": {"ave":{"DEF":28.74},"backfill":true,"fp_id":"8040","ranks":{"DEF":29},"std":{"DEF":1.22},"team":"CAR"},
+  "CHI": {"ave":{"DEF":26.27},"backfill":true,"fp_id":"8050","ranks":{"DEF":27},"std":{"DEF":2.69},"team":"CHI"},
+  "CIN": {"ave":{"DEF":18.54},"backfill":true,"fp_id":"8060","ranks":{"DEF":18},"std":{"DEF":3.14},"team":"CIN"},
+  "CLE": {"ave":{"DEF":10.27},"backfill":true,"fp_id":"8070","ranks":{"DEF":10},"std":{"DEF":1.77},"team":"CLE"},
+  "DAL": {"ave":{"DEF":30.75},"backfill":true,"fp_id":"8080","ranks":{"DEF":32},"std":{"DEF":1.15},"team":"DAL"},
+  "DEN": {"ave":{"DEF":4.68},"backfill":true,"fp_id":"8090","ranks":{"DEF":4},"std":{"DEF":1.53},"team":"DEN"},
+  "DET": {"ave":{"DEF":17.35},"backfill":true,"fp_id":"8100","ranks":{"DEF":16},"std":{"DEF":1.51},"team":"DET"},
+  "GB": {"ave":{"DEF":3.05},"backfill":true,"fp_id":"8110","ranks":{"DEF":3},"std":{"DEF":1.18},"team":"GB"},
+  "HOU": {"ave":{"DEF":9.16},"backfill":true,"fp_id":"8120","ranks":{"DEF":9},"std":{"DEF":2.22},"team":"HOU"},
+  "IND": {"ave":{"DEF":21.43},"backfill":true,"fp_id":"8130","ranks":{"DEF":20},"std":{"DEF":2.54},"team":"IND"},
+  "JAX": {"ave":{"DEF":14.54},"backfill":true,"fp_id":"8140","ranks":{"DEF":14},"std":{"DEF":1.35},"team":"JAX"},
+  "KC": {"ave":{"DEF":2.46},"backfill":true,"fp_id":"8150","ranks":{"DEF":2},"std":{"DEF":1.03},"team":"KC"},
+  "LAC": {"ave":{"DEF":30.56},"backfill":true,"fp_id":"8250","ranks":{"DEF":31},"std":{"DEF":1.54},"team":"LAC"},
+  "LAR": {"ave":{"DEF":17.7},"backfill":true,"fp_id":"8280","ranks":{"DEF":17},"std":{"DEF":2.25},"team":"LAR"},
+  "LV": {"ave":{"DEF":27.14},"backfill":true,"fp_id":"8220","ranks":{"DEF":28},"std":{"DEF":2.34},"team":"LV"},
+  "MIA": {"ave":{"DEF":30.47},"backfill":true,"fp_id":"8160","ranks":{"DEF":30},"std":{"DEF":1.2},"team":"MIA"},
+  "MIN": {"ave":{"DEF":11.16},"backfill":true,"fp_id":"8170","ranks":{"DEF":12},"std":{"DEF":1.62},"team":"MIN"},
+  "NE": {"ave":{"DEF":21.59},"backfill":true,"fp_id":"8180","ranks":{"DEF":21},"std":{"DEF":2.58},"team":"NE"},
+  "NO": {"ave":{"DEF":19.49},"backfill":true,"fp_id":"8190","ranks":{"DEF":19},"std":{"DEF":3.41},"team":"NO"},
+  "NYG": {"ave":{"DEF":11.81},"backfill":true,"fp_id":"8200","ranks":{"DEF":13},"std":{"DEF":1.75},"team":"NYG"},
+  "NYJ": {"ave":{"DEF":10.73},"backfill":true,"fp_id":"8210","ranks":{"DEF":11},"std":{"DEF":3.12},"team":"NYJ"},
+  "PHI": {"ave":{"DEF":23.65},"backfill":true,"fp_id":"8230","ranks":{"DEF":24},"std":{"DEF":2.63},"team":"PHI"},
+  "PIT": {"ave":{"DEF":7.73},"backfill":true,"fp_id":"8240","ranks":{"DEF":7},"std":{"DEF":1.98},"team":"PIT"},
+  "SEA": {"ave":{"DEF":1.22},"backfill":true,"fp_id":"8260","ranks":{"DEF":1},"std":{"DEF":0.47},"team":"SEA"},
+  "SF": {"ave":{"DEF":5.49},"backfill":true,"fp_id":"8270","ranks":{"DEF":5},"std":{"DEF":1.54},"team":"SF"},
+  "TB": {"ave":{"DEF":5.65},"backfill":true,"fp_id":"8290","ranks":{"DEF":6},"std":{"DEF":1.79},"team":"TB"},
+  "TEN": {"ave":{"DEF":22.78},"backfill":true,"fp_id":"8300","ranks":{"DEF":23},"std":{"DEF":3.11},"team":"TEN"},
+  "WAS": {"ave":{"DEF":8.59},"backfill":true,"fp_id":"8310","ranks":{"DEF":8},"std":{"DEF":1.95},"team":"WAS"}
+ },
+ "schema_version": 2,
+ "source": "fp_def",
+ "universe": {
+  "DEF": {
+   "complete": false,
+   "depth": 32
+  }
+ },
+ "week": 15
+}

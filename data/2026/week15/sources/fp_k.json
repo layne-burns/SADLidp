@@ -1,0 +1,57 @@
+{
+ "covered_keys": [],
+ "fetches": [
+  "2026-12-22T22:10:10-05:00"
+ ],
+ "kind": "rank",
+ "last_success": "2026-12-22T22:10:10-05:00",
+ "lists": {
+  "K": {"10937":30,"10955":23,"11261":22,"11533":7,"11539":21,"11653":29,"11786":12,"11792":4,"12185":1,"1264":20,"12711":27,"12713":28,"12961":19,"13066":25,"13545":16,"13968":13,"1433":11,"2020":9,"2747":14,"3451":2,"3678":10,"4195":32,"5095":31,"5119":6,"5189":15,"5230":26,"6083":18,"6528":17,"6650":8,"7042":3,"7839":5,"7922":33,"8259":24}
+ },
+ "no_projection_ids": [],
+ "published_at": "2026-12-20T17:58:09+00:00",
+ "rows": {
+  "10937": {"ave":{"K":28.77},"backfill":true,"fp_id":"24009","ranks":{"K":30},"std":{"K":1.54},"team":"ATL"},
+  "10955": {"ave":{"K":23.18},"backfill":true,"fp_id":"25354","ranks":{"K":23},"std":{"K":2.51},"team":"ARI"},
+  "11261": {"ave":{"K":22.21},"backfill":true,"fp_id":"25713","ranks":{"K":22},"std":{"K":1.4},"team":"CLE"},
+  "11533": {"ave":{"K":8.37},"backfill":true,"fp_id":"26068","ranks":{"K":7},"std":{"K":2.83},"team":"DAL"},
+  "11539": {"ave":{"K":19.32},"backfill":true,"fp_id":"26075","ranks":{"K":21},"std":{"K":4.24},"team":"DET"},
+  "11653": {"ave":{"K":28.23},"backfill":true,"fp_id":"26444","ranks":{"K":29},"std":{"K":1.26},"team":"NO"},
+  "11786": {"ave":{"K":12.66},"backfill":true,"fp_id":"26475","ranks":{"K":12},"std":{"K":5.48},"team":"JAX"},
+  "11792": {"ave":{"K":4.39},"backfill":true,"fp_id":"26341","ranks":{"K":4},"std":{"K":2.18},"team":"MIN"},
+  "12185": {"ave":{"K":3.37},"backfill":true,"fp_id":"26763","ranks":{"K":1},"std":{"K":1.93},"team":"IND"},
+  "1264": {"ave":{"K":18.87},"backfill":true,"fp_id":"11465","ranks":{"K":20},"std":{"K":2.45},"team":"KC"},
+  "12711": {"ave":{"K":26.21},"backfill":true,"fp_id":"27534","ranks":{"K":27},"std":{"K":2.66},"team":"BAL"},
+  "12713": {"ave":{"K":28.54},"backfill":true,"fp_id":"27291","ranks":{"K":28},"std":{"K":2.34},"team":"NE"},
+  "12961": {"ave":{"K":18.76},"backfill":true,"fp_id":"27261","ranks":{"K":19},"std":{"K":3.39},"team":"CAR"},
+  "13066": {"ave":{"K":22.93},"backfill":true,"fp_id":"27798","ranks":{"K":25},"std":{"K":3.38},"team":"NYG"},
+  "13545": {"ave":{"K":14.87},"backfill":true,"fp_id":"28507","ranks":{"K":16},"std":{"K":5.7},"team":"GB"},
+  "13968": {"ave":{"K":12.84},"backfill":true,"fp_id":"28175","ranks":{"K":13},"std":{"K":3.47},"team":"WAS"},
+  "1433": {"ave":{"K":11.87},"backfill":true,"fp_id":"13274","ranks":{"K":11},"std":{"K":4.9},"team":"LAR"},
+  "2020": {"ave":{"K":11.05},"backfill":true,"fp_id":"13731","ranks":{"K":9},"std":{"K":2.28},"team":"CHI"},
+  "2747": {"ave":{"K":12.95},"backfill":true,"fp_id":"14003","ranks":{"K":14},"std":{"K":2.6},"team":"SEA"},
+  "3451": {"ave":{"K":3.89},"backfill":true,"fp_id":"15756","ranks":{"K":2},"std":{"K":3.67},"team":"HOU"},
+  "3678": {"ave":{"K":11.58},"backfill":true,"fp_id":"16026","ranks":{"K":10},"std":{"K":3.68},"team":"DEN"},
+  "4195": {"ave":{"K":31.11},"backfill":true,"fp_id":"16540","ranks":{"K":32},"std":{"K":1.54},"team":"PHI"},
+  "5095": {"ave":{"K":31.0},"backfill":true,"fp_id":"17420","ranks":{"K":31},"std":{"K":0.89},"team":"MIA"},
+  "5119": {"ave":{"K":5.21},"backfill":true,"fp_id":"17533","ranks":{"K":6},"std":{"K":2.95},"team":"NYJ"},
+  "5189": {"ave":{"K":14.5},"backfill":true,"fp_id":"17575","ranks":{"K":15},"std":{"K":4.84},"team":"SF"},
+  "5230": {"ave":{"K":24.68},"backfill":true,"fp_id":"17693","ranks":{"K":26},"std":{"K":5.34},"team":"PIT"},
+  "6083": {"ave":{"K":18.74},"backfill":true,"fp_id":"18545","ranks":{"K":18},"std":{"K":4.15},"team":"LV"},
+  "6528": {"ave":{"K":16.76},"backfill":true,"fp_id":"19028","ranks":{"K":17},"std":{"K":2.65},"team":"TEN"},
+  "6650": {"ave":{"K":9.16},"backfill":true,"fp_id":"19058","ranks":{"K":8},"std":{"K":2.24},"team":"TB"},
+  "7042": {"ave":{"K":4.16},"backfill":true,"fp_id":"19760","ranks":{"K":3},"std":{"K":2.63},"team":"BUF"},
+  "7839": {"ave":{"K":5.16},"backfill":true,"fp_id":"23297","ranks":{"K":5},"std":{"K":2.18},"team":"CIN"},
+  "7922": {"ave":{"K":27.88},"backfill":true,"fp_id":"23370","ranks":{"K":33},"std":{"K":2.57},"team":"WAS"},
+  "8259": {"ave":{"K":24.18},"backfill":true,"fp_id":"23901","ranks":{"K":24},"std":{"K":1.83},"team":"LAC"}
+ },
+ "schema_version": 2,
+ "source": "fp_k",
+ "universe": {
+  "K": {
+   "complete": false,
+   "depth": 33
+  }
+ },
+ "week": 15
+}

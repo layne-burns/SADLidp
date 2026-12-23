@@ -1,0 +1,7 @@
+{
+ "badges": {
+  "6528|START|12713": {"action":"add_drop","active":true,"badge":"START","drop":"1945","first_p":0.6,"first_seen":"2026-12-22T22:10:10-05:00","last_seen":"2026-12-22T22:10:10-05:00","lock_at":"2026-12-27T13:00:00-05:00","mu_over":7.383,"mu_w":9.216,"over":"12713","p":0.6,"reference":false,"sigma_out":5.0,"slot":"K","swing_over":4.82,"swing_w":5.29,"w":"6528","why":[]},
+  "8259|START|12713": {"action":"add_drop","active":true,"badge":"START","drop":"1945","first_p":0.609,"first_seen":"2026-12-22T22:10:10-05:00","last_seen":"2026-12-22T22:10:10-05:00","lock_at":"2026-12-27T13:00:00-05:00","mu_over":7.383,"mu_w":9.443,"over":"12713","p":0.609,"reference":false,"sigma_out":5.0,"slot":"K","swing_over":4.82,"swing_w":5.5,"w":"8259","why":[]}
+ },
+ "schema_version": 1
+}

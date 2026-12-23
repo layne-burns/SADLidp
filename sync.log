@@ -1,0 +1,16 @@
+sync: season 2026, target week 16, forced
+backfill: rotoballer_k week 1: not_yet_published (no week-1 article in the feed's first 3 pages); retried next sync
+backfill: rotoballer_k week 2: not_yet_published (no week-2 article in the feed's first 3 pages); retried next sync
+sync: backfilled Sleeper weeks [15]
+sync: backfilled ESPN weeks [15]
+sync: backfilled FantasyPros weeks [15]
+sync: backfilled RotoBaller weeks [15]
+sync: backfilled FantasyPros D/ST weeks [15]
+sync: backfilled Sleeper kickers weeks [15]
+sync: backfilled ESPN kickers weeks [15]
+sync: backfilled FantasyPros kickers weeks [15]
+sync: backfilled RotoBaller kickers weeks [15]
+sync: backfilled Sleeper defenses weeks [15]
+sync: backfilled FantasyPros defenses weeks [15]
+sync: synced (synced); season 2026, week 16
+sync: league crooked: rendered

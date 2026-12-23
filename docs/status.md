@@ -203,6 +203,23 @@ Rules: settled weeks only, and the definitions of `docs/eval-protocol.md`. Every
 
     None of them touches items 1–9 or any DL, LB or DB number.
 
+**Results (2026-12-15, settled weeks 1–13; full table in `docs/methods-review.md`, "Week-13 checkpoint results")**
+- [x] 1. Audit: no week excluded. Week 13 has no pre-waiver tiers log: GitHub's scheduler ran no sync inside that
+  window (it delivers 2–3 of the 8 scheduled runs a day), so figures built on the pre-waiver band have no week 13.
+- [x] 2. LB and DB form miss term: stays off (LB −0.21 ± 0.30, DB −0.10 ± 0.32).
+- [x] 3. DL "Sleeper-share" term: not adopted (fails all three conditions; pooled t −0.01).
+- [x] 4. Rousseau DL rule: fails (pooled t −1.46); the DL term stays for everyone.
+- [x] 5. Report-only items recorded.
+- [x] 6. **DL swing: reverted to 0 + 2.5·V** (pooled gain +0.0003 ± 0.0010, under 2 SE).
+- [x] 7. Kill switch: does not fire (t −1.06, leaning toward least squares); `projection_rule` stays "ls".
+- [x] 8. DL matchup: 2026 slope +0.22 (was +0.46 at week 10); pooled LOSO ΔMAE −0.031 ± 0.031. Season-end go/no-go.
+- [x] 10. K1: **`rotoballer_k` passes and leaves `untrusted`**; `sleeper_k`, `espn_k`, `fp_k` fail. K2, K3 recorded.
+- [x] §8: DEF1: `sleeper_def` and `fp_def` fail and stay untrusted. DEF2, DEF3 recorded.
+- **When the two changes apply:** the results PR (#31) could not be opened on 2026-12-15 and was opened on
+  2026-12-23, so weeks 15 and 16 ran on the settings before it. Both changes apply from the first week whose
+  pre-waiver page is synced after the merge; the merge belongs between weeks, never mid-week
+  (`docs/eval-protocol.md`, adoption rule 1).
+
 ## 7. Kickers and the position-first page (2026-11-17, owner decisions D23 and D24)
 Owner decisions, 2026-11-17:
 - **Kicker sources:** the five current sites (Sleeper, ESPN, FantasyPros, FantasyData, RotoBaller) plus CBS. FantasySharks, DraftSharks and the others looked at are not added now (SPEC D21).

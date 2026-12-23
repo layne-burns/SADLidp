@@ -41,13 +41,14 @@ lo = -0.8                   # floor = μ + lo·swing, ceiling = μ + hi·swing: 
 hi = 0.75
 
 [swing.a]                   # swing² = a + b · Σ (points per stat)² × projected stat; fitted on 2025 (`sadlidp backtest run`)
-DL = 4.3                    # DL re-fitted on 2025 + 2026 weeks 1–9 at the week-9 checkpoint (2026-11-17); LB, DB unchanged
+DL = 0.0                    # back to the 2025 fit at the week-13 checkpoint (2026-12-15): the week-9 re-fit (4.3 + 2.23·V)
+                            # missed its registered 2 SE pooled log-score rule (+0.0003 ± 0.0010); LB, DB unchanged
 LB = 18.0
 DB = 27.0
 K = 0.0                     # kickers: swing² = b · kicker_var (swing.py); see [swing.b] K and [swing.kicker]
 
 [swing.b]
-DL = 2.23
+DL = 2.5
 LB = 1.35
 DB = 0.65
 K = 0.85                    # measured 2026-11-21: real/model variance 0.92 Sleeper 2024–26 (n = 1,366), 0.84 in
@@ -86,7 +87,8 @@ fp_def = 2.0                # the team-defense rank source (its own group, D25)
 # sources whose archived/late rows don't count yet; Sleeper, ESPN and FP have passed for IDP (§13). The four
 # kicker archives have not been checked for pre-game values: their backfilled rows are stored and shown, but
 # only rows read live move the kicker weights until the check passes (docs/status.md).
-untrusted = ["sleeper_k", "espn_k", "fp_k", "rotoballer_k", "sleeper_def", "fp_def"]  # DEF archives: not checked yet
+# rotoballer_k left on 2026-12-15 (K1 passed, 74/74); sleeper_k, espn_k, fp_k (K1) and both DEF archives (DEF1) failed
+untrusted = ["sleeper_k", "espn_k", "fp_k", "sleeper_def", "fp_def"]
 
 [form]                      # the form term added to μ (SPEC §6.4): his earlier misses this season and his last game's snaps
 enabled = true

@@ -420,7 +420,7 @@ def test_kicker_shares_sit_beside_the_idp_ones(seasons):
     assert hist[0]["shares"] == {"Sleeper": 1.0} and hist[2]["shares"] == {"Sleeper": 0.5, "ESPN": 0.5}
     assert hist[3]["shares"] == pytest.approx({"Sleeper": 0.3, "ESPN": 0.3, "FantasyPros": 0.4})
     assert hist[3]["reason"].startswith("0 evaluated week")
-    assert ek["k_untrusted"] == ["Sleeper", "ESPN", "FantasyPros", "RotoBaller"]  # `[accuracy] untrusted`
+    assert ek["k_untrusted"] == ["Sleeper", "ESPN", "FantasyPros"]  # `[accuracy] untrusted` (RotoBaller passed K1)
     # measured live: archive rows of an untrusted source don't count, so Sleeper's weeks 1-2 are not in it
     now = ek["weights_now_k"]
     assert now is not None and now["weeks"] == [3, 4] and "Sleeper" in now["sources"]
@@ -449,8 +449,8 @@ def test_the_page_lists_k_beside_the_three_positions(seasons):
     assert "Live, DL, LB and DB:" in html and "Kickers, live:" in html
     assert "<b>Kickers</b> have their own sources and their own shares" in html
     assert "(week 4): Sleeper 30%, ESPN 30%, FantasyPros 40%." in html and "Kicker shares week by week" in html
-    assert "(Sleeper, ESPN, FantasyPros, RotoBaller) are shown on this page, marked as from the archive" in html
-    assert "do not count toward the kicker shares yet" in html
+    assert "(Sleeper, ESPN, FantasyPros) are shown on this page, marked as from the archive" in html
+    assert "do not count toward the kicker shares:" in html
     assert "<b>DL, LB and DB.</b> Each source's share" in html and "Sleeper 34%, ESPN 28%, FantasyPros 38%" in html
     assert "our 5 best against the actual top 5" in html and "<small>archive</small>" in html
     w1 = html[html.index('id="vpanel-w1"') : html.index('id="vpanel-w2"')]

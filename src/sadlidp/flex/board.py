@@ -108,6 +108,9 @@ def build(fdir: Path, sc: dict, cfg: dict, *, client, sleeper, season: int, week
     def kickoff_of(pid: str) -> datetime | None:
         return status_of(pid).kickoff
 
+    # SADL pays its tight ends an extra half point a catch, which no expert list knows about (used at the ranks below)
+    bonus_sc = {k: v for k, v in sc.items() if k.startswith("bonus_rec_")}
+    bonuses: dict[str, dict[str, float]] = {}
     rank_sources: dict[str, tuple] = {}
     for name, (module, kind) in FLEX_SOURCES.items():
         table = src_cfg.get(name) or {}
@@ -154,9 +157,13 @@ def build(fdir: Path, sc: dict, cfg: dict, *, client, sleeper, season: int, week
             continue
         board.values[name] = {pid: scoring.points(r.get("stats") or {}, sc) for pid, r in rows.items()
                               if pid in eligible}  # fmt: skip
+        bonuses[name] = {pid: scoring.points(rows[pid].get("stats") or {}, bonus_sc) for pid in board.values[name]}
         board.placeholders[name] = set(stored.get("no_projection_ids") or [])
 
-    p_means = projection_means(board.values, board.groups)
+    # Ranks become points on the projections' scale without the league's catch bonus, and each player's own projected
+    # bonus is added back. Left in, it would give SADL's tight ends about half a point too little (D27).
+    bonus = projection_means(bonuses, board.groups)
+    p_means = {pid: v - bonus[pid] for pid, v in projection_means(board.values, board.groups).items()}
     m_censor = int((cfg.get("censor") or {}).get("M", 10))
     for name, (rows, universe, since, members) in rank_sources.items():
 
@@ -166,8 +173,9 @@ def build(fdir: Path, sc: dict, cfg: dict, *, client, sleeper, season: int, week
                     and (not st.locked if since is None else st.kickoff > since))  # fmt: skip
 
         ranked = {pid: r for pid, r in rows.items() if pid in eligible}
-        board.values[name], board.rank_detail[name] = rank_values(ranked, p_means, lambda pid: FLEX, universe,
-                                                                 observed, m_censor, members)  # fmt: skip
+        mapped, board.rank_detail[name] = rank_values(ranked, p_means, lambda pid: FLEX, universe, observed, m_censor,
+                                                      members)  # fmt: skip
+        board.values[name] = {pid: v + bonus.get(pid, 0.0) for pid, v in mapped.items()}
         censored = sum(1 for d in board.rank_detail[name].values() if d.get("censored"))
         board.sources[name].update(censored=censored, mapped=len(board.values[name]) - censored)
     if not any(board.values.values()):

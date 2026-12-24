@@ -196,7 +196,7 @@
     played, the result. -#}
 {%- macro move(slot, m, s, full) %}
       <div class="sugg{% if s.reference %} ref{% endif %}">
-        {{ chip(s) }}{% if not full %} <span class="tag pos">{{ slot }}</span>{% endif %}
+        {{ chip(s) }}{% if not full %} <span class="tag pos">{{ label(slot) }}</span>{% endif %}
         <b>{{ s.player.name }}</b> <span class="sub">{{ s.player.team }} {{ opp(s.player) }}</span>
         · {{ '%.1f'|format(s.player.mu) }} pts
         {%- if s.over %}, {{ [(s.p * 100)|round|int, 99]|min }}% to outscore {{ m.names.get(s.over, 'your player') }}
@@ -352,7 +352,7 @@
     <h2 id="pos-h" class="vh">Positions</h2>
     <div class="tabs">
       {% for slot in slots %}<input type="radio" name="pos" id="tab-{{ slot }}"{% if loop.first %} checked{% endif %}>{% endfor %}
-      <div class="tabbar">{% for slot in slots %}<label for="tab-{{ slot }}">{{ slot }}</label>{% endfor %}</div>
+      <div class="tabbar">{% for slot in slots %}<label for="tab-{{ slot }}">{{ label(slot) }}</label>{% endfor %}</div>
       <p class="legend">Big number = projected points · ± = how far the sources disagree{% if d.swing %} · range = where 3 games in 5 land{% endif %}</p>
       {% for slot in slots %}{% set m = d.my_idps[slot] %}{% set pos = d.positions[slot] %}
       <div class="tabpanel" id="panel-{{ slot }}">
@@ -372,9 +372,11 @@
                 <div class="sub">{{ p.team or 'FA' }} {{ opp(p) }}{% if 'locked' not in p.unavailable %} · {{ p.tier|tier(pos.tier_count) }}{% endif %}</div></div>
               <div class="pts">{{ pts(p) }}</div>
 {{ card_close(p) }}
-            {% else %}<li class="item"><div class="row"><span class="sub">No {{ slot }} rostered</span></div></li>{% endfor %}
+            {% else %}<li class="item"><div class="row"><span class="sub">No {{ label(slot) }} rostered</span></div></li>{% endfor %}
           </ul>
-          {% if slot == 'FLEX' %}<p class="note">"Start at" is the lineup with the highest total of projected points. Where two of your players are within a point or two, the choice is close to a coin flip: tap them and compare their ranges.</p>{% endif %}
+          {% if slot == 'FLEX' %}<p class="note">"Start at" is the lineup with the highest total of projected points. Where two of your players are within a point or two, the choice is close to a coin flip: tap them and compare their ranges.
+            {%- if d.flex and d.flex.super_flex == 'QB' %} Your superflex is left out: a quarterback has it, and quarterbacks aren't ranked here. (In this league a second starting quarterback projects above the best RB, WR or TE left over about 9 times in 10.)
+            {%- elif d.flex and d.flex.super_flex %} Your superflex is filled from this list: no quarterback who can play is in it.{% endif %}</p>{% endif %}
           {% if m.starter_locked %}<p class="note">Your {{ slot }} starter's game has started, so suggestions here are for reference.</p>{% endif %}
           {% for b in m.byes or [] %}<p class="note">Bye ahead: {{ b.name }} ({{ b.team }}) has a bye in week {{ b.week }}.</p>{% endfor %}
           {% for s in m.suggestions %}{{ move(slot, m, s, true) }}{% endfor %}
@@ -407,7 +409,7 @@
           {%- endif %}, last season 0.01), so treat these tiers as rough. Tap a DB to see his snap share and form; they say more than a point or two of projection. <a class="pad" href="stats.html#season">More</a></p>
         {%- endif %}
         {% if slot == 'FLEX' -%}
-        <p class="note dbnote">RB, WR and TE in one list, in this league's own scoring. Projections order the best 150 flex players fairly well (rank correlation 0.48 in each of 2024, 2025 and 2026) but waiver-level players only weakly (0.23 to 0.24 in 2024 and 2025): a waiver player projected 1 to 2 points above another outscored him 60% of the time, and 2 to 3 points above, 65%. Treat these tiers as rough.</p>
+        <p class="note dbnote">RB, WR and TE in one list, in this league's own scoring. Projections order the best 150 of them fairly well (rank correlation about 0.47 to 0.48 in 2024, 2025 and 2026) but waiver-level players only weakly (0.21 to 0.27): a waiver player projected 1 to 2 points above another outscored him about 60% of the time, and 2 to 3 points above, about 65%. Treat these tiers as rough.</p>
         {%- endif %}
         {% if slot == 'K' and d.kicker and d.kicker.one_point_edge -%}
         <p class="note dbnote">Kickers are hard to tell apart. With a typical game-to-game swing of {{ '%.1f'|format(d.kicker.swing or d.kicker.sigma_out) }} points, a kicker projected 1 point higher outscores the other only about {{ (d.kicker.one_point_edge * 100)|round|int }}% of the time, so treat these tiers as rough.
@@ -428,8 +430,8 @@
             {% endfor %}
           </ul>
         </div>
-        {% else %}<p class="note">No available {{ slot }} with a projection this week.</p>{% endfor %}
-        {% if pos.hidden > 0 %}<p class="hidden-note">{{ pos.hidden }} more available {{ slot }} not shown.</p>{% endif %}
+        {% else %}<p class="note">No available {{ label(slot) }} with a projection this week.</p>{% endfor %}
+        {% if pos.hidden > 0 %}<p class="hidden-note">{{ pos.hidden }} more available {{ label(slot) }} not shown.</p>{% endif %}
         {% if pos.no_projection > 0 %}<p class="hidden-note">{{ pos.no_projection }} available {{ slot }} {{ 'has' if pos.no_projection == 1 else 'have' }} no projection this week.</p>{% endif %}
         {% if pos.played %}
         <div class="card played">
@@ -551,7 +553,7 @@
       <ul class="howto">
         <li>Points are {{ lg.short }} scoring.</li>
         <li>± is how much the sources disagree, not game-to-game luck; START/UPGRADE odds include game-to-game swing{% if d.swing %}, each player's own from his projected stat mix (the small floor–ceiling under his points: one game in five below, one in five above), or{% endif %} the position's typical spread (σ<sub>out</sub>
-          {%- for slot in slots if d.sigma_out[slot] is defined %} {{ slot }} {{ d.sigma_out[slot] }}{{ ',' if not loop.last else '' }}{% endfor %}).</li>
+          {%- for slot in slots if d.sigma_out[slot] is defined %} {{ label(slot) }} {{ d.sigma_out[slot] }}{{ ',' if not loop.last else '' }}{% endfor %}).</li>
         <li>Tiers group players statistically indistinguishable from each tier's best.</li>
         {% if idp_slots %}<li>Form: once a player has played this season, his number also carries his earlier misses (shrunk toward 0) and his last game's share of his team's defensive snaps; tap him to see both.</li>{% endif %}
         {% if 'K' in slots -%}
@@ -563,8 +565,8 @@
         <li>Defense moves: the league sets no limit on defenses, so only roster room counts. With a free roster spot you just add; with a full roster you drop your other defense (with no other playable one, one of yours that can't play this week, usually on bye), or swap the new one for your starter.</li>
         {%- endif %}
         {%- if 'FLEX' in slots %}
-        <li>Flex: every RB, WR and TE in one list, in this league's own scoring{% if d.flex and d.flex.experts %} (Sleeper's projection blended with FantasyPros' ranking by {{ d.flex.experts }} experts){% endif %}. No form is added. A player's range grows with his projection: the more he is projected for, the more his week can swing.</li>
-        <li>Flex moves: a START means the player would be in your best lineup and would outscore the one he replaces at least {{ ((d.flex.threshold if d.flex else 0.6) * 100)|round|int }}% of the time. No league limits its backs and receivers, so only roster room counts; with a full roster the drop is yours to choose.</li>
+        <li>{{ flex_word }}: every RB, WR and TE in one list, in this league's own scoring{% if d.flex and d.flex.experts %} (Sleeper's projection blended with FantasyPros' ranking by {{ d.flex.experts }} experts){% endif %}. No form is added. A player's range grows with his projection: the more he is projected for, the more his week can swing.</li>
+        <li>{{ flex_word }} moves: a START means the player would be in your best lineup and would outscore the one he replaces at least {{ ((d.flex.threshold if d.flex else 0.6) * 100)|round|int }}% of the time. No league limits its backs and receivers, so only roster room counts; with a full roster the drop is yours to choose.</li>
         {%- endif %}
         <li>Matched: the share of a source's players with an NFL team that were matched to a Sleeper player (unmatched ones are listed, never dropped silently).</li>
         <li>* Projection first captured after kickoff, so it can't be proven pre-game; Sleeper's projections haven't been seen to change once games start.</li>
@@ -575,8 +577,8 @@
   <details class="fold">
     <summary><h2>Sources</h2>
       <small>
-        {%- for g in source_groups %}{% if source_groups|length > 1 %}{{ {'idp': 'IDP', 'k': 'kickers', 'def': 'defenses', 'flex': 'flex'}[g.key] }} {% endif %}{{ g.used }} of {{ g.rows|length }} in{{ ' · ' if not loop.last else '' }}{% endfor %}
-        {%- for g in source_groups %}{% for name, s in g.out[:2] %} · {{ s.label or name }}{{ {'k': ' (kickers)', 'def': ' (defenses)', 'flex': ' (flex)'}.get(g.key, '') }} {{ src_status(s, true) }}{% endfor %}{% endfor -%}
+        {%- for g in source_groups %}{% if source_groups|length > 1 %}{{ {'idp': 'IDP', 'k': 'kickers', 'def': 'defenses', 'flex': flex_word|replace('Flex', 'flex')}[g.key] }} {% endif %}{{ g.used }} of {{ g.rows|length }} in{{ ' · ' if not loop.last else '' }}{% endfor %}
+        {%- for g in source_groups %}{% for name, s in g.out[:2] %} · {{ s.label or name }}{{ {'k': ' (kickers)', 'def': ' (defenses)', 'flex': ' (' ~ flex_word|replace('Flex', 'flex') ~ ')'}.get(g.key, '') }} {{ src_status(s, true) }}{% endfor %}{% endfor -%}
       </small></summary>
     <div class="foldbody">
       <div class="scroll"><table class="sources">

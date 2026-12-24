@@ -48,6 +48,19 @@ def test_roster_slots_and_the_real_lineup_are_read_from_sleeper():
     assert lineup.real_lineup(RP, None) is None and lineup.real_lineup(RP, []) is None
 
 
+def test_a_superflex_is_the_quarterbacks_while_one_who_can_play_is_in_it():
+    sadl, pos = ["QB", "RB", "WR", "TE", "SUPER_FLEX", "K"], {"r1": "RB", "r2": "RB", "w1": "WR", "t1": "TE"}
+
+    def read(last, can_play=lambda pid: True):
+        starters = None if last is None else ["q1", "r1", "w1", "t1", last, "k"]
+        return lineup.this_weeks_slots(sadl, starters, pos, can_play)[4]
+
+    assert read("q2") == "QB" and read(None) == "QB"  # a quarterback has it; no lineup known: taken to be his
+    assert read("r2") == FLEX and read("0") == FLEX  # a back has it; nobody does
+    assert read("q2", can_play=lambda pid: pid != "q2") == FLEX  # its quarterback is out or on bye
+    assert lineup.this_weeks_slots(RP, None, pos, lambda pid: True) == RP  # a league without one: unchanged
+
+
 def test_the_greedy_lineup_has_the_highest_total_of_any_legal_lineup():
     rng = random.Random(27)
     for _ in range(300):

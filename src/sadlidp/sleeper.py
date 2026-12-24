@@ -27,6 +27,7 @@ class Sleeper:
     def __init__(self, client: Client, cache_dir: Path | str = ".cache"):
         self.client = client
         self.cache_dir = Path(cache_dir)
+        self._flex: dict[tuple[int, int], tuple] = {}  # (season, week) -> the flex projections' answer
 
     def _required(self, label: str, url: str):
         r = self.client.get(url)
@@ -93,7 +94,12 @@ class Sleeper:
         return self._optional(f"{API}/projections/nfl/{season}/{week}?season_type=regular&{DEF_POSITIONS_QUERY}")
 
     def flex_projections(self, season: int, week: int):
-        return self._optional(f"{API}/projections/nfl/{season}/{week}?season_type=regular&{FLEX_POSITIONS_QUERY}")
+        """RB, WR and TE. Every league's flex stage reads the same answer, so one sync asks Sleeper for it once."""
+        key = (season, week)
+        if key not in self._flex:
+            url = f"{API}/projections/nfl/{season}/{week}?season_type=regular&{FLEX_POSITIONS_QUERY}"
+            self._flex[key] = self._optional(url)
+        return self._flex[key]
 
     def stats(self, season: int, week: int):
         """Weekly actual stats for every player, as {player_id: stats}."""

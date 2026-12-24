@@ -127,7 +127,8 @@ def replay_week(
         "sources": sources_cfg,
         "backfill": {**(cfg.get("backfill") or {}), "budget_s": 0},
         "leagues": {},
-    }  # a replay rebuilds the primary league's page only (D26)
+        "league": {**cfg["league"], "flex": False},
+    }  # a replay rebuilds the primary league's page only (D26), without its FLEX tab: flex/ keeps its own records (D27)
     lid = league["league_id"]
     routes = {
         f"{V1}/state/nfl": {"season": str(season), "season_type": "regular", "week": week, "display_week": week},

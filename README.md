@@ -4,7 +4,7 @@ Weekly streaming tiers for SADL ("Slow Ass Draft League") on Sleeper: the three 
 
 **Page:** https://layne-burns.github.io/SADLidp/
 
-The design and every decision behind it are in [SPEC.md](SPEC.md). Five IDP sources: two projections (Sleeper's own and the owner's public ESPN league, read logged out) and three rankings (FantasyPros' free weekly expert consensus, RotoBaller's Thursday-morning IDP article and FantasyData's weekly lists, each for DL, LB and DB). Kickers have six sources of their own: three projections (Sleeper, ESPN and CBS) and three rankings (FantasyPros, FantasyData and RotoBaller's weekly kicker article). The two sets are blended, weighted and graded apart, so nothing about kickers can move a DL, LB or DB number. No secrets.
+The design and every decision behind it are in [SPEC.md](SPEC.md). A second league (Kusch's Crooked League) has its own page at `/crooked/` for K, DEF and, since 2026-12-24, the offensive FLEX (RB/WR/TE in that league's own scoring; SPEC D27, `src/sadlidp/flex/`). Five IDP sources: two projections (Sleeper's own and the owner's public ESPN league, read logged out) and three rankings (FantasyPros' free weekly expert consensus, RotoBaller's Thursday-morning IDP article and FantasyData's weekly lists, each for DL, LB and DB). Kickers have six sources of their own: three projections (Sleeper, ESPN and CBS) and three rankings (FantasyPros, FantasyData and RotoBaller's weekly kicker article). The two sets are blended, weighted and graded apart, so nothing about kickers can move a DL, LB or DB number. No secrets.
 
 ## One-time setup
 1. **Settings → Pages → Build and deployment → Source: GitHub Actions.**

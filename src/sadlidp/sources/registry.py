@@ -39,6 +39,8 @@ DECLARED: dict[str, tuple[str, str, str]] = {
     "rotoballer_k": ("k", "rank", "RotoBaller"),
     "sleeper_def": ("def", "projection", "Sleeper"),  # team defenses (D25): their own group, like the kickers
     "fp_def": ("def", "rank", "FantasyPros"),
+    "sleeper_flex": ("flex", "projection", "Sleeper"),  # the offensive flex (D27): a league's own group, run by
+    "fp_flex": ("flex", "rank", "FantasyPros"),  # flex/ after that league's page, never by the shared sync loop
 }
 SIGNAL_LABELS = {"fp_dst": "FantasyPros D/ST"}
 
@@ -54,6 +56,12 @@ DEF_MODULES = (
     "sleeper_def",
     "fp_def",
 )  # one line per team-defense module that exists (ESPN, CBS, FantasyData, RotoBaller: after a live probe each)
+
+
+FLEX_MODULES = (
+    "sleeper_flex",
+    "fp_flex",
+)  # one line per flex module that exists (ESPN, CBS, FFToday, FantasyData: probed 2026-12-24, not registered)
 
 
 def _load(name: str):
@@ -75,7 +83,8 @@ SOURCES = {
 K_SOURCES = {name: (_load(name), DECLARED[name][1]) for name in DECLARED if name in K_MODULES}
 DEF_SOURCES = {name: (_load(name), DECLARED[name][1]) for name in DECLARED if name in DEF_MODULES}
 SIGNALS = {fp_dst.NAME: (fp_dst, "signal")}  # stored and backfilled, never blended (D18)
-BY_GROUP = {"idp": SOURCES, "k": K_SOURCES, "def": DEF_SOURCES}
+FLEX_SOURCES = {name: (_load(name), DECLARED[name][1]) for name in DECLARED if name in FLEX_MODULES}
+BY_GROUP = {"idp": SOURCES, "k": K_SOURCES, "def": DEF_SOURCES, "flex": FLEX_SOURCES}
 
 
 def sources_for(group: str) -> dict[str, tuple]:
@@ -84,7 +93,8 @@ def sources_for(group: str) -> dict[str, tuple]:
 
 
 def group_of_source(name: str) -> str:
-    """ "k" for a declared kicker source, "def" for a declared team-defense source; "idp" for everything else
+    """ "k" for a declared kicker source, "def" for a declared team-defense source, "flex" for a flex source
+    (D27); "idp" for everything else
     (an unknown name is an IDP source, as every source was before kickers, and so is the fp_dst signal)."""
     return DECLARED.get(name, ("idp",))[0]
 
@@ -111,4 +121,4 @@ def labels() -> dict[str, str]:
     idp = {name: label for name, (g, _kind, label) in DECLARED.items() if g == "idp"}
     kick = {name: label for name, (g, _kind, label) in DECLARED.items() if g == "k"}
     dfn = {name: label for name, (g, _kind, label) in DECLARED.items() if g == "def"}
-    return {**idp, **SIGNAL_LABELS, **kick, **dfn}
+    return {**idp, **SIGNAL_LABELS, **kick, **dfn}  # a flex source (D27) is labelled by flex/ from `DECLARED`

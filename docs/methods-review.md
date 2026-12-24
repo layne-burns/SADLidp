@@ -157,6 +157,24 @@ within a team's season, 544 team-games each); the σ floor, the 60:40 split and 
 | DEF3. DEF weights against their priors | DEF pool, the weeks the DEF weights count | α̂ ± leave-one-week-out margin against 0.6 | Report only; \|t\| ≥ 2.5 for a claim | Not run yet |
 | T1. Expected points-allowed tier points | Sleeper DEF archives 2024 and 2025, fit on one season, scored on the other | Paired within-week Spearman difference, SE by week | ≥ 2 SE better in both directions, MAE not worse by > 1 SE; owner adopts, never in Crooked's playoffs | **Run 2026-11-25: fails.** Fit 2024 → 2025 (537 team-games, 18 weeks): +0.017 ± 0.011 (t +1.6); fit 2025 → 2024 (541): −0.005 ± 0.009 (t −0.5). MAE −0.011 ± 0.020 and −0.003 ± 0.017. The tier of the mean stays. Re-test only with a third season that agrees in sign. |
 
+### Offensive flex (added 2026-12-24 with SPEC D27)
+The flex is a league's own scope (Crooked's scoring): its own sources, files and checks. Nothing here touches a
+DL, LB, DB, K or DEF number. Registered live checks FX1 to FX3: `docs/status.md` §9. Full write-up:
+`docs/research/flex.md`.
+
+**Fitted on past seasons, checked out of season:** the swing line, swing² = a_pos + b_pos·μ (2024 and 2025
+Sleeper archives; each season's fit predicts the other's spread within 0.97 to 1.09, and 2026's within 0.89 to
+1.10), and the range multipliers −0.84 and +0.73 (2026: 20.5% below, 59.4% inside, 20.1% above). **Priors:** the
+60:40 split, equal weights, the σ floor.
+
+**Screened while adding flex (2026-12-24), registered before the data was pulled, one analyst, not reproduced:**
+
+| Idea | Seasons, sample | Result | Verdict | Re-test only if |
+|---|---|---|---|---|
+| Sleeper's flex projection against results | 2024, 2025, 2026 archives in Crooked's scoring; best 150 who played, by week | Within-week rank correlation 0.478, 0.483, 0.481 (± 0.03 to 0.04); waiver band (ranks 101–175) 0.229 and 0.240 | Recorded as the size of the problem | — |
+| FantasyPros' flex ranking blended with the projection | 2026 weeks 1–15, players who kicked off after the list's last update | Blend − Sleeper +0.0128 ± 0.0049 (2 SE), ahead in 13 of 15 weeks; blend − experts +0.003 ± 0.006 | Adopted at the 60:40 prior with D27 | 6 live weeks settle (FX2) |
+| The IDP swing model (Poisson mix of the stat line) for flex | — | Not tried: the projection's size alone predicts the spread within 10% out of season | Not used | FX1's margin excludes 1.00 |
+
 **Screened while adding team defenses (2026-11-25), by one analyst, not reproduced:**
 
 | Idea | Seasons, sample | Result | Verdict | Re-test only if |

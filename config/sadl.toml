@@ -10,6 +10,7 @@ names = ["SADL", "Slow Ass Draft League"]
 [leagues.crooked]
 names = ["Kusch's Crooked League"]
 league_id = "1364651976209473536"  # 2026: a renewed league gets a new id; drop this line then and the name matches
+flex = true                 # also build its FLEX tab: RB, WR and TE in its own scoring (D27, flex/)
 
 [espn]
 league_id = "942104146"     # owner's public IDP league (Phase 3 source)
@@ -187,6 +188,23 @@ late_rows = false
 "30_39" = 34.4
 "40_49" = 44.4
 "50p" = 53.9
+
+[flex]                      # the offensive flex (D27): a league's own stage, only where [leagues.<key>] flex = true
+sigma_out = 5.0             # fallback only (SD of actual − projected over all flex players: 4.8 to 5.0, 2024–26)
+lo = -0.84                  # floor = μ + lo·swing, ceiling = μ + hi·swing: 1 game in 5 below, 1 in 5 above
+hi = 0.73                   # (20th and 80th percentiles on 2024–25; 2026 landed 20.5% / 59.4% / 20.1%)
+
+[flex.swing]                # swing² = a + b · μ per position, fitted on Sleeper's 2024 and 2025 archives in
+a = { RB = 1.96, WR = 2.82, TE = 1.39 }  # Crooked's scoring (docs/research/flex.md); out of season the predicted
+b = { RB = 4.16, WR = 4.21, TE = 4.01 }  # spread was 0.89 to 1.10 of the real one
+
+[sources.sleeper_flex]      # Sleeper projections, positions RB/WR/TE (own request), scored in the league's settings
+enabled = true
+late_rows = true
+
+[sources.fp_flex]           # FantasyPros weekly flex ECR in the scoring nearest the league's (one page a sync)
+enabled = true
+late_rows = false
 
 [censor]
 M = 10                      # unlisted players ranked up to depth + M by projection get a censored rank (SPEC §6.4)

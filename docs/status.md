@@ -319,5 +319,33 @@ Rules: `docs/eval-protocol.md`. One primary statistic each. Settled weeks only. 
     (t +1.6); fit 2025 → score 2024: −0.005 ± 0.009 (t −0.5); the MAE guardrail holds both ways. Not 2 SE better
     in either direction, so the tier of the projected mean stays (`docs/methods-review.md`).
 
+## 9. The offensive flex for Crooked (2026-12-24, owner request; SPEC D27)
+Owner request, 2026-12-24: "include flex for Kusch's league", more rankings and ways to rank, and ideas for
+precision; "Crooked is very important because lower of the toilet bowl has a punishment" (weeks 16 and 17).
+
+**Built** on branch `claude/flex-crooked` (from `main` at edbf397); not merged, not run live:
+- [x] A league-owned flex stage (D27, `src/sadlidp/flex/`): `sleeper_flex` and `fp_flex`, Crooked's own scoring,
+  the lineup rule, the FLEX tab, its own files. Opt-in: `[leagues.crooked] flex = true`.
+- [x] SADL and the shared consensus unchanged: offline, byte-identical with flex on or off; a flex failure costs
+  the tab alone (`tests/unit/test_flex_league.py`). 433 tests pass (405 before).
+- [x] Run offline on the real week-16 responses saved 2026-12-24: 442 players, both sources ok, the same numbers as
+  an independent prototype.
+- [ ] After merge: the first scheduled sync shows the tab. **Not yet seen running in Actions.**
+- [ ] Not built: QB; a flex recap and Stats page; flex claims in the FAAB line; matchup odds; ESPN, CBS, FFToday
+  and FantasyData as further flex voices (each after its own registered test). See `docs/research/flex.md`.
+
+**Registered flex checks (2026-12-24, before any flex result was graded by the pipeline)**
+
+Rules: `docs/eval-protocol.md`. One primary statistic each. Settled live weeks only (2026 has two left; these are
+for 2027 unless noted). Every result goes in the ledger.
+
+- **FX1. The flex range.** Pool: the 150 best by μ among flex players who played. σ_pred = √(σ_μ² + swing²) from
+  the frozen record. Primary: the spread ratio RMS((actual − μ)/σ_pred), aim 1.00, ± 2 SE by week. Report only
+  in-season; refit a and b at season end only if the margin excludes 1.00.
+- **FX2. The split.** α̂ for flex ± its leave-one-week-out margin against 0.6, once 6 live weeks have settled.
+  Report only; |t| ≥ 2.5 for a claim. No in-season change.
+- **FX3. Does a START pay?** Issued flex START suggestions: the share where the suggested player outscored the
+  one he would have replaced, against the mean of the stated odds. Report only below 30 suggestions.
+
 ## Owner questions still open
 - Vegas player props (would need an Odds API key): untested. Game lines (spread, total, implied points) were tested and rejected (ledger in `docs/methods-review.md`), apart from the DL game total, which stays shadow-only inside the DL matchup candidate.

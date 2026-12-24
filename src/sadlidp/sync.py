@@ -16,6 +16,10 @@ it always has; an extra league (`[leagues.<key>]`) writes only its own files und
 `data/leagues/<key>/<season>/`, shows only the slots its roster starts, and is rendered only where its scoring
 equals the primary league's on every key its groups' lines carry. An extra league that fails never touches
 the primary league's files, page or banners.
+
+The offensive flex (D27) is not part of that one consensus: RB, WR and TE are scored differently in every
+league, so a league that asks for it (`[leagues.<key>] flex = true`) gets its own flex stage after its page is
+rendered (flex/), in its own scoring and with its own files. Nothing above that call knows flex exists.
 """
 
 from __future__ import annotations
@@ -1049,9 +1053,10 @@ def run_sync(
             out.pop("kicker", None)
         return out
 
-    def render(lg: LeagueView, page_warnings: list[str]) -> None:
+    def render(lg: LeagueView, page_warnings: list[str]) -> list | None:
         """One league's page and logs from the shared consensus: its waiver pool, tiers, roster panel and
-        suggestions, written under `lg.base` (`data_dir` for the primary league)."""
+        suggestions, written under `lg.base` (`data_dir` for the primary league). Returns my real lineup this
+        week (Sleeper's `starters`, None when unknown), for a stage that runs after the page (flex/)."""
         league, settings, user_id, rosters, page_slots = lg.league, lg.settings, lg.user_id, lg.rosters, lg.slots
         lwdir = storage.week_dir(lg.base, season, week)
         # waiver pool and tiers
@@ -1337,6 +1342,7 @@ def run_sync(
                 "scoring_settings": lg.sc,
             },
         )
+        return my_matchup.get("starters")
 
     render(LeagueView(None, league, settings, user_id, rosters, page_slots, data_dir, sc), warnings)
     backfilled = shared["backfilled"]
@@ -1374,8 +1380,15 @@ def run_sync(
                 log(f"sync: league {key} skipped: {why}")
                 continue
             page_warnings = [t for g, t in tagged if g is None or g in view.groups]
-            render(view, page_warnings)
+            starters = render(view, page_warnings)
             extra[key] = {"status": "rendered", "slots": list(view.slots), "warnings": page_warnings}
+            from . import flex as flexmod  # imported here, not at the top: flex/ builds on this module's helpers
+
+            if flexmod.wanted(table, view.league):  # the league's own FLEX tab, in its own scoring (D27)
+                extra[key]["flex"] = flexmod.run_guarded(
+                    view, cfg, log, client=client, sleeper=sleeper, season=season, week=week, now=now,
+                    players=players, status_of=status_of, sched=sched, crosswalk=xwalk, starters=starters,
+                    live_stats=shared["live"][0], prewaiver=bool(window and window.kind == "pre-waiver"))  # fmt: skip
         except Exception as e:  # a failing extra league never touches the primary league's files or page
             log(traceback.format_exc())
             extra[key] = {"status": "failed", "reason": f"{type(e).__name__}: {e}"}

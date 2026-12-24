@@ -18,7 +18,7 @@ from pathlib import Path
 from jinja2 import Environment, PackageLoader
 
 from .. import league_tx, stats, storage, weeklog
-from ..positions import DEF, IDP_SLOTS, ROOM_SLOTS, SLOTS, K
+from ..positions import DEF, FLEX, IDP_SLOTS, PAGE_SLOTS, ROOM_SLOTS, SLOTS, K
 from ..schedule import ET, Schedule
 
 ACTION_TEXT = {
@@ -77,6 +77,16 @@ def final_results(wdir: Path, scoring_settings: dict) -> tuple[dict | None, bool
     return results, provisional
 
 
+def flex_results(wdir: Path, sc: dict) -> dict:
+    """A past week's flex results in the league's own points (D27), from the `flex/actuals.json` under its week
+    folder. Until that file is saved, a flex player's result is "unavailable", never "did not play"."""
+    ids = (storage.read_json(wdir / "flex" / "frozen.json") or {}).get("players") or {}
+    act = storage.read_json(wdir / "flex" / "actuals.json")
+    if act is None:
+        return {pid: {"pts": None, "state": "unavailable"} for pid in ids}
+    return {pid: weeklog.stat_result(line, sc, final=True) for pid, line in (act.get("stats") or {}).items()}
+
+
 def overlay_results(data: dict, results: dict) -> None:
     """Put final scores on every card of a past week's page; recompute suggestion outcomes."""
 
@@ -108,9 +118,9 @@ def report_card(data: dict, view: dict | None, week: int, provisional: bool, sea
     miss that week for comparison; the suggestions that paid off, counted as decisions (from the Stats page's
     view of the week: the decision log, or the rebuilt page), and the season so far; and the biggest beat,
     shortfall, best and worst call. `data` is the week's page with its final scores overlaid. Every total, beat,
-    shortfall and call is DL/LB/DB only; your rostered kickers are listed apart in `kickers` and your team
-    defenses in `defenses`, never summed in."""
-    mine, kickers, defenses = [], [], []
+    shortfall and call is DL/LB/DB only; your rostered kickers are listed apart in `kickers`, your team
+    defenses in `defenses` and your flex players (D27) in `flex`, never summed in."""
+    mine, kickers, defenses, flex = [], [], [], []
     for slot, m in (data.get("my_idps") or {}).items():
         for p in m.get("players") or []:
             if p.get("reserve") or p.get("taxi"):
@@ -119,11 +129,15 @@ def report_card(data: dict, view: dict | None, week: int, provisional: bool, sea
             pts = r.get("pts") if r.get("state") == "final" else None
             row = {"name": p.get("name"), "slot": slot, "mu": p.get("mu"), "pts": pts, "state": r.get("state"),
                    "diff": pts - p["mu"] if pts is not None and p.get("mu") is not None else None}  # fmt: skip
+            if slot == FLEX:
+                flex.append({**row, "pos": p.get("pos"), "starts": p.get("starts")})
+                continue
             (kickers if slot == K else defenses if slot == DEF else mine).append(row)
     mine.sort(key=lambda x: ("DL LB DB".split().index(x["slot"]) if x["slot"] in ("DL", "LB", "DB") else 3,
                              -(x["pts"] or -1.0)))  # fmt: skip
     kickers.sort(key=lambda x: -(x["pts"] or -1.0))
     defenses.sort(key=lambda x: -(x["pts"] or -1.0))
+    flex.sort(key=lambda x: (not x["starts"], -(x["pts"] or -1.0)))  # the suggested lineup first
     both = [x for x in mine if x["diff"] is not None]
     sugg = (view or {}).get("suggestions") or {}
     calls = [e for e in sugg.get("list") or []  # the badge that stands for each decision (§6.8)
@@ -145,6 +159,7 @@ def report_card(data: dict, view: dict | None, week: int, provisional: bool, sea
         "players": mine,
         "kickers": kickers,
         "defenses": defenses,
+        "flex": flex,
         "projected": sum(x["mu"] for x in both),
         "scored": sum(x["pts"] for x in both),
         "counted": len(both),
@@ -189,7 +204,7 @@ def _action(badge: dict, names: dict, slot: str | None = None, open_spots=None) 
     roster room (`open_spots`: your free roster spots, None when unknown); every IDP text is as it always was."""
     action = badge.get("action")
     text = ACTION_TEXT.get(action, "")
-    if slot in ROOM_SLOTS:
+    if slot in ROOM_SLOTS or slot == FLEX:  # no position limit at flex either: roster room decides (D27)
         if action == "add" and not (isinstance(open_spots, int) and open_spots > 0):
             action = "add_unknown"
         text = K_ACTION_TEXT.get(action, text)
@@ -216,7 +231,7 @@ def _why(badge: dict, names: dict, slot: str) -> str:
 def page_slots(data: dict) -> tuple[str, ...]:
     """The positions a page shows: the ones its own data holds, in page order. A week synced before kickers
     were tracked (or replayed without a kicker source) has no K, so its page has three tabs and no K text."""
-    return tuple(s for s in SLOTS if s in (data.get("positions") or {}) and s in (data.get("my_idps") or {}))
+    return tuple(s for s in PAGE_SLOTS if s in (data.get("positions") or {}) and s in (data.get("my_idps") or {}))
 
 
 def this_week(data: dict, slots: tuple[str, ...]) -> dict:
@@ -245,7 +260,10 @@ def this_week(data: dict, slots: tuple[str, ...]) -> dict:
             for flag in p.get("flags") or []:
                 heads.append(f"{who} is questionable." if flag == "Q" else f"{who}: {flag}.")
         starter = next((p for p in players if p.get("role") == "starter"), None)
-        starters.append({"slot": slot, "p": starter})
+        if slot == FLEX:  # a lineup, not one starter (D27): each player with the slot the numbers give him
+            starters += [{"slot": p["starts"], "p": p} for p in players if p.get("starts")]
+        else:
+            starters.append({"slot": slot, "p": starter})
         if not players:
             heads.append(f"No {slot} rostered.")
         elif starter is None and all(s.get("over") for s in sugg):  # else the move's own line says so
@@ -264,10 +282,11 @@ def this_week(data: dict, slots: tuple[str, ...]) -> dict:
 
 def source_groups(sources: dict | None) -> list[dict]:
     """The Sources table in its groups (a kicker source carries `"group": "k"`, a team-defense source
-    `"group": "def"`; anything else is an IDP source),
+    `"group": "def"`, a flex source `"group": "flex"`; anything else is an IDP source),
     each with how many of its sources have rows on this page (`used`) and the ones that don't (`out`)."""
     groups = []
-    for key, title in (("idp", "IDP sources"), ("k", "Kicker sources"), ("def", "Team-defense sources")):
+    for key, title in (("idp", "IDP sources"), ("k", "Kicker sources"), ("def", "Team-defense sources"),
+                       ("flex", "Flex sources")):  # fmt: skip
         rows = [(name, s or {}) for name, s in (sources or {}).items() if (s or {}).get("group", "idp") == key]
         if rows:
             out = [(name, s) for name, s in rows if not s.get("rows_used") or s.get("stale")]
@@ -331,6 +350,7 @@ def build_site(data_dir: Path | str = "data", site_dir: Path | str = "site", cfg
         faab = league_tx.faab_summary(data_dir, latest[0], idp_ids, settings)
     else:
         own = page_slots(json.loads((weeks[-1][2] / "consensus.json").read_text(encoding="utf-8")))
+        own = tuple(s for s in own if s != FLEX)  # flex claims aren't counted: the shared players file has no RB/WR/TE
         ids = {pid: s for pid, s in stats._positions(shared / str(latest[0])).items() if s in own}
         faab = league_tx.faab_summary(data_dir, latest[0], ids, settings, count_slots=own)
         if faab:
@@ -343,6 +363,8 @@ def build_site(data_dir: Path | str = "data", site_dir: Path | str = "site", cfg
         results, provisional = final_results(wdir if primary else storage.week_dir(shared, season, week_of(wdir)), sc)
         if results is None:
             return data, None
+        if not primary:
+            results = {**results, **flex_results(wdir, sc)}
         overlay_results(data, results)
         return data, {"provisional": provisional}
 

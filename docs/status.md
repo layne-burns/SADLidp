@@ -319,5 +319,60 @@ Rules: `docs/eval-protocol.md`. One primary statistic each. Settled weeks only. 
     (t +1.6); fit 2025 → score 2024: −0.005 ± 0.009 (t −0.5); the MAE guardrail holds both ways. Not 2 SE better
     in either direction, so the tier of the projected mean stays (`docs/methods-review.md`).
 
+## 9. The offensive flex for Crooked (2026-12-24, owner request; SPEC D27)
+Owner request, 2026-12-24: "include flex for Kusch's league", more rankings and ways to rank, and ideas for
+precision; "Crooked is very important because lower of the toilet bowl has a punishment" (weeks 16 and 17).
+
+**Built** on branch `claude/flex-crooked` (from `main` at edbf397); not merged, not run live:
+- [x] A league-owned flex stage (D27, `src/sadlidp/flex/`): `sleeper_flex` and `fp_flex`, Crooked's own scoring,
+  the lineup rule, the FLEX tab, its own files. Opt-in: `[leagues.crooked] flex = true`.
+- [x] SADL and the shared consensus unchanged: offline, byte-identical with flex on or off; a flex failure costs
+  the tab alone (`tests/unit/test_flex_league.py`). 433 tests pass (405 before).
+- [x] Run offline on the real week-16 responses saved 2026-12-24: 442 players, both sources ok, the same numbers as
+  an independent prototype.
+- [ ] After merge: the first scheduled sync shows the tab. **Not yet seen running in Actions.**
+- [ ] Not built: QB; a flex recap and Stats page; flex claims in the FAAB line; matchup odds; ESPN, CBS, FFToday
+  and FantasyData as further flex voices (each after its own registered test). See `docs/research/flex.md`.
+
+**Registered flex checks (2026-12-24, before any flex result was graded by the pipeline)**
+
+Rules: `docs/eval-protocol.md`. One primary statistic each. Settled live weeks only (2026 has two left; these are
+for 2027 unless noted). Every result goes in the ledger.
+
+- **FX1. The flex range.** Pool: the 150 best by μ among flex players who played. σ_pred = √(σ_μ² + swing²) from
+  the frozen record. Primary: the spread ratio RMS((actual − μ)/σ_pred), aim 1.00, ± 2 SE by week. Report only
+  in-season; refit a and b at season end only if the margin excludes 1.00.
+- **FX2. The split.** α̂ for flex ± its leave-one-week-out margin against 0.6, once 6 live weeks have settled.
+  Report only; |t| ≥ 2.5 for a claim. No in-season change.
+- **FX3. Does a START pay?** Issued flex START suggestions: the share where the suggested player outscored the
+  one he would have replaced, against the mean of the stated odds. Report only below 30 suggestions.
+
+## 10. Idea sweep (2026-12-24, owner request)
+Owner request, 2026-12-24: "look for even more ideas we may be missing ... leave as few stones unturned as possible."
+Write-up: `docs/research/idea-sweep.md` (111 ideas with their status; ten test packages each recomputed by a second
+analyst; two more tests by one analyst). Ledger rows: `docs/methods-review.md`, "Idea sweep".
+
+**No number in force was changed** (`docs/eval-protocol.md`: checkpoints only).
+
+**Found, not fixed:**
+- [ ] The Sunday-morning sync did not run in weeks 9–14: GitHub started 2 to 5 of the 13 scheduled runs on those Sundays,
+  none inside the window. Until fixed, press *Run workflow* after the inactive list on game days.
+- [ ] On Sundays with an early international game the window closes at 09:15 ET, before the main slate's inactive
+  lists. Wanted: one window per kickoff slot.
+- [ ] No result is recorded for the checks registered for the week-13 checkpoint (2026-12-15).
+
+**Season-end checkpoint agenda** (details and evidence: `docs/research/idea-sweep.md` §8):
+- [ ] Freeze the K and DEF weights at the 0.60 prior; stop the weekly update.
+- [ ] IDP priors for 2027: test "LB's Sleeper share 0.2 below DL and DB" on the frozen record.
+- [ ] START odds for free agents against rostered starters, graded on frozen μ.
+- [ ] Stated against realized odds by position, DB and K first.
+- [ ] Chance to play for Questionable players (0.56 / 0.79 / 0.89 by last practice), shown and used in START odds.
+- [ ] Shadow voices for 2027: the betting line for DEF; ESPN as a second flex projection (after its archive proof).
+- [ ] A QB tab for Crooked (specified in the write-up).
+- [ ] A DEF spread that grows with the rating.
+- [ ] Shadow flags: IDP first game back; Questionable flex.
+
 ## Owner questions still open
 - Vegas player props (would need an Odds API key): untested. Game lines (spread, total, implied points) were tested and rejected (ledger in `docs/methods-review.md`), apart from the DL game total, which stays shadow-only inside the DL matchup candidate.
+- Game-day syncs cannot rely on GitHub's schedule (§10). Options: keep pressing *Run workflow* by hand; or allow a trigger from outside GitHub. Which?
+- Keys that would open untested sources: an odds key (player props, timestamped lines) and FantasyPros' API key. Wanted?

@@ -15,6 +15,7 @@ V1 = "https://api.sleeper.app/v1"
 API = "https://api.sleeper.com"
 IDP_POSITIONS_QUERY = "position[]=DL&position[]=LB&position[]=DB"
 K_POSITIONS_QUERY = "position[]=K"  # the kickers' own request: the IDP query string never changes
+FLEX_POSITIONS_QUERY = "position[]=RB&position[]=WR&position[]=TE"  # the flex's own request (D27)
 DEF_POSITIONS_QUERY = "position[]=DEF"  # the team defenses' own request (D25): neither query above changes
 
 
@@ -90,6 +91,9 @@ class Sleeper:
 
     def def_projections(self, season: int, week: int):
         return self._optional(f"{API}/projections/nfl/{season}/{week}?season_type=regular&{DEF_POSITIONS_QUERY}")
+
+    def flex_projections(self, season: int, week: int):
+        return self._optional(f"{API}/projections/nfl/{season}/{week}?season_type=regular&{FLEX_POSITIONS_QUERY}")
 
     def stats(self, season: int, week: int):
         """Weekly actual stats for every player, as {player_id: stats}."""

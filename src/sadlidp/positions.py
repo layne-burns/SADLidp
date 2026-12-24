@@ -21,6 +21,11 @@ DEF = "DEF"  # a team defense: Sleeper `position` "DEF", player id = team code (
 SLOTS = IDP_SLOTS + (K, DEF)  # every tracked slot, in page order
 GROUPS = {"idp": IDP_SLOTS, "k": (K,), "def": (DEF,)}
 ROOM_SLOTS = (K, DEF)  # no position limit: roster room decides an add (§6.7)
+# The offensive flex (D27): one page slot for RB, WR and TE together. It is not in `SLOTS` or `GROUPS`: its numbers
+# are in the league's own scoring and belong to that league alone (flex/), so the shared consensus never sees it.
+FLEX = "FLEX"
+FLEX_POSITIONS = ("RB", "WR", "TE")
+PAGE_SLOTS = SLOTS + (FLEX,)  # every slot a page can show, in page order
 # Evaluation pool sizes per group (SPEC §6.8, §6.5): the best `pool` by prediction among those who played,
 # `top` for the top-k hit rate, `min_cover` pool players a source must cover in a position-week to count.
 # About 28 kickers play a week, so the IDP sizes would leave every kicker week "partial".
@@ -30,7 +35,7 @@ EVAL = {
     "k": {"pool": 20, "top": 5, "min_cover": 10},
     "def": {"pool": 20, "top": 5, "min_cover": 10},
 }
-_GROUP_OF = {K: "k", DEF: "def"}
+_GROUP_OF = {K: "k", DEF: "def", FLEX: "flex"}
 
 
 def group_of(slot: str | None) -> str:
@@ -64,6 +69,15 @@ def slot_of(player: dict) -> str | None:
     if elig:
         return elig[0]
     return position if position in (K, DEF) else None
+
+
+def flex_position(player: dict) -> str | None:
+    """RB, WR or TE for a flex-eligible player (D27), else None: his first flex position in Sleeper's
+    `fantasy_positions` (a fullback is listed ["RB"]), else his `position`."""
+    for pos in [*(player.get("fantasy_positions") or []), player.get("position")]:
+        if str(pos or "").upper() in FLEX_POSITIONS:
+            return str(pos).upper()
+    return None
 
 
 def idp_slot_of(player: dict) -> str | None:

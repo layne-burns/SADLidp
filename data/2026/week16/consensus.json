@@ -1,5 +1,27 @@
 {
- "generated_at": "2026-12-24T16:06:52-05:00",
+ "flex": {
+  "experts": 32,
+  "label": "RB/WR/TE",
+  "players": 438,
+  "rec": 1.0,
+  "super_flex": "QB",
+  "swing": {
+   "a": {
+    "RB": 3.73,
+    "TE": 3.5,
+    "WR": 5.38
+   },
+   "b": {
+    "RB": 4.09,
+    "TE": 4.48,
+    "WR": 4.34
+   },
+   "hi": 0.73,
+   "lo": -0.84
+  },
+  "threshold": 0.6
+ },
+ "generated_at": "2026-12-24T16:38:37-05:00",
  "kicker": {
   "one_point_edge": 0.556,
   "sigma_out": 5.0,
@@ -179,15 +201,15 @@
       "base": 14.85,
       "est": true,
       "form": {
-       "pts": 0.327,
+       "pts": 0.298,
        "snap": {
-        "avg": 0.918,
-        "pts": 0.327,
+        "avg": 0.926,
+        "pts": 0.298,
         "share": 1.0,
         "week": 15
        }
       },
-      "mu": 15.17,
+      "mu": 15.14,
       "parts": [
        {
         "kind": "projection",
@@ -322,7 +344,7 @@
        }
       ]
      },
-     "ceiling": 20.5,
+     "ceiling": 20.4,
      "flags": [],
      "floor": 9.5,
      "id": "11739",
@@ -331,7 +353,7 @@
      "max": 15.23,
      "min": 13.73,
      "mine": true,
-     "mu": 15.17,
+     "mu": 15.14,
      "n": 5,
      "name": "Evan Williams",
      "opp": "@CHI",
@@ -353,15 +375,15 @@
       "base": 13.83,
       "est": true,
       "form": {
-       "pts": 0.327,
+       "pts": 0.298,
        "snap": {
-        "avg": 0.918,
-        "pts": 0.327,
+        "avg": 0.926,
+        "pts": 0.298,
         "share": 1.0,
         "week": 15
        }
       },
-      "mu": 14.16,
+      "mu": 14.13,
       "parts": [
        {
         "kind": "projection",
@@ -496,7 +518,7 @@
        }
       ]
      },
-     "ceiling": 19.3,
+     "ceiling": 19.2,
      "flags": [],
      "floor": 8.7,
      "id": "8395",
@@ -505,7 +527,7 @@
      "max": 15.09,
      "min": 12.45,
      "mine": true,
-     "mu": 14.16,
+     "mu": 14.13,
      "n": 5,
      "name": "Dane Belton",
      "opp": "NE",
@@ -548,15 +570,15 @@
         "pts": 1.617,
         "shrunk": 3.59
        },
-       "pts": 2.645,
+       "pts": 2.632,
        "snap": {
-        "avg": 0.696,
-        "pts": 1.028,
+        "avg": 0.698,
+        "pts": 1.015,
         "share": 0.833,
         "week": 15
        }
       },
-      "mu": 12.25,
+      "mu": 12.24,
       "parts": [
        {
         "kind": "projection",
@@ -680,14 +702,14 @@
      "max": 12.37,
      "min": 5.89,
      "mine": true,
-     "mu": 12.25,
+     "mu": 12.24,
      "n": 5,
      "name": "Adetomiwa Adebawore",
      "opp": "CIN",
      "reserve": false,
      "result": null,
      "role": "starter",
-     "sigma": 1.78,
+     "sigma": 1.79,
      "slot": "DL",
      "swing": 8.06,
      "taxi": false,
@@ -701,7 +723,7 @@
      ],
      "badge": null,
      "breakdown": {
-      "base": 10.88,
+      "base": 10.91,
       "est": true,
       "form": {
        "miss": {
@@ -710,15 +732,15 @@
         "pts": 1.996,
         "shrunk": 4.44
        },
-       "pts": 1.344,
+       "pts": 1.331,
        "snap": {
-        "avg": 0.696,
-        "pts": -0.652,
+        "avg": 0.698,
+        "pts": -0.665,
         "share": 0.609,
         "week": 13
        }
       },
-      "mu": 12.22,
+      "mu": 12.24,
       "parts": [
        {
         "kind": "projection",
@@ -832,7 +854,7 @@
         "kind": "rank",
         "late": false,
         "list": "DL",
-        "pts": 12.45,
+        "pts": 12.46,
         "rank": 11,
         "share": 0.1033,
         "source": "RotoBaller",
@@ -844,8 +866,8 @@
         "kind": "rank",
         "late": false,
         "list": "LB",
-        "pts": 2.73,
-        "rank": 94,
+        "pts": 3.0,
+        "rank": 93,
         "share": 0.1026,
         "source": "FantasyData",
         "stats": [],
@@ -862,22 +884,1562 @@
      "kickoff": "2026-12-25T16:30:00-05:00",
      "late": false,
      "max": 14.04,
-     "min": 2.73,
+     "min": 3.0,
      "mine": true,
-     "mu": 12.22,
+     "mu": 12.24,
      "n": 5,
      "name": "Greg Rousseau",
      "opp": "@DEN",
      "reserve": false,
      "result": null,
      "role": "other",
-     "sigma": 2.68,
+     "sigma": 2.63,
      "slot": "DL",
      "swing": 9.42,
      "taxi": false,
      "team": "BUF",
+     "tier": 1,
+     "unavailable": []
+    }
+   ],
+   "starter_locked": false,
+   "suggestions": []
+  },
+  "FLEX": {
+   "byes": [],
+   "count": 18,
+   "limit": null,
+   "names": {
+    "11646": "Jalen Coker",
+    "11783": "Ryan Flournoy",
+    "12487": "Terrance Ferguson",
+    "12493": "Oronde Gadsden",
+    "13274": "Germie Bernard",
+    "13286": "Jadarian Price",
+    "13298": "KC Concepcion Jr.",
+    "13402": "Skyler Bell",
+    "13420": "Bryce Lance",
+    "2133": "Davante Adams",
+    "3271": "Tyler Higbee",
+    "4033": "David Njoku",
+    "5045": "Courtland Sutton",
+    "5927": "Terry McLaurin",
+    "7543": "Travis Etienne Jr.",
+    "7567": "Kenny Gainwell",
+    "7569": "Nico Collins",
+    "7611": "Rhamondre Stevenson",
+    "8144": "Chris Olave",
+    "8210": "Chig Okonkwo",
+    "8228": "Jaylen Warren",
+    "9753": "Zach Charbonnet"
+   },
+   "open_slots": 0,
+   "open_spots": 0,
+   "played_suggestions": [],
+   "played_suggestions_hidden": 0,
+   "players": [
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 14.95,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 15.08,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          3.22,
+          false
+         ],
+         [
+          "rec yd",
+          20.49,
+          false
+         ],
+         [
+          "rec TD",
+          0.17,
+          false
+         ],
+         [
+          "rush yd",
+          69.3,
+          false
+         ],
+         [
+          "rush TD",
+          0.32,
+          false
+         ],
+         [
+          "fumble lost",
+          0.07,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 14.75,
+        "rank": 30,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 20.8,
+     "flags": [
+      "Q"
+     ],
+     "floor": 8.2,
+     "id": "7611",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 15.08,
+     "min": 14.75,
+     "mine": true,
+     "mu": 14.95,
+     "n": 2,
+     "name": "Rhamondre Stevenson",
+     "opp": "@NYJ",
+     "pos": "RB",
+     "reserve": false,
+     "result": null,
+     "role": "starter",
+     "sigma": 0.82,
+     "slot": "FLEX",
+     "starts": "RB",
+     "swing": 8.05,
+     "taxi": false,
+     "team": "NE",
+     "tier": "above",
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 13.24,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 12.73,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          2.25,
+          false
+         ],
+         [
+          "rec yd",
+          14.94,
+          false
+         ],
+         [
+          "rec TD",
+          0.14,
+          false
+         ],
+         [
+          "rush yd",
+          61.86,
+          false
+         ],
+         [
+          "rush TD",
+          0.34,
+          false
+         ],
+         [
+          "fumble lost",
+          0.07,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 14.0,
+        "rank": 42,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 18.8,
+     "flags": [],
+     "floor": 6.8,
+     "id": "7543",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 14.0,
+     "min": 12.73,
+     "mine": true,
+     "mu": 13.24,
+     "n": 2,
+     "name": "Travis Etienne Jr.",
+     "opp": "ARI",
+     "pos": "RB",
+     "reserve": false,
+     "result": null,
+     "role": "starter",
+     "sigma": 0.89,
+     "slot": "FLEX",
+     "starts": "RB",
+     "swing": 7.61,
+     "taxi": false,
+     "team": "NO",
+     "tier": "above",
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 15.44,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 14.75,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          4.71,
+          false
+         ],
+         [
+          "rec yd",
+          77.54,
+          false
+         ],
+         [
+          "rec TD",
+          0.38,
+          false
+         ],
+         [
+          "rush yd",
+          0.23,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 16.47,
+        "rank": 18,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 21.6,
+     "flags": [],
+     "floor": 8.3,
+     "id": "8144",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 16.47,
+     "min": 14.75,
+     "mine": true,
+     "mu": 15.44,
+     "n": 2,
+     "name": "Chris Olave",
+     "opp": "ARI",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": "starter",
+     "sigma": 0.95,
+     "slot": "FLEX",
+     "starts": "WR",
+     "swing": 8.51,
+     "taxi": false,
+     "team": "NO",
+     "tier": "above",
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 12.99,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 12.25,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          3.75,
+          false
+         ],
+         [
+          "rec yd",
+          56.01,
+          false
+         ],
+         [
+          "rec TD",
+          0.45,
+          false
+         ],
+         [
+          "rush yd",
+          1.21,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 14.11,
+        "rank": 40,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 18.7,
+     "flags": [],
+     "floor": 6.4,
+     "id": "7569",
+     "kickoff": "2026-12-24T20:15:00-05:00",
+     "late": false,
+     "max": 14.11,
+     "min": 12.25,
+     "mine": true,
+     "mu": 12.99,
+     "n": 2,
+     "name": "Nico Collins",
+     "opp": "@PHI",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": "starter",
+     "sigma": 0.97,
+     "slot": "FLEX",
+     "starts": "WR",
+     "swing": 7.86,
+     "taxi": false,
+     "team": "HOU",
+     "tier": "above",
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 8.53,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 8.62,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          3.11,
+          false
+         ],
+         [
+          "rec yd",
+          29.31,
+          false
+         ],
+         [
+          "rec TD",
+          0.17,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 8.41,
+        "rank": 137,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 13.2,
+     "flags": [],
+     "floor": 3.1,
+     "id": "8210",
+     "kickoff": "2026-12-26T20:00:00-05:00",
+     "late": false,
+     "max": 8.62,
+     "min": 8.41,
+     "mine": true,
+     "mu": 8.53,
+     "n": 2,
+     "name": "Chig Okonkwo",
+     "opp": "@MIN",
+     "pos": "TE",
+     "reserve": false,
+     "result": null,
+     "role": "starter",
+     "sigma": 0.82,
+     "slot": "FLEX",
+     "starts": "TE",
+     "swing": 6.46,
+     "taxi": false,
+     "team": "WAS",
+     "tier": 1,
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 13.03,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 12.85,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          2.0,
+          false
+         ],
+         [
+          "rec yd",
+          14.5,
+          false
+         ],
+         [
+          "rush yd",
+          67.75,
+          false
+         ],
+         [
+          "rush TD",
+          0.41,
+          false
+         ],
+         [
+          "fumble lost",
+          0.05,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 13.32,
+        "rank": 47,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 18.5,
+     "flags": [],
+     "floor": 6.7,
+     "id": "8228",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 13.32,
+     "min": 12.85,
+     "mine": true,
+     "mu": 13.03,
+     "n": 2,
+     "name": "Jaylen Warren",
+     "opp": "CAR",
+     "pos": "RB",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.83,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 7.55,
+     "taxi": false,
+     "team": "PIT",
+     "tier": "above",
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 12.14,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 12.07,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          4.19,
+          false
+         ],
+         [
+          "rec yd",
+          57.97,
+          false
+         ],
+         [
+          "rec TD",
+          0.23,
+          false
+         ],
+         [
+          "rush yd",
+          4.23,
+          false
+         ],
+         [
+          "rush TD",
+          0.05,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 12.25,
+        "rank": 54,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 17.7,
+     "flags": [
+      "Q"
+     ],
+     "floor": 5.7,
+     "id": "13298",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 12.25,
+     "min": 12.07,
+     "mine": true,
+     "mu": 12.14,
+     "n": 2,
+     "name": "KC Concepcion Jr.",
+     "opp": "@BAL",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.82,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 7.62,
+     "taxi": false,
+     "team": "CLE",
+     "tier": "above",
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 11.79,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 11.61,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          4.02,
+          false
+         ],
+         [
+          "rec yd",
+          57.04,
+          false
+         ],
+         [
+          "rec TD",
+          0.31,
+          false
+         ],
+         [
+          "rush yd",
+          0.24,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 12.07,
+        "rank": 56,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 17.3,
+     "flags": [
+      "Q"
+     ],
+     "floor": 5.5,
+     "id": "11646",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 12.07,
+     "min": 11.61,
+     "mine": true,
+     "mu": 11.79,
+     "n": 2,
+     "name": "Jalen Coker",
+     "opp": "@PIT",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.83,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 7.52,
+     "taxi": false,
+     "team": "CAR",
+     "tier": "above",
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 8.28,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 8.29,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          3.13,
+          false
+         ],
+         [
+          "rec yd",
+          38.06,
+          false
+         ],
+         [
+          "rec TD",
+          0.22,
+          false
+         ],
+         [
+          "rush yd",
+          0.19,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 8.27,
+        "rank": 108,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 13.0,
+     "flags": [],
+     "floor": 2.9,
+     "id": "11783",
+     "kickoff": "2026-12-27T20:20:00-05:00",
+     "late": false,
+     "max": 8.29,
+     "min": 8.27,
+     "mine": true,
+     "mu": 8.28,
+     "n": 2,
+     "name": "Ryan Flournoy",
+     "opp": "JAX",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.82,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 6.43,
+     "taxi": false,
+     "team": "DAL",
+     "tier": 1,
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 8.07,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 8.02,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          3.0,
+          false
+         ],
+         [
+          "rec yd",
+          26.78,
+          false
+         ],
+         [
+          "rec TD",
+          0.14,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 8.14,
+        "rank": 142,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 12.7,
+     "flags": [],
+     "floor": 2.8,
+     "id": "3271",
+     "kickoff": "2026-12-25T20:15:00-05:00",
+     "late": false,
+     "max": 8.14,
+     "min": 8.02,
+     "mine": true,
+     "mu": 8.07,
+     "n": 2,
+     "name": "Tyler Higbee",
+     "opp": "@SEA",
+     "pos": "TE",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.82,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 6.3,
+     "taxi": false,
+     "team": "LAR",
+     "tier": 1,
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 7.91,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 8.23,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          2.75,
+          false
+         ],
+         [
+          "rec yd",
+          29.05,
+          false
+         ],
+         [
+          "rec TD",
+          0.2,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 7.44,
+        "rank": 156,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 12.5,
+     "flags": [
+      "Q"
+     ],
+     "floor": 2.7,
+     "id": "4033",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 8.23,
+     "min": 7.44,
+     "mine": true,
+     "mu": 7.91,
+     "n": 2,
+     "name": "David Njoku",
+     "opp": "@MIA",
+     "pos": "TE",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.85,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 6.24,
+     "taxi": false,
+     "team": "LAC",
+     "tier": 1,
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 6.9,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 6.74,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          3.0,
+          false
+         ],
+         [
+          "rec yd",
+          30.51,
+          false
+         ],
+         [
+          "rec TD",
+          0.11,
+          false
+         ],
+         [
+          "rush yd",
+          0.27,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 7.14,
+        "rank": 126,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 11.2,
+     "flags": [],
+     "floor": 1.9,
+     "id": "13274",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 7.14,
+     "min": 6.74,
+     "mine": true,
+     "mu": 6.9,
+     "n": 2,
+     "name": "Germie Bernard",
+     "opp": "CAR",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.82,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 5.94,
+     "taxi": false,
+     "team": "PIT",
      "tier": 2,
      "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 4.69,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 4.03,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          1.31,
+          false
+         ],
+         [
+          "rec yd",
+          19.43,
+          false
+         ],
+         [
+          "rec TD",
+          0.13,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 5.68,
+        "rank": 162,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 8.4,
+     "flags": [],
+     "floor": 0.4,
+     "id": "5045",
+     "kickoff": "2026-12-25T16:30:00-05:00",
+     "late": false,
+     "max": 5.68,
+     "min": 4.03,
+     "mine": true,
+     "mu": 4.69,
+     "n": 2,
+     "name": "Courtland Sutton",
+     "opp": "BUF",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.94,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 5.07,
+     "taxi": false,
+     "team": "DEN",
+     "tier": 4,
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 3.25,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 3.47,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          1.12,
+          false
+         ],
+         [
+          "rec yd",
+          11.89,
+          false
+         ],
+         [
+          "rec TD",
+          0.1,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 2.91,
+        "rank": 234,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 6.3,
+     "flags": [],
+     "floor": 0.0,
+     "id": "12493",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 3.47,
+     "min": 2.91,
+     "mine": true,
+     "mu": 3.25,
+     "n": 2,
+     "name": "Oronde Gadsden",
+     "opp": "@MIA",
+     "pos": "TE",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.83,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 4.25,
+     "taxi": false,
+     "team": "LAC",
+     "tier": 5,
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 2.57,
+      "parts": [
+       {
+        "missing": "no projection for him",
+        "source": "Sleeper"
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 2.57,
+        "rank": 232,
+        "share": 1.0,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 5.3,
+     "flags": [],
+     "floor": 0.0,
+     "id": "9753",
+     "kickoff": "2026-12-25T20:15:00-05:00",
+     "late": false,
+     "max": 2.57,
+     "min": 2.57,
+     "mine": true,
+     "mu": 2.57,
+     "n": 1,
+     "name": "Zach Charbonnet",
+     "opp": "LAR",
+     "pos": "RB",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 1.0,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 3.78,
+     "taxi": false,
+     "team": "SEA",
+     "tier": 6,
+     "unavailable": [
+      "Out"
+     ]
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 0.14,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 0.17,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec",
+          0.05,
+          false
+         ],
+         [
+          "rec yd",
+          0.65,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": false,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 0.09,
+        "rank": 366,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 1.9,
+     "flags": [],
+     "floor": 0.0,
+     "id": "13420",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": 0.17,
+     "min": 0.09,
+     "mine": true,
+     "mu": 0.14,
+     "n": 2,
+     "name": "Bryce Lance",
+     "opp": "ARI",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.82,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 2.45,
+     "taxi": true,
+     "team": "NO",
+     "tier": 9,
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": 0.02,
+      "parts": [
+       {
+        "kind": "projection",
+        "late": false,
+        "pts": 0.03,
+        "share": 0.6,
+        "source": "Sleeper",
+        "stats": [
+         [
+          "rec yd",
+          0.18,
+          false
+         ]
+        ],
+        "zero": false
+       },
+       {
+        "censored": true,
+        "kind": "rank",
+        "late": false,
+        "list": "FLEX",
+        "pts": 0.0,
+        "rank": 414,
+        "share": 0.4,
+        "source": "FantasyPros",
+        "stats": [],
+        "zero": false
+       }
+      ]
+     },
+     "ceiling": 1.7,
+     "flags": [],
+     "floor": 0.0,
+     "id": "13402",
+     "kickoff": "2026-12-25T16:30:00-05:00",
+     "late": false,
+     "max": 0.03,
+     "min": 0.0,
+     "mine": true,
+     "mu": 0.02,
+     "n": 2,
+     "name": "Skyler Bell",
+     "opp": "@DEN",
+     "pos": "WR",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": 0.82,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": 2.34,
+     "taxi": true,
+     "team": "BUF",
+     "tier": 9,
+     "unavailable": []
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": null,
+      "parts": [
+       {
+        "missing": "no projection for him",
+        "source": "Sleeper"
+       },
+       {
+        "missing": "not on its rankings, and not projected near their end",
+        "source": "FantasyPros"
+       }
+      ]
+     },
+     "ceiling": null,
+     "flags": [],
+     "floor": null,
+     "id": "12487",
+     "kickoff": "2026-12-25T20:15:00-05:00",
+     "late": false,
+     "max": null,
+     "min": null,
+     "mine": true,
+     "mu": null,
+     "n": 0,
+     "name": "Terrance Ferguson",
+     "opp": "@SEA",
+     "pos": "TE",
+     "reserve": true,
+     "result": null,
+     "role": null,
+     "sigma": null,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": null,
+     "taxi": false,
+     "team": "LAR",
+     "tier": null,
+     "unavailable": [
+      "IR",
+      "inactive"
+     ]
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": null,
+      "parts": [
+       {
+        "missing": "no projection for him",
+        "source": "Sleeper"
+       },
+       {
+        "missing": "not on its rankings, and not projected near their end",
+        "source": "FantasyPros"
+       }
+      ]
+     },
+     "ceiling": null,
+     "flags": [],
+     "floor": null,
+     "id": "13286",
+     "kickoff": "2026-12-25T20:15:00-05:00",
+     "late": false,
+     "max": null,
+     "min": null,
+     "mine": true,
+     "mu": null,
+     "n": 0,
+     "name": "Jadarian Price",
+     "opp": "LAR",
+     "pos": "RB",
+     "reserve": false,
+     "result": null,
+     "role": null,
+     "sigma": null,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": null,
+     "taxi": false,
+     "team": "SEA",
+     "tier": null,
+     "unavailable": [
+      "IR",
+      "inactive"
+     ]
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": null,
+      "parts": [
+       {
+        "missing": "no projection for him",
+        "source": "Sleeper"
+       },
+       {
+        "missing": "not on its rankings, and not projected near their end",
+        "source": "FantasyPros"
+       }
+      ]
+     },
+     "ceiling": null,
+     "flags": [],
+     "floor": null,
+     "id": "2133",
+     "kickoff": "2026-12-25T20:15:00-05:00",
+     "late": false,
+     "max": null,
+     "min": null,
+     "mine": true,
+     "mu": null,
+     "n": 0,
+     "name": "Davante Adams",
+     "opp": "@SEA",
+     "pos": "WR",
+     "reserve": true,
+     "result": null,
+     "role": null,
+     "sigma": null,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": null,
+     "taxi": false,
+     "team": "LAR",
+     "tier": null,
+     "unavailable": [
+      "IR",
+      "inactive"
+     ]
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": null,
+      "parts": [
+       {
+        "missing": "no projection for him",
+        "source": "Sleeper"
+       },
+       {
+        "missing": "not on its rankings, and not projected near their end",
+        "source": "FantasyPros"
+       }
+      ]
+     },
+     "ceiling": null,
+     "flags": [],
+     "floor": null,
+     "id": "5927",
+     "kickoff": "2026-12-26T20:00:00-05:00",
+     "late": false,
+     "max": null,
+     "min": null,
+     "mine": true,
+     "mu": null,
+     "n": 0,
+     "name": "Terry McLaurin",
+     "opp": "@MIN",
+     "pos": "WR",
+     "reserve": true,
+     "result": null,
+     "role": null,
+     "sigma": null,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": null,
+     "taxi": false,
+     "team": "WAS",
+     "tier": null,
+     "unavailable": [
+      "IR",
+      "inactive"
+     ]
+    },
+    {
+     "also": [],
+     "badge": null,
+     "breakdown": {
+      "est": false,
+      "mu": null,
+      "parts": [
+       {
+        "missing": "no projection for him",
+        "source": "Sleeper"
+       },
+       {
+        "missing": "not on its rankings, and not projected near their end",
+        "source": "FantasyPros"
+       }
+      ]
+     },
+     "ceiling": null,
+     "flags": [],
+     "floor": null,
+     "id": "7567",
+     "kickoff": "2026-12-27T13:00:00-05:00",
+     "late": false,
+     "max": null,
+     "min": null,
+     "mine": true,
+     "mu": null,
+     "n": 0,
+     "name": "Kenny Gainwell",
+     "opp": "@ATL",
+     "pos": "RB",
+     "reserve": true,
+     "result": null,
+     "role": null,
+     "sigma": null,
+     "slot": "FLEX",
+     "starts": null,
+     "swing": null,
+     "taxi": false,
+     "team": "TB",
+     "tier": null,
+     "unavailable": [
+      "IR",
+      "inactive"
+     ]
     }
    ],
    "starter_locked": false,
@@ -1033,7 +2595,7 @@
      "badge": null,
      "breakdown": {
       "est": true,
-      "mu": 8.51,
+      "mu": 8.49,
       "parts": [
        {
         "kind": "projection",
@@ -1137,8 +2699,8 @@
         "kind": "rank",
         "late": false,
         "list": "K",
-        "pts": 9.12,
-        "rank": 15,
+        "pts": 8.93,
+        "rank": 16,
         "share": 0.0756,
         "source": "FantasyData",
         "stats": [],
@@ -1169,7 +2731,7 @@
      "max": 10.31,
      "min": 7.47,
      "mine": true,
-     "mu": 8.51,
+     "mu": 8.49,
      "n": 6,
      "name": "Chris Boswell",
      "opp": "CAR",
@@ -1365,7 +2927,7 @@
      "also": [],
      "badge": null,
      "breakdown": {
-      "base": 15.18,
+      "base": 15.16,
       "est": true,
       "form": {
        "pts": 0.782,
@@ -1376,7 +2938,7 @@
         "week": 15
        }
       },
-      "mu": 15.96,
+      "mu": 15.95,
       "parts": [
        {
         "kind": "projection",
@@ -1517,8 +3079,8 @@
         "kind": "rank",
         "late": false,
         "list": "LB",
-        "pts": 15.35,
-        "rank": 17,
+        "pts": 15.21,
+        "rank": 18,
         "share": 0.1026,
         "source": "FantasyData",
         "stats": [],
@@ -1535,7 +3097,7 @@
      "max": 16.22,
      "min": 13.56,
      "mine": true,
-     "mu": 15.96,
+     "mu": 15.95,
      "n": 5,
      "name": "Roquan Smith",
      "opp": "CLE",
@@ -1687,15 +3249,15 @@
  },
  "positions": {
   "DB": {
-   "hidden": 248,
-   "no_projection": 167,
+   "hidden": 247,
+   "no_projection": 168,
    "played": [],
    "played_hidden": 0,
    "since_tuesday": [],
    "tier_count": 9,
    "tiers": [
     {
-     "anchor_mu": 14.07,
+     "anchor_mu": 14.05,
      "players": [
       {
        "also": [],
@@ -1704,15 +3266,15 @@
         "base": 13.75,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 14.07,
+        "mu": 14.05,
         "parts": [
          {
           "kind": "projection",
@@ -1816,7 +3378,7 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.34,
+          "pts": 13.35,
           "rank": 15,
           "share": 0.1033,
           "source": "RotoBaller",
@@ -1846,7 +3408,7 @@
        "max": 15.18,
        "min": 9.77,
        "mine": false,
-       "mu": 14.07,
+       "mu": 14.05,
        "n": 5,
        "name": "Jeremy Reaves",
        "opp": "@MIN",
@@ -1862,18 +3424,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.71,
+        "base": 13.69,
         "est": true,
         "form": {
-         "pts": 0.269,
+         "pts": 0.239,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.269,
+          "avg": 0.926,
+          "pts": 0.239,
           "share": 0.985,
           "week": 15
          }
         },
-        "mu": 13.97,
+        "mu": 13.93,
         "parts": [
          {
           "kind": "projection",
@@ -1989,8 +3551,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 11.8,
-          "rank": 32,
+          "pts": 11.64,
+          "rank": 36,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -2007,12 +3569,12 @@
        "max": 15.92,
        "min": 11.06,
        "mine": false,
-       "mu": 13.97,
+       "mu": 13.93,
        "n": 5,
        "name": "Jacob Parrish",
        "opp": "@ATL",
        "result": null,
-       "sigma": 1.87,
+       "sigma": 1.89,
        "slot": "DB",
        "swing": 7.16,
        "team": "TB",
@@ -2023,34 +3585,34 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.36,
+        "base": 13.35,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 13.69,
+        "mu": 13.64,
         "parts": [
          {
           "kind": "projection",
           "late": false,
-          "pts": 13.11,
+          "pts": 13.14,
           "share": 0.1795,
           "source": "Sleeper",
           "stats": [
            [
             "solo",
-            3.7,
+            3.71,
             false
            ],
            [
             "ast",
-            2.57,
+            2.58,
             false
            ],
            [
@@ -2141,7 +3703,7 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.48,
+          "pts": 13.47,
           "rank": 13,
           "share": 0.2124,
           "source": "FantasyPros",
@@ -2153,7 +3715,7 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.76,
+          "pts": 13.8,
           "rank": 9,
           "share": 0.1033,
           "source": "RotoBaller",
@@ -2165,8 +3727,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 12.35,
-          "rank": 21,
+          "pts": 12.12,
+          "rank": 26,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -2180,15 +3742,15 @@
        "id": "5017",
        "kickoff": "2026-12-27T20:20:00-05:00",
        "late": false,
-       "max": 13.76,
-       "min": 12.35,
+       "max": 13.8,
+       "min": 12.12,
        "mine": false,
-       "mu": 13.69,
+       "mu": 13.64,
        "n": 5,
        "name": "Jessie Bates III",
        "opp": "@DAL",
        "result": null,
-       "sigma": 1.06,
+       "sigma": 1.08,
        "slot": "DB",
        "swing": 6.82,
        "team": "JAX",
@@ -2199,18 +3761,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.3,
+        "base": 13.32,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 13.63,
+        "mu": 13.62,
         "parts": [
          {
           "kind": "projection",
@@ -2319,7 +3881,7 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.48,
+          "pts": 13.47,
           "rank": 13,
           "share": 0.1033,
           "source": "RotoBaller",
@@ -2331,8 +3893,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 12.18,
-          "rank": 23,
+          "pts": 12.35,
+          "rank": 21,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -2349,7 +3911,7 @@
        "max": 15.97,
        "min": 10.37,
        "mine": false,
-       "mu": 13.63,
+       "mu": 13.62,
        "n": 5,
        "name": "Will Lee III",
        "opp": "@PIT",
@@ -2365,18 +3927,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 12.67,
+        "base": 12.64,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 13.0,
+        "mu": 12.94,
         "parts": [
          {
           "missing": "no projection for him",
@@ -2446,8 +4008,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.48,
-          "rank": 11,
+          "pts": 13.17,
+          "rank": 14,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -2455,21 +4017,21 @@
          }
         ]
        },
-       "ceiling": 18.1,
+       "ceiling": 18.0,
        "flags": [],
-       "floor": 7.6,
+       "floor": 7.5,
        "id": "10985",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 13.56,
        "min": 8.28,
        "mine": false,
-       "mu": 13.0,
+       "mu": 12.94,
        "n": 4,
        "name": "Jordan Howden",
        "opp": "ARI",
        "result": null,
-       "sigma": 1.61,
+       "sigma": 1.6,
        "slot": "DB",
        "swing": 6.78,
        "team": "NO",
@@ -2480,18 +4042,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 12.64,
+        "base": 12.62,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 12.96,
+        "mu": 12.92,
         "parts": [
          {
           "kind": "projection",
@@ -2617,8 +4179,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 11.64,
-          "rank": 35,
+          "pts": 11.52,
+          "rank": 39,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -2626,7 +4188,7 @@
          }
         ]
        },
-       "ceiling": 18.1,
+       "ceiling": 18.0,
        "flags": [],
        "floor": 7.5,
        "id": "6333",
@@ -2635,12 +4197,12 @@
        "max": 13.79,
        "min": 11.11,
        "mine": false,
-       "mu": 12.96,
+       "mu": 12.92,
        "n": 5,
        "name": "Keisean Nixon",
        "opp": "@CHI",
        "result": null,
-       "sigma": 1.32,
+       "sigma": 1.33,
        "slot": "DB",
        "swing": 6.82,
        "team": "GB",
@@ -2651,18 +4213,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 12.42,
+        "base": 12.43,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 12.75,
+        "mu": 12.73,
         "parts": [
          {
           "kind": "projection",
@@ -2803,8 +4365,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 14.06,
-          "rank": 4,
+          "pts": 14.15,
+          "rank": 3,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -2818,15 +4380,15 @@
        "id": "7811",
        "kickoff": "2026-12-25T16:30:00-05:00",
        "late": false,
-       "max": 14.06,
+       "max": 14.15,
        "min": 9.37,
        "mine": false,
-       "mu": 12.75,
+       "mu": 12.73,
        "n": 5,
        "name": "Talanoa Hufanga",
        "opp": "BUF",
        "result": null,
-       "sigma": 1.66,
+       "sigma": 1.67,
        "slot": "DB",
        "swing": 6.89,
        "team": "DEN",
@@ -2837,18 +4399,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 12.52,
+        "base": 12.53,
         "est": true,
         "form": {
-         "pts": 0.211,
+         "pts": 0.182,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.211,
+          "avg": 0.926,
+          "pts": 0.182,
           "share": 0.971,
           "week": 15
          }
         },
-        "mu": 12.73,
+        "mu": 12.71,
         "parts": [
          {
           "kind": "projection",
@@ -2945,7 +4507,7 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.76,
+          "pts": 13.8,
           "rank": 9,
           "share": 0.2124,
           "source": "FantasyPros",
@@ -2969,8 +4531,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 12.45,
-          "rank": 19,
+          "pts": 12.43,
+          "rank": 20,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -2987,12 +4549,12 @@
        "max": 14.12,
        "min": 8.28,
        "mine": false,
-       "mu": 12.73,
+       "mu": 12.71,
        "n": 5,
        "name": "Minkah Fitzpatrick",
        "opp": "NE",
        "result": null,
-       "sigma": 1.98,
+       "sigma": 1.99,
        "slot": "DB",
        "swing": 6.77,
        "team": "NYJ",
@@ -3003,18 +4565,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 12.22,
+        "base": 12.2,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 12.55,
+        "mu": 12.5,
         "parts": [
          {
           "kind": "projection",
@@ -3116,7 +4678,7 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.34,
+          "pts": 13.35,
           "rank": 15,
           "share": 0.2124,
           "source": "FantasyPros",
@@ -3140,8 +4702,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 12.04,
-          "rank": 28,
+          "pts": 11.81,
+          "rank": 31,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -3151,19 +4713,19 @@
        },
        "ceiling": 17.7,
        "flags": [],
-       "floor": 7.1,
+       "floor": 7.0,
        "id": "6788",
        "kickoff": "2026-12-25T13:00:00-05:00",
        "late": false,
-       "max": 13.34,
+       "max": 13.35,
        "min": 11.23,
        "mine": false,
-       "mu": 12.55,
+       "mu": 12.5,
        "n": 5,
        "name": "Xavier McKinney",
        "opp": "@CHI",
        "result": null,
-       "sigma": 1.24,
+       "sigma": 1.25,
        "slot": "DB",
        "swing": 6.87,
        "team": "GB",
@@ -3174,13 +4736,13 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 12.17,
+        "base": 12.2,
         "est": true,
         "form": {
-         "pts": 0.158,
+         "pts": 0.129,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.158,
+          "avg": 0.926,
+          "pts": 0.129,
           "share": 0.958,
           "week": 15
          }
@@ -3311,8 +4873,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 11.23,
-          "rank": 41,
+          "pts": 11.56,
+          "rank": 38,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -3334,7 +4896,7 @@
        "name": "Roger McCreary",
        "opp": "NYG",
        "result": null,
-       "sigma": 1.71,
+       "sigma": 1.7,
        "slot": "DB",
        "swing": 6.9,
        "team": "DET",
@@ -3345,7 +4907,7 @@
      "tier": 1
     },
     {
-     "anchor_mu": 12.31,
+     "anchor_mu": 12.28,
      "players": [
       {
        "also": [],
@@ -3354,15 +4916,15 @@
         "base": 11.99,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 12.31,
+        "mu": 12.28,
         "parts": [
          {
           "kind": "projection",
@@ -3489,7 +5051,7 @@
           "late": false,
           "list": "DB",
           "pts": 11.52,
-          "rank": 38,
+          "rank": 40,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -3497,7 +5059,7 @@
          }
         ]
        },
-       "ceiling": 17.4,
+       "ceiling": 17.3,
        "flags": [],
        "floor": 6.9,
        "id": "11682",
@@ -3506,7 +5068,7 @@
        "max": 12.87,
        "min": 10.67,
        "mine": false,
-       "mu": 12.31,
+       "mu": 12.28,
        "n": 5,
        "name": "Cole Bishop",
        "opp": "@DEN",
@@ -3522,18 +5084,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.91,
+        "base": 11.89,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 12.24,
+        "mu": 12.19,
         "parts": [
          {
           "kind": "projection",
@@ -3649,8 +5211,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.17,
-          "rank": 14,
+          "pts": 12.98,
+          "rank": 15,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -3658,21 +5220,21 @@
          }
         ]
        },
-       "ceiling": 17.3,
+       "ceiling": 17.2,
        "flags": [],
        "floor": 6.8,
        "id": "8314",
        "kickoff": "2026-12-24T20:15:00-05:00",
        "late": false,
-       "max": 13.17,
+       "max": 12.98,
        "min": 9.15,
        "mine": false,
-       "mu": 12.24,
+       "mu": 12.19,
        "n": 5,
        "name": "Jalen Pitre",
        "opp": "@PHI",
        "result": null,
-       "sigma": 1.53,
+       "sigma": 1.52,
        "slot": "DB",
        "swing": 6.74,
        "team": "HOU",
@@ -3683,18 +5245,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.8,
+        "base": 11.82,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 12.13,
+        "mu": 12.12,
         "parts": [
          {
           "kind": "projection",
@@ -3815,8 +5377,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 10.75,
-          "rank": 49,
+          "pts": 10.93,
+          "rank": 47,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -3833,7 +5395,7 @@
        "max": 14.96,
        "min": 8.16,
        "mine": false,
-       "mu": 12.13,
+       "mu": 12.12,
        "n": 5,
        "name": "Jamel Dean",
        "opp": "CAR",
@@ -3849,18 +5411,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.76,
+        "base": 11.79,
         "est": true,
         "form": {
-         "pts": 0.264,
+         "pts": 0.234,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.264,
+          "avg": 0.926,
+          "pts": 0.234,
           "share": 0.984,
           "week": 15
          }
         },
-        "mu": 12.03,
+        "mu": 12.02,
         "parts": [
          {
           "kind": "projection",
@@ -3963,8 +5525,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 12.14,
-          "rank": 25,
+          "pts": 12.31,
+          "rank": 22,
           "share": 0.1363,
           "source": "FantasyData",
           "stats": [],
@@ -3981,12 +5543,12 @@
        "max": 12.93,
        "min": 7.94,
        "mine": false,
-       "mu": 12.03,
+       "mu": 12.02,
        "n": 4,
        "name": "Zakee Wheatley",
        "opp": "@PIT",
        "result": null,
-       "sigma": 1.78,
+       "sigma": 1.79,
        "slot": "DB",
        "swing": 6.6,
        "team": "CAR",
@@ -3997,18 +5559,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.89,
+        "base": 11.88,
         "est": true,
         "form": {
-         "pts": 0.127,
+         "pts": 0.098,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.127,
+          "avg": 0.926,
+          "pts": 0.098,
           "share": 0.95,
           "week": 15
          }
         },
-        "mu": 12.02,
+        "mu": 11.98,
         "parts": [
          {
           "kind": "projection",
@@ -4101,8 +5663,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 13.56,
-          "rank": 9,
+          "pts": 13.49,
+          "rank": 10,
           "share": 0.1363,
           "source": "FantasyData",
           "stats": [],
@@ -4112,14 +5674,14 @@
        },
        "ceiling": 17.0,
        "flags": [],
-       "floor": 6.7,
+       "floor": 6.6,
        "id": "7970",
        "kickoff": "2026-12-28T20:15:00-05:00",
        "late": false,
        "max": 14.37,
        "min": 5.79,
        "mine": false,
-       "mu": 12.02,
+       "mu": 11.98,
        "n": 4,
        "name": "Ar'Darius Washington",
        "opp": "@DET",
@@ -4135,18 +5697,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.69,
+        "base": 11.66,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 12.02,
+        "mu": 11.96,
         "parts": [
          {
           "kind": "projection",
@@ -4267,8 +5829,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 12.98,
-          "rank": 15,
+          "pts": 12.73,
+          "rank": 16,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -4278,19 +5840,19 @@
        },
        "ceiling": 17.0,
        "flags": [],
-       "floor": 6.7,
+       "floor": 6.6,
        "id": "8323",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 13.22,
        "min": 8.28,
        "mine": false,
-       "mu": 12.02,
+       "mu": 11.96,
        "n": 5,
        "name": "Jaquan Brisker",
        "opp": "CAR",
        "result": null,
-       "sigma": 1.68,
+       "sigma": 1.67,
        "slot": "DB",
        "swing": 6.66,
        "team": "PIT",
@@ -4304,15 +5866,15 @@
         "base": 11.65,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 11.97,
+        "mu": 11.95,
         "parts": [
          {
           "kind": "projection",
@@ -4433,8 +5995,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 12.11,
-          "rank": 27,
+          "pts": 12.14,
+          "rank": 25,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -4451,12 +6013,12 @@
        "max": 12.52,
        "min": 8.99,
        "mine": false,
-       "mu": 11.97,
+       "mu": 11.95,
        "n": 5,
        "name": "Chamarri Conner",
        "opp": "SF",
        "result": null,
-       "sigma": 1.44,
+       "sigma": 1.45,
        "slot": "DB",
        "swing": 6.59,
        "team": "KC",
@@ -4467,18 +6029,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.92,
+        "base": 11.94,
         "est": true,
         "form": {
-         "pts": -0.001,
+         "pts": -0.03,
          "snap": {
-          "avg": 0.918,
-          "pts": -0.001,
+          "avg": 0.926,
+          "pts": -0.03,
           "share": 0.918,
           "week": 15
          }
         },
-        "mu": 11.92,
+        "mu": 11.91,
         "parts": [
          {
           "kind": "projection",
@@ -4604,8 +6166,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 11.43,
-          "rank": 40,
+          "pts": 11.69,
+          "rank": 35,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -4622,12 +6184,12 @@
        "max": 12.39,
        "min": 9.58,
        "mine": false,
-       "mu": 11.92,
+       "mu": 11.91,
        "n": 5,
        "name": "Kevin Winston Jr.",
        "opp": "@LV",
        "result": null,
-       "sigma": 1.22,
+       "sigma": 1.21,
        "slot": "DB",
        "swing": 6.57,
        "team": "TEN",
@@ -4638,18 +6200,186 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 12.22,
+        "base": 11.43,
         "est": true,
         "form": {
-         "pts": -0.339,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": -0.339,
+          "avg": 0.926,
+          "pts": 0.298,
+          "share": 1.0,
+          "week": 15
+         }
+        },
+        "mu": 11.73,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 11.42,
+          "share": 0.1795,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "solo",
+            2.83,
+            false
+           ],
+           [
+            "ast",
+            2.2,
+            false
+           ],
+           [
+            "TFL",
+            0.31,
+            false
+           ],
+           [
+            "sack",
+            0.16,
+            false
+           ],
+           [
+            "QB hit",
+            0.06,
+            false
+           ],
+           [
+            "PD",
+            0.38,
+            false
+           ],
+           [
+            "INT",
+            0.13,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 12.83,
+          "share": 0.4022,
+          "source": "ESPN",
+          "stats": [
+           [
+            "solo",
+            3.52,
+            false
+           ],
+           [
+            "ast",
+            2.1,
+            false
+           ],
+           [
+            "TFL",
+            0.29,
+            true
+           ],
+           [
+            "sack",
+            0.12,
+            false
+           ],
+           [
+            "QB hit",
+            0.17,
+            true
+           ],
+           [
+            "PD",
+            0.46,
+            false
+           ],
+           [
+            "INT",
+            0.12,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "DB",
+          "pts": 11.52,
+          "rank": 45,
+          "share": 0.2124,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": true,
+          "kind": "rank",
+          "late": false,
+          "list": "DB",
+          "pts": 8.28,
+          "rank": 51,
+          "share": 0.1033,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "DB",
+          "pts": 8.97,
+          "rank": 84,
+          "share": 0.1026,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 16.8,
+       "flags": [
+        "Q"
+       ],
+       "floor": 6.3,
+       "id": "10974",
+       "kickoff": "2026-12-27T20:20:00-05:00",
+       "late": false,
+       "max": 12.83,
+       "min": 8.28,
+       "mine": false,
+       "mu": 11.73,
+       "n": 5,
+       "name": "Antonio Johnson",
+       "opp": "@DAL",
+       "result": null,
+       "sigma": 1.63,
+       "slot": "DB",
+       "swing": 6.82,
+       "team": "JAX",
+       "tier": 2,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "base": 12.04,
+        "est": true,
+        "form": {
+         "pts": -0.369,
+         "snap": {
+          "avg": 0.926,
+          "pts": -0.369,
           "share": 0.833,
           "week": 15
          }
         },
-        "mu": 11.88,
+        "mu": 11.67,
         "parts": [
          {
           "kind": "projection",
@@ -4760,176 +6490,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 9.5,
-          "rank": 74,
-          "share": 0.1026,
-          "source": "FantasyData",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": 17.0,
-       "flags": [
-        "Q"
-       ],
-       "floor": 6.4,
-       "id": "6896",
-       "kickoff": "2026-12-26T20:00:00-05:00",
-       "late": false,
-       "max": 14.55,
-       "min": 9.07,
-       "mine": false,
-       "mu": 11.88,
-       "n": 5,
-       "name": "Amik Robertson",
-       "opp": "@MIN",
-       "result": null,
-       "sigma": 2.05,
-       "slot": "DB",
-       "swing": 6.84,
-       "team": "WAS",
-       "tier": 2,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "base": 11.39,
-        "est": true,
-        "form": {
-         "pts": 0.327,
-         "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
-          "share": 1.0,
-          "week": 15
-         }
-        },
-        "mu": 11.72,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 11.39,
-          "share": 0.1795,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "solo",
-            2.82,
-            false
-           ],
-           [
-            "ast",
-            2.19,
-            false
-           ],
-           [
-            "TFL",
-            0.31,
-            false
-           ],
-           [
-            "sack",
-            0.16,
-            false
-           ],
-           [
-            "QB hit",
-            0.06,
-            false
-           ],
-           [
-            "PD",
-            0.38,
-            false
-           ],
-           [
-            "INT",
-            0.13,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 12.83,
-          "share": 0.4022,
-          "source": "ESPN",
-          "stats": [
-           [
-            "solo",
-            3.52,
-            false
-           ],
-           [
-            "ast",
-            2.1,
-            false
-           ],
-           [
-            "TFL",
-            0.29,
-            true
-           ],
-           [
-            "sack",
-            0.12,
-            false
-           ],
-           [
-            "QB hit",
-            0.17,
-            true
-           ],
-           [
-            "PD",
-            0.46,
-            false
-           ],
-           [
-            "INT",
-            0.12,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DB",
-          "pts": 11.52,
-          "rank": 45,
-          "share": 0.2124,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": true,
-          "kind": "rank",
-          "late": false,
-          "list": "DB",
-          "pts": 8.28,
-          "rank": 51,
-          "share": 0.1033,
-          "source": "RotoBaller",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DB",
-          "pts": 8.61,
-          "rank": 85,
+          "pts": 7.73,
+          "rank": 91,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -4941,22 +6503,22 @@
        "flags": [
         "Q"
        ],
-       "floor": 6.3,
-       "id": "10974",
-       "kickoff": "2026-12-27T20:20:00-05:00",
+       "floor": 6.2,
+       "id": "6896",
+       "kickoff": "2026-12-26T20:00:00-05:00",
        "late": false,
-       "max": 12.83,
-       "min": 8.28,
+       "max": 14.55,
+       "min": 7.73,
        "mine": false,
-       "mu": 11.72,
+       "mu": 11.67,
        "n": 5,
-       "name": "Antonio Johnson",
-       "opp": "@DAL",
+       "name": "Amik Robertson",
+       "opp": "@MIN",
        "result": null,
-       "sigma": 1.66,
+       "sigma": 2.25,
        "slot": "DB",
-       "swing": 6.82,
-       "team": "JAX",
+       "swing": 6.84,
+       "team": "WAS",
        "tier": 2,
        "unavailable": []
       },
@@ -4964,18 +6526,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 12.07,
+        "base": 12.11,
         "est": true,
         "form": {
-         "pts": -0.562,
+         "pts": -0.591,
          "snap": {
-          "avg": 0.918,
-          "pts": -0.562,
+          "avg": 0.926,
+          "pts": -0.591,
           "share": 0.778,
           "week": 15
          }
         },
-        "mu": 11.5,
+        "mu": 11.52,
         "parts": [
          {
           "kind": "projection",
@@ -5081,8 +6643,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 9.2,
-          "rank": 79,
+          "pts": 9.67,
+          "rank": 73,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -5097,14 +6659,14 @@
        "kickoff": "2026-12-27T16:25:00-05:00",
        "late": false,
        "max": 13.51,
-       "min": 9.2,
+       "min": 9.67,
        "mine": false,
-       "mu": 11.5,
+       "mu": 11.52,
        "n": 5,
        "name": "Ji'Ayir Brown",
        "opp": "@KC",
        "result": null,
-       "sigma": 1.59,
+       "sigma": 1.54,
        "slot": "DB",
        "swing": 6.77,
        "team": "SF",
@@ -5115,18 +6677,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.17,
+        "base": 11.22,
         "est": true,
         "form": {
-         "pts": 0.327,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
+          "avg": 0.926,
+          "pts": 0.298,
           "share": 1.0,
           "week": 15
          }
         },
-        "mu": 11.5,
+        "mu": 11.52,
         "parts": [
          {
           "kind": "projection",
@@ -5249,8 +6811,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 10.41,
-          "rank": 57,
+          "pts": 10.74,
+          "rank": 51,
           "share": 0.1363,
           "source": "FantasyData",
           "stats": [],
@@ -5267,7 +6829,7 @@
        "max": 12.04,
        "min": 8.55,
        "mine": false,
-       "mu": 11.5,
+       "mu": 11.52,
        "n": 4,
        "name": "Kam Curl",
        "opp": "@SEA",
@@ -5283,18 +6845,18 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.18,
+        "base": 11.26,
         "est": true,
         "form": {
-         "pts": 0.267,
+         "pts": 0.237,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.267,
+          "avg": 0.926,
+          "pts": 0.237,
           "share": 0.985,
           "week": 15
          }
         },
-        "mu": 11.45,
+        "mu": 11.5,
         "parts": [
          {
           "kind": "projection",
@@ -5381,7 +6943,7 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 10.9,
+          "pts": 10.92,
           "rank": 56,
           "share": 0.282,
           "source": "FantasyPros",
@@ -5397,8 +6959,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 11.56,
-          "rank": 37,
+          "pts": 12.11,
+          "rank": 27,
           "share": 0.1363,
           "source": "FantasyData",
           "stats": [],
@@ -5415,12 +6977,12 @@
        "max": 12.3,
        "min": 8.84,
        "mine": false,
-       "mu": 11.45,
+       "mu": 11.5,
        "n": 4,
        "name": "Kevin Byard III",
        "opp": "@NYJ",
        "result": null,
-       "sigma": 1.46,
+       "sigma": 1.48,
        "slot": "DB",
        "swing": 6.6,
        "team": "NE",
@@ -5431,18 +6993,179 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 11.18,
+        "base": 11.13,
         "est": true,
         "form": {
-         "pts": 0.218,
+         "pts": 0.298,
          "snap": {
-          "avg": 0.918,
-          "pts": 0.218,
+          "avg": 0.926,
+          "pts": 0.298,
+          "share": 1.0,
+          "week": 15
+         }
+        },
+        "mu": 11.43,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 8.63,
+          "share": 0.1795,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "solo",
+            2.15,
+            false
+           ],
+           [
+            "ast",
+            0.67,
+            false
+           ],
+           [
+            "TFL",
+            0.21,
+            false
+           ],
+           [
+            "sack",
+            0.1,
+            false
+           ],
+           [
+            "QB hit",
+            0.21,
+            false
+           ],
+           [
+            "PD",
+            0.46,
+            false
+           ],
+           [
+            "INT",
+            0.15,
+            false
+           ],
+           [
+            "FF",
+            0.05,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 13.49,
+          "share": 0.4022,
+          "source": "ESPN",
+          "stats": [
+           [
+            "solo",
+            3.1,
+            false
+           ],
+           [
+            "ast",
+            1.22,
+            false
+           ],
+           [
+            "TFL",
+            0.23,
+            true
+           ],
+           [
+            "PD",
+            1.36,
+            false
+           ],
+           [
+            "INT",
+            0.2,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "DB",
+          "pts": 9.14,
+          "rank": 97,
+          "share": 0.2124,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "DB",
+          "pts": 12.31,
+          "rank": 24,
+          "share": 0.1033,
+          "source": "RotoBaller",
+          "stats": [],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "DB",
+          "pts": 9.2,
+          "rank": 81,
+          "share": 0.1026,
+          "source": "FantasyData",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 16.6,
+       "flags": [],
+       "floor": 5.9,
+       "id": "8364",
+       "kickoff": "2026-12-25T20:15:00-05:00",
+       "late": false,
+       "max": 13.49,
+       "min": 8.63,
+       "mine": false,
+       "mu": 11.43,
+       "n": 5,
+       "name": "Trent McDuffie",
+       "opp": "@SEA",
+       "result": null,
+       "sigma": 2.04,
+       "slot": "DB",
+       "swing": 6.91,
+       "team": "LAR",
+       "tier": 2,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "base": 11.2,
+        "est": true,
+        "form": {
+         "pts": 0.188,
+         "snap": {
+          "avg": 0.926,
+          "pts": 0.188,
           "share": 0.973,
           "week": 15
          }
         },
-        "mu": 11.4,
+        "mu": 11.39,
         "parts": [
          {
           "kind": "projection",
@@ -5553,8 +7276,8 @@
           "kind": "rank",
           "late": false,
           "list": "DB",
-          "pts": 9.96,
-          "rank": 63,
+          "pts": 10.12,
+          "rank": 62,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -5569,173 +7292,17 @@
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 12.07,
-       "min": 9.96,
+       "min": 10.12,
        "mine": false,
-       "mu": 11.4,
+       "mu": 11.39,
        "n": 5,
        "name": "Michael Taaffe",
        "opp": "LAC",
        "result": null,
-       "sigma": 1.2,
+       "sigma": 1.19,
        "slot": "DB",
        "swing": 6.65,
        "team": "MIA",
-       "tier": 2,
-       "unavailable": []
-      },
-      {
-       "also": [],
-       "badge": null,
-       "breakdown": {
-        "base": 11.06,
-        "est": true,
-        "form": {
-         "pts": 0.327,
-         "snap": {
-          "avg": 0.918,
-          "pts": 0.327,
-          "share": 1.0,
-          "week": 15
-         }
-        },
-        "mu": 11.39,
-        "parts": [
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 10.1,
-          "share": 0.1795,
-          "source": "Sleeper",
-          "stats": [
-           [
-            "solo",
-            2.09,
-            false
-           ],
-           [
-            "ast",
-            1.83,
-            false
-           ],
-           [
-            "TFL",
-            0.42,
-            false
-           ],
-           [
-            "sack",
-            0.08,
-            false
-           ],
-           [
-            "QB hit",
-            0.1,
-            false
-           ],
-           [
-            "PD",
-            0.57,
-            false
-           ],
-           [
-            "INT",
-            0.16,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "kind": "projection",
-          "late": false,
-          "pts": 12.94,
-          "share": 0.4022,
-          "source": "ESPN",
-          "stats": [
-           [
-            "solo",
-            3.21,
-            false
-           ],
-           [
-            "ast",
-            1.26,
-            false
-           ],
-           [
-            "TFL",
-            0.35,
-            true
-           ],
-           [
-            "PD",
-            1.15,
-            false
-           ],
-           [
-            "INT",
-            0.14,
-            false
-           ]
-          ],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DB",
-          "pts": 10.29,
-          "rank": 70,
-          "share": 0.2124,
-          "source": "FantasyPros",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": true,
-          "kind": "rank",
-          "late": false,
-          "list": "DB",
-          "pts": 8.28,
-          "rank": 51,
-          "share": 0.1033,
-          "source": "RotoBaller",
-          "stats": [],
-          "zero": false
-         },
-         {
-          "censored": false,
-          "kind": "rank",
-          "late": false,
-          "list": "DB",
-          "pts": 9.77,
-          "rank": 67,
-          "share": 0.1026,
-          "source": "FantasyData",
-          "stats": [],
-          "zero": false
-         }
-        ]
-       },
-       "ceiling": 16.5,
-       "flags": [],
-       "floor": 5.9,
-       "id": "12622",
-       "kickoff": "2026-12-27T16:25:00-05:00",
-       "late": false,
-       "max": 12.94,
-       "min": 8.28,
-       "mine": false,
-       "mu": 11.39,
-       "n": 5,
-       "name": "Nohl Williams",
-       "opp": "SF",
-       "result": null,
-       "sigma": 1.67,
-       "slot": "DB",
-       "swing": 6.83,
-       "team": "KC",
        "tier": 2,
        "unavailable": []
       }
@@ -5745,8 +7312,8 @@
    ]
   },
   "DL": {
-   "hidden": 230,
-   "no_projection": 115,
+   "hidden": 229,
+   "no_projection": 116,
    "played": [],
    "played_hidden": 0,
    "since_tuesday": [
@@ -5755,7 +7322,7 @@
       "new in the top 5 (Tuesday #6)"
      ],
      "id": "13458",
-     "mu": 11.39,
+     "mu": 11.38,
      "name": "Derrick Moore",
      "rank": null
     }
@@ -5763,7 +7330,7 @@
    "tier_count": 10,
    "tiers": [
     {
-     "anchor_mu": 15.26,
+     "anchor_mu": 15.22,
      "players": [
       {
        "also": [
@@ -5771,7 +7338,7 @@
        ],
        "badge": null,
        "breakdown": {
-        "base": 12.99,
+        "base": 12.95,
         "est": true,
         "form": {
          "miss": {
@@ -5780,15 +7347,15 @@
           "pts": 1.539,
           "shrunk": 3.42
          },
-         "pts": 2.276,
+         "pts": 2.263,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.737,
+          "avg": 0.698,
+          "pts": 0.724,
           "share": 0.795,
           "week": 15
          }
         },
-        "mu": 15.26,
+        "mu": 15.22,
         "parts": [
          {
           "kind": "projection",
@@ -5919,8 +7486,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 12.8,
-          "rank": 7,
+          "pts": 12.46,
+          "rank": 8,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -5928,21 +7495,21 @@
          }
         ]
        },
-       "ceiling": 23.1,
+       "ceiling": 23.0,
        "flags": [],
-       "floor": 7.0,
+       "floor": 6.9,
        "id": "11663",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 16.92,
        "min": 7.81,
        "mine": false,
-       "mu": 15.26,
+       "mu": 15.22,
        "n": 5,
        "name": "Chop Robinson",
        "opp": "LAC",
        "result": null,
-       "sigma": 3.0,
+       "sigma": 3.01,
        "slot": "DL",
        "swing": 10.39,
        "team": "MIA",
@@ -5953,7 +7520,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 10.39,
+        "base": 10.42,
         "est": true,
         "form": {
          "miss": {
@@ -5962,15 +7529,15 @@
           "pts": 1.21,
           "shrunk": 2.69
          },
-         "pts": 2.699,
+         "pts": 2.685,
          "snap": {
-          "avg": 0.696,
-          "pts": 1.489,
+          "avg": 0.698,
+          "pts": 1.475,
           "share": 0.895,
           "week": 15
          }
         },
-        "mu": 13.08,
+        "mu": 13.11,
         "parts": [
          {
           "kind": "projection",
@@ -6091,8 +7658,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 9.64,
-          "rank": 21,
+          "pts": 9.99,
+          "rank": 20,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -6100,7 +7667,7 @@
          }
         ]
        },
-       "ceiling": 19.0,
+       "ceiling": 19.1,
        "flags": [],
        "floor": 6.7,
        "id": "11328",
@@ -6109,7 +7676,7 @@
        "max": 12.25,
        "min": 8.32,
        "mine": false,
-       "mu": 13.08,
+       "mu": 13.11,
        "n": 5,
        "name": "Jalen Redmond",
        "opp": "WAS",
@@ -6125,7 +7692,7 @@
      "tier": 1
     },
     {
-     "anchor_mu": 11.78,
+     "anchor_mu": 11.77,
      "players": [
       {
        "also": [
@@ -6142,15 +7709,15 @@
           "pts": -0.246,
           "shrunk": -0.55
          },
-         "pts": 1.054,
+         "pts": 1.041,
          "snap": {
-          "avg": 0.696,
-          "pts": 1.3,
+          "avg": 0.698,
+          "pts": 1.287,
           "share": 0.87,
           "week": 15
          }
         },
-        "mu": 11.78,
+        "mu": 11.77,
         "parts": [
          {
           "kind": "projection",
@@ -6294,12 +7861,12 @@
        "max": 13.73,
        "min": 9.19,
        "mine": false,
-       "mu": 11.78,
+       "mu": 11.77,
        "n": 5,
        "name": "Danielle Hunter",
        "opp": "@PHI",
        "result": null,
-       "sigma": 1.28,
+       "sigma": 1.29,
        "slot": "DL",
        "swing": 8.62,
        "team": "HOU",
@@ -6319,15 +7886,15 @@
           "pts": 0.773,
           "shrunk": 1.72
          },
-         "pts": 0.986,
+         "pts": 0.973,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.213,
+          "avg": 0.698,
+          "pts": 0.2,
           "share": 0.725,
           "week": 15
          }
         },
-        "mu": 11.64,
+        "mu": 11.62,
         "parts": [
          {
           "kind": "projection",
@@ -6476,12 +8043,12 @@
        "max": 11.42,
        "min": 9.86,
        "mine": false,
-       "mu": 11.64,
+       "mu": 11.62,
        "n": 5,
        "name": "Chase Young",
        "opp": "ARI",
        "result": null,
-       "sigma": 0.95,
+       "sigma": 0.96,
        "slot": "DL",
        "swing": 9.21,
        "team": "NO",
@@ -6501,15 +8068,15 @@
           "pts": 0.678,
           "shrunk": 1.51
          },
-         "pts": 1.266,
+         "pts": 1.253,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.588,
+          "avg": 0.698,
+          "pts": 0.575,
           "share": 0.775,
           "week": 15
          }
         },
-        "mu": 11.39,
+        "mu": 11.38,
         "parts": [
          {
           "kind": "projection",
@@ -6646,19 +8213,19 @@
        },
        "ceiling": 17.5,
        "flags": [],
-       "floor": 4.9,
+       "floor": 4.8,
        "id": "13458",
        "kickoff": "2026-12-28T20:15:00-05:00",
        "late": false,
        "max": 15.18,
        "min": 7.38,
        "mine": false,
-       "mu": 11.39,
+       "mu": 11.38,
        "n": 5,
        "name": "Derrick Moore",
        "opp": "NYG",
        "result": null,
-       "sigma": 1.87,
+       "sigma": 1.88,
        "slot": "DL",
        "swing": 8.17,
        "team": "DET",
@@ -6669,7 +8236,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 9.72,
+        "base": 9.68,
         "est": true,
         "form": {
          "miss": {
@@ -6678,15 +8245,15 @@
           "pts": 0.162,
           "shrunk": 0.36
          },
-         "pts": 1.579,
+         "pts": 1.566,
          "snap": {
-          "avg": 0.696,
-          "pts": 1.417,
+          "avg": 0.698,
+          "pts": 1.404,
           "share": 0.885,
           "week": 15
          }
         },
-        "mu": 11.3,
+        "mu": 11.24,
         "parts": [
          {
           "kind": "projection",
@@ -6807,8 +8374,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 9.5,
-          "rank": 23,
+          "pts": 9.03,
+          "rank": 26,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -6816,7 +8383,7 @@
          }
         ]
        },
-       "ceiling": 17.6,
+       "ceiling": 17.5,
        "flags": [],
        "floor": 4.6,
        "id": "6124",
@@ -6825,12 +8392,12 @@
        "max": 10.67,
        "min": 7.8,
        "mine": false,
-       "mu": 11.3,
+       "mu": 11.24,
        "n": 5,
        "name": "Montez Sweat",
        "opp": "GB",
        "result": null,
-       "sigma": 1.19,
+       "sigma": 1.21,
        "slot": "DL",
        "swing": 8.36,
        "team": "CHI",
@@ -6843,7 +8410,7 @@
        ],
        "badge": null,
        "breakdown": {
-        "base": 9.21,
+        "base": 9.24,
         "est": true,
         "form": {
          "miss": {
@@ -6852,15 +8419,15 @@
           "pts": 1.73,
           "shrunk": 3.84
          },
-         "pts": 1.795,
+         "pts": 1.782,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.065,
+          "avg": 0.698,
+          "pts": 0.052,
           "share": 0.705,
           "week": 15
          }
         },
-        "mu": 11.0,
+        "mu": 11.02,
         "parts": [
          {
           "kind": "projection",
@@ -6966,8 +8533,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 12.45,
-          "rank": 8,
+          "pts": 12.8,
+          "rank": 7,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -6981,15 +8548,15 @@
        "id": "5378",
        "kickoff": "2026-12-27T16:05:00-05:00",
        "late": false,
-       "max": 12.45,
+       "max": 12.8,
        "min": 7.39,
        "mine": false,
-       "mu": 11.0,
+       "mu": 11.02,
        "n": 5,
        "name": "Jacob Martin",
        "opp": "@LV",
        "result": null,
-       "sigma": 1.44,
+       "sigma": 1.5,
        "slot": "DL",
        "swing": 8.48,
        "team": "TEN",
@@ -7000,7 +8567,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 8.8,
+        "base": 8.79,
         "est": true,
         "form": {
          "miss": {
@@ -7009,15 +8576,15 @@
           "pts": 0.951,
           "shrunk": 2.11
          },
-         "pts": 2.143,
+         "pts": 2.13,
          "snap": {
-          "avg": 0.696,
-          "pts": 1.192,
+          "avg": 0.698,
+          "pts": 1.179,
           "share": 0.855,
           "week": 15
          }
         },
-        "mu": 10.94,
+        "mu": 10.92,
         "parts": [
          {
           "kind": "projection",
@@ -7094,7 +8661,7 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 7.67,
+          "pts": 7.66,
           "rank": 69,
           "share": 0.2124,
           "source": "FantasyPros",
@@ -7118,8 +8685,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 8.69,
-          "rank": 29,
+          "pts": 8.62,
+          "rank": 30,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -7127,7 +8694,7 @@
          }
         ]
        },
-       "ceiling": 16.9,
+       "ceiling": 16.8,
        "flags": [],
        "floor": 4.6,
        "id": "12623",
@@ -7136,12 +8703,12 @@
        "max": 11.32,
        "min": 5.97,
        "mine": false,
-       "mu": 10.94,
+       "mu": 10.92,
        "n": 5,
        "name": "Ashton Gillotte",
        "opp": "SF",
        "result": null,
-       "sigma": 1.99,
+       "sigma": 2.0,
        "slot": "DL",
        "swing": 7.9,
        "team": "KC",
@@ -7161,15 +8728,15 @@
           "pts": 0.603,
           "shrunk": 1.34
          },
-         "pts": 1.123,
+         "pts": 1.11,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.52,
+          "avg": 0.698,
+          "pts": 0.507,
           "share": 0.766,
           "week": 15
          }
         },
-        "mu": 10.53,
+        "mu": 10.52,
         "parts": [
          {
           "kind": "projection",
@@ -7308,12 +8875,12 @@
        "max": 12.12,
        "min": 7.26,
        "mine": false,
-       "mu": 10.53,
+       "mu": 10.52,
        "n": 5,
        "name": "Cameron Heyward",
        "opp": "CAR",
        "result": null,
-       "sigma": 1.41,
+       "sigma": 1.42,
        "slot": "DL",
        "swing": 7.61,
        "team": "PIT",
@@ -7333,15 +8900,15 @@
           "pts": 0.219,
           "shrunk": 0.49
          },
-         "pts": 1.971,
+         "pts": 1.958,
          "snap": {
-          "avg": 0.696,
-          "pts": 1.752,
+          "avg": 0.698,
+          "pts": 1.739,
           "share": 0.93,
           "week": 15
          }
         },
-        "mu": 10.35,
+        "mu": 10.34,
         "parts": [
          {
           "kind": "projection",
@@ -7447,8 +9014,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 8.52,
-          "rank": 34,
+          "pts": 8.59,
+          "rank": 33,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -7465,7 +9032,7 @@
        "max": 9.91,
        "min": 5.97,
        "mine": false,
-       "mu": 10.35,
+       "mu": 10.34,
        "n": 5,
        "name": "Levi Drake Rodriguez",
        "opp": "WAS",
@@ -7481,13 +9048,13 @@
      "tier": 2
     },
     {
-     "anchor_mu": 10.22,
+     "anchor_mu": 10.21,
      "players": [
       {
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 9.78,
+        "base": 9.79,
         "est": true,
         "form": {
          "miss": {
@@ -7496,20 +9063,20 @@
           "pts": -0.24,
           "shrunk": -0.53
          },
-         "pts": 0.44,
+         "pts": 0.427,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.68,
+          "avg": 0.698,
+          "pts": 0.667,
           "share": 0.787,
           "week": 15
          }
         },
-        "mu": 10.22,
+        "mu": 10.21,
         "parts": [
          {
           "kind": "projection",
           "late": false,
-          "pts": 9.04,
+          "pts": 9.06,
           "share": 0.1795,
           "source": "Sleeper",
           "stats": [
@@ -7525,7 +9092,7 @@
            ],
            [
             "TFL",
-            0.56,
+            0.57,
             false
            ],
            [
@@ -7648,7 +9215,7 @@
        "max": 11.41,
        "min": 5.97,
        "mine": false,
-       "mu": 10.22,
+       "mu": 10.21,
        "n": 5,
        "name": "Travon Walker",
        "opp": "@DAL",
@@ -7666,7 +9233,7 @@
        ],
        "badge": null,
        "breakdown": {
-        "base": 9.53,
+        "base": 9.55,
         "est": true,
         "form": {
          "miss": {
@@ -7675,10 +9242,10 @@
           "pts": 0.885,
           "shrunk": 1.97
          },
-         "pts": 0.406,
+         "pts": 0.393,
          "snap": {
-          "avg": 0.696,
-          "pts": -0.479,
+          "avg": 0.698,
+          "pts": -0.492,
           "share": 0.632,
           "week": 15
          }
@@ -7809,8 +9376,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 7.67,
-          "rank": 80,
+          "pts": 7.83,
+          "rank": 79,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -7825,7 +9392,7 @@
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 10.5,
-       "min": 7.67,
+       "min": 7.83,
        "mine": false,
        "mu": 9.94,
        "n": 5,
@@ -7843,7 +9410,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 7.64,
+        "base": 7.62,
         "est": true,
         "form": {
          "miss": {
@@ -7852,15 +9419,15 @@
           "pts": 0.986,
           "shrunk": 2.19
          },
-         "pts": 2.277,
+         "pts": 2.264,
          "snap": {
-          "avg": 0.696,
-          "pts": 1.291,
+          "avg": 0.698,
+          "pts": 1.278,
           "share": 0.868,
           "week": 15
          }
         },
-        "mu": 9.92,
+        "mu": 9.89,
         "parts": [
          {
           "kind": "projection",
@@ -7976,7 +9543,7 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 4.35,
+          "pts": 4.2,
           "rank": 88,
           "share": 0.1026,
           "source": "FantasyData",
@@ -7992,14 +9559,14 @@
        "kickoff": "2026-12-27T16:25:00-05:00",
        "late": false,
        "max": 8.75,
-       "min": 4.35,
+       "min": 4.2,
        "mine": false,
-       "mu": 9.92,
+       "mu": 9.89,
        "n": 5,
        "name": "Chris Jones",
        "opp": "SF",
        "result": null,
-       "sigma": 1.44,
+       "sigma": 1.47,
        "slot": "DL",
        "swing": 7.48,
        "team": "KC",
@@ -8010,7 +9577,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 9.77,
+        "base": 9.73,
         "est": true,
         "form": {
          "miss": {
@@ -8019,15 +9586,15 @@
           "pts": 1.061,
           "shrunk": 2.36
          },
-         "pts": -0.137,
+         "pts": -0.15,
          "snap": {
-          "avg": 0.696,
-          "pts": -1.198,
+          "avg": 0.698,
+          "pts": -1.211,
           "share": 0.537,
           "week": 15
          }
         },
-        "mu": 9.63,
+        "mu": 9.58,
         "parts": [
          {
           "kind": "projection",
@@ -8109,7 +9676,7 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 9.41,
+          "pts": 9.36,
           "rank": 40,
           "share": 0.2124,
           "source": "FantasyPros",
@@ -8133,8 +9700,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 8.6,
-          "rank": 31,
+          "pts": 8.33,
+          "rank": 36,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -8151,14 +9718,14 @@
        "kickoff": "2026-12-25T13:00:00-05:00",
        "late": false,
        "max": 10.11,
-       "min": 8.6,
+       "min": 8.33,
        "mine": false,
-       "mu": 9.63,
+       "mu": 9.58,
        "n": 5,
        "name": "Lukas Van Ness",
        "opp": "@CHI",
        "result": null,
-       "sigma": 0.94,
+       "sigma": 0.98,
        "slot": "DL",
        "swing": 8.25,
        "team": "GB",
@@ -8169,7 +9736,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 8.21,
+        "base": 8.25,
         "est": true,
         "form": {
          "miss": {
@@ -8178,15 +9745,15 @@
           "pts": 0.641,
           "shrunk": 1.43
          },
-         "pts": 1.123,
+         "pts": 1.11,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.482,
+          "avg": 0.698,
+          "pts": 0.469,
           "share": 0.761,
           "week": 15
          }
         },
-        "mu": 9.34,
+        "mu": 9.36,
         "parts": [
          {
           "kind": "projection",
@@ -8302,8 +9869,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 7.42,
-          "rank": 49,
+          "pts": 7.71,
+          "rank": 45,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -8320,12 +9887,12 @@
        "max": 9.26,
        "min": 5.97,
        "mine": false,
-       "mu": 9.34,
+       "mu": 9.36,
        "n": 5,
        "name": "Alim McNeill",
        "opp": "NYG",
        "result": null,
-       "sigma": 1.2,
+       "sigma": 1.19,
        "slot": "DL",
        "swing": 8.45,
        "team": "DET",
@@ -8336,7 +9903,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 10.09,
+        "base": 10.12,
         "est": true,
         "form": {
          "miss": {
@@ -8345,15 +9912,15 @@
           "pts": 0.414,
           "shrunk": 0.92
          },
-         "pts": -0.77,
+         "pts": -0.783,
          "snap": {
-          "avg": 0.696,
-          "pts": -1.184,
+          "avg": 0.698,
+          "pts": -1.197,
           "share": 0.538,
           "week": 14
          }
         },
-        "mu": 9.32,
+        "mu": 9.34,
         "parts": [
          {
           "kind": "projection",
@@ -8479,8 +10046,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 7.4,
-          "rank": 50,
+          "pts": 7.66,
+          "rank": 46,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -8490,19 +10057,19 @@
        },
        "ceiling": 15.8,
        "flags": [],
-       "floor": 2.4,
+       "floor": 2.5,
        "id": "11760",
        "kickoff": "2026-12-25T13:00:00-05:00",
        "late": false,
        "max": 12.24,
-       "min": 7.4,
+       "min": 7.66,
        "mine": false,
-       "mu": 9.32,
+       "mu": 9.34,
        "n": 5,
        "name": "Austin Booker",
        "opp": "GB",
        "result": null,
-       "sigma": 1.38,
+       "sigma": 1.35,
        "slot": "DL",
        "swing": 8.61,
        "team": "CHI",
@@ -8513,7 +10080,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 8.34,
+        "base": 8.33,
         "est": true,
         "form": {
          "miss": {
@@ -8522,15 +10089,15 @@
           "pts": 0.833,
           "shrunk": 1.85
          },
-         "pts": 0.981,
+         "pts": 0.968,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.148,
+          "avg": 0.698,
+          "pts": 0.135,
           "share": 0.716,
           "week": 15
          }
         },
-        "mu": 9.32,
+        "mu": 9.3,
         "parts": [
          {
           "kind": "projection",
@@ -8638,8 +10205,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 10.08,
-          "rank": 18,
+          "pts": 10.03,
+          "rank": 19,
           "share": 0.1363,
           "source": "FantasyData",
           "stats": [],
@@ -8649,14 +10216,14 @@
        },
        "ceiling": 14.7,
        "flags": [],
-       "floor": 3.6,
+       "floor": 3.5,
        "id": "6818",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
-       "max": 10.08,
+       "max": 10.03,
        "min": 4.89,
        "mine": false,
-       "mu": 9.32,
+       "mu": 9.3,
        "n": 4,
        "name": "Nnamdi Madubuike",
        "opp": "CLE",
@@ -8672,7 +10239,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 8.54,
+        "base": 8.57,
         "est": true,
         "form": {
          "miss": {
@@ -8681,15 +10248,15 @@
           "pts": 0.217,
           "shrunk": 0.48
          },
-         "pts": 0.56,
+         "pts": 0.546,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.343,
+          "avg": 0.698,
+          "pts": 0.329,
           "share": 0.742,
           "week": 15
          }
         },
-        "mu": 9.1,
+        "mu": 9.12,
         "parts": [
          {
           "kind": "projection",
@@ -8800,8 +10367,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 7.09,
-          "rank": 55,
+          "pts": 7.4,
+          "rank": 50,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -8816,14 +10383,14 @@
        "kickoff": "2026-12-25T20:15:00-05:00",
        "late": false,
        "max": 9.09,
-       "min": 7.09,
+       "min": 7.4,
        "mine": false,
-       "mu": 9.1,
+       "mu": 9.12,
        "n": 5,
        "name": "Leonard Williams",
        "opp": "LAR",
        "result": null,
-       "sigma": 0.96,
+       "sigma": 0.94,
        "slot": "DL",
        "swing": 7.3,
        "team": "SEA",
@@ -8834,7 +10401,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 8.57,
+        "base": 8.61,
         "est": true,
         "form": {
          "miss": {
@@ -8843,15 +10410,15 @@
           "pts": 0.632,
           "shrunk": 1.41
          },
-         "pts": 0.193,
+         "pts": 0.18,
          "snap": {
-          "avg": 0.696,
-          "pts": -0.439,
+          "avg": 0.698,
+          "pts": -0.452,
           "share": 0.638,
           "week": 15
          }
         },
-        "mu": 8.77,
+        "mu": 8.79,
         "parts": [
          {
           "kind": "projection",
@@ -8962,8 +10529,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 5.61,
-          "rank": 72,
+          "pts": 5.95,
+          "rank": 69,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -8978,14 +10545,14 @@
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 11.52,
-       "min": 5.61,
+       "min": 5.95,
        "mine": false,
-       "mu": 8.77,
+       "mu": 8.79,
        "n": 5,
        "name": "Kingsley Enagbare",
        "opp": "NE",
        "result": null,
-       "sigma": 2.19,
+       "sigma": 2.17,
        "slot": "DL",
        "swing": 8.43,
        "team": "NYJ",
@@ -9004,7 +10571,7 @@
        ],
        "badge": null,
        "breakdown": {
-        "base": 8.17,
+        "base": 8.19,
         "est": true,
         "form": {
          "miss": {
@@ -9013,10 +10580,10 @@
           "pts": -0.381,
           "shrunk": -0.85
          },
-         "pts": 0.397,
+         "pts": 0.384,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.778,
+          "avg": 0.698,
+          "pts": 0.765,
           "share": 0.8,
           "week": 15
          }
@@ -9137,8 +10704,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 8.8,
-          "rank": 71,
+          "pts": 8.95,
+          "rank": 70,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -9160,7 +10727,7 @@
        "name": "Kayvon Thibodeaux",
        "opp": "@DET",
        "result": null,
-       "sigma": 1.36,
+       "sigma": 1.37,
        "slot": "DL",
        "swing": 7.23,
        "team": "NYG",
@@ -9171,7 +10738,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 10.09,
+        "base": 10.11,
         "est": true,
         "form": {
          "miss": {
@@ -9180,15 +10747,15 @@
           "pts": -0.267,
           "shrunk": -0.59
          },
-         "pts": -1.635,
+         "pts": -1.648,
          "snap": {
-          "avg": 0.696,
-          "pts": -1.368,
+          "avg": 0.698,
+          "pts": -1.381,
           "share": 0.514,
           "week": 15
          }
         },
-        "mu": 8.45,
+        "mu": 8.47,
         "parts": [
          {
           "kind": "projection",
@@ -9309,8 +10876,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 9.23,
-          "rank": 24,
+          "pts": 9.5,
+          "rank": 23,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -9327,7 +10894,7 @@
        "max": 12.95,
        "min": 6.13,
        "mine": false,
-       "mu": 8.45,
+       "mu": 8.47,
        "n": 5,
        "name": "Nick Bosa",
        "opp": "@KC",
@@ -9352,15 +10919,15 @@
           "pts": -0.152,
           "shrunk": -0.34
          },
-         "pts": -0.136,
+         "pts": -0.149,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.016,
+          "avg": 0.698,
+          "pts": 0.003,
           "share": 0.698,
           "week": 15
          }
         },
-        "mu": 8.28,
+        "mu": 8.27,
         "parts": [
          {
           "kind": "projection",
@@ -9476,7 +11043,7 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 10.23,
+          "pts": 10.24,
           "rank": 16,
           "share": 0.1026,
           "source": "FantasyData",
@@ -9491,10 +11058,10 @@
        "id": "7633",
        "kickoff": "2026-12-27T16:05:00-05:00",
        "late": false,
-       "max": 10.23,
+       "max": 10.24,
        "min": 5.97,
        "mine": false,
-       "mu": 8.28,
+       "mu": 8.27,
        "n": 5,
        "name": "Kwity Paye",
        "opp": "TEN",
@@ -9519,15 +11086,15 @@
           "pts": 0.62,
           "shrunk": 1.38
          },
-         "pts": 0.398,
+         "pts": 0.385,
          "snap": {
-          "avg": 0.696,
-          "pts": -0.222,
+          "avg": 0.698,
+          "pts": -0.235,
           "share": 0.667,
           "week": 15
          }
         },
-        "mu": 8.05,
+        "mu": 8.04,
         "parts": [
          {
           "kind": "projection",
@@ -9653,12 +11220,12 @@
        "max": 10.84,
        "min": 5.25,
        "mine": false,
-       "mu": 8.05,
+       "mu": 8.04,
        "n": 4,
        "name": "Tershawn Wharton",
        "opp": "@PIT",
        "result": null,
-       "sigma": 1.53,
+       "sigma": 1.54,
        "slot": "DL",
        "swing": 6.76,
        "team": "CAR",
@@ -9669,7 +11236,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 7.9,
+        "base": 7.88,
         "est": true,
         "form": {
          "miss": {
@@ -9678,15 +11245,15 @@
           "pts": 0.661,
           "shrunk": 1.47
          },
-         "pts": 0.142,
+         "pts": 0.129,
          "snap": {
-          "avg": 0.696,
-          "pts": -0.519,
+          "avg": 0.698,
+          "pts": -0.532,
           "share": 0.627,
           "week": 15
          }
         },
-        "mu": 8.05,
+        "mu": 8.01,
         "parts": [
          {
           "kind": "projection",
@@ -9792,8 +11359,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 6.11,
-          "rank": 65,
+          "pts": 5.91,
+          "rank": 70,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -9810,14 +11377,14 @@
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 8.75,
-       "min": 5.97,
+       "min": 5.91,
        "mine": false,
-       "mu": 8.05,
+       "mu": 8.01,
        "n": 5,
        "name": "Mason Graham",
        "opp": "@BAL",
        "result": null,
-       "sigma": 1.16,
+       "sigma": 1.19,
        "slot": "DL",
        "swing": 7.41,
        "team": "CLE",
@@ -9837,15 +11404,15 @@
           "pts": 0.605,
           "shrunk": 1.34
          },
-         "pts": 0.849,
+         "pts": 0.836,
          "snap": {
-          "avg": 0.696,
-          "pts": 0.244,
+          "avg": 0.698,
+          "pts": 0.231,
           "share": 0.729,
           "week": 15
          }
         },
-        "mu": 7.75,
+        "mu": 7.74,
         "parts": [
          {
           "kind": "projection",
@@ -9927,7 +11494,7 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 7.08,
+          "pts": 7.09,
           "rank": 84,
           "share": 0.282,
           "source": "FantasyPros",
@@ -9943,8 +11510,8 @@
           "kind": "rank",
           "late": false,
           "list": "DL",
-          "pts": 8.11,
-          "rank": 40,
+          "pts": 8.13,
+          "rank": 39,
           "share": 0.1363,
           "source": "FantasyData",
           "stats": [],
@@ -9956,19 +11523,19 @@
        "flags": [
         "Q"
        ],
-       "floor": 2.5,
+       "floor": 2.4,
        "id": "3236",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
-       "max": 8.11,
+       "max": 8.13,
        "min": 6.47,
        "mine": false,
-       "mu": 7.75,
+       "mu": 7.74,
        "n": 4,
        "name": "Maliek Collins",
        "opp": "@BAL",
        "result": null,
-       "sigma": 1.03,
+       "sigma": 1.04,
        "slot": "DL",
        "swing": 6.62,
        "team": "CLE",
@@ -9977,6 +11544,1821 @@
       }
      ],
      "tier": 4
+    }
+   ]
+  },
+  "FLEX": {
+   "hidden": 205,
+   "no_projection": 0,
+   "played": [],
+   "played_hidden": 0,
+   "since_tuesday": null,
+   "tier_count": 9,
+   "tiers": [
+    {
+     "anchor_mu": 8.49,
+     "players": [
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 8.49,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 9.63,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            0.98,
+            false
+           ],
+           [
+            "rec yd",
+            6.46,
+            false
+           ],
+           [
+            "rec TD",
+            0.05,
+            false
+           ],
+           [
+            "rush yd",
+            48.01,
+            false
+           ],
+           [
+            "rush TD",
+            0.49,
+            false
+           ],
+           [
+            "fumble lost",
+            0.05,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 6.79,
+          "rank": 139,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 13.0,
+       "flags": [],
+       "floor": 3.3,
+       "id": "11588",
+       "kickoff": "2026-12-24T20:15:00-05:00",
+       "late": false,
+       "max": 9.63,
+       "min": 6.79,
+       "mine": false,
+       "mu": 8.49,
+       "n": 2,
+       "name": "Jawhar Jordan",
+       "opp": "@PHI",
+       "pos": "RB",
+       "result": null,
+       "sigma": 1.15,
+       "slot": "FLEX",
+       "swing": 6.2,
+       "team": "HOU",
+       "tier": 1,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 8.13,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 8.13,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            3.03,
+            false
+           ],
+           [
+            "rec yd",
+            37.59,
+            false
+           ],
+           [
+            "rec TD",
+            0.22,
+            false
+           ],
+           [
+            "rush yd",
+            0.22,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 8.12,
+          "rank": 113,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 12.8,
+       "flags": [],
+       "floor": 2.8,
+       "id": "4177",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 8.13,
+       "min": 8.12,
+       "mine": false,
+       "mu": 8.13,
+       "n": 2,
+       "name": "Mack Hollins",
+       "opp": "@NYJ",
+       "pos": "WR",
+       "result": null,
+       "sigma": 0.82,
+       "slot": "FLEX",
+       "swing": 6.38,
+       "team": "NE",
+       "tier": 1,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 7.5,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 6.74,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.79,
+            false
+           ],
+           [
+            "rec yd",
+            35.63,
+            false
+           ],
+           [
+            "rec TD",
+            0.23,
+            false
+           ],
+           [
+            "rush yd",
+            0.11,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 8.64,
+          "rank": 101,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 12.0,
+       "flags": [],
+       "floor": 2.3,
+       "id": "8119",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 8.64,
+       "min": 6.74,
+       "mine": false,
+       "mu": 7.5,
+       "n": 2,
+       "name": "Jahan Dotson",
+       "opp": "TB",
+       "pos": "WR",
+       "result": null,
+       "sigma": 0.98,
+       "slot": "FLEX",
+       "swing": 6.16,
+       "team": "ATL",
+       "tier": 1,
+       "unavailable": []
+      }
+     ],
+     "tier": 1
+    },
+    {
+     "anchor_mu": 7.08,
+     "players": [
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 7.08,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 7.09,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            2.27,
+            false
+           ],
+           [
+            "rec yd",
+            37.4,
+            false
+           ],
+           [
+            "rec TD",
+            0.18,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 7.06,
+          "rank": 130,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 11.5,
+       "flags": [],
+       "floor": 2.0,
+       "id": "3155",
+       "kickoff": "2026-12-26T16:30:00-05:00",
+       "late": false,
+       "max": 7.09,
+       "min": 7.06,
+       "mine": false,
+       "mu": 7.08,
+       "n": 2,
+       "name": "Laquon Treadwell",
+       "opp": "CIN",
+       "pos": "WR",
+       "result": null,
+       "sigma": 0.82,
+       "slot": "FLEX",
+       "swing": 6.01,
+       "team": "IND",
+       "tier": 2,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 6.85,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 8.25,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            2.76,
+            false
+           ],
+           [
+            "rec yd",
+            32.71,
+            false
+           ],
+           [
+            "rec TD",
+            0.14,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 4.75,
+          "rank": 212,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 11.1,
+       "flags": [],
+       "floor": 1.9,
+       "id": "4144",
+       "kickoff": "2026-12-25T13:00:00-05:00",
+       "late": false,
+       "max": 8.25,
+       "min": 4.75,
+       "mine": false,
+       "mu": 6.85,
+       "n": 2,
+       "name": "Jonnu Smith",
+       "opp": "@CHI",
+       "pos": "TE",
+       "result": null,
+       "sigma": 1.28,
+       "slot": "FLEX",
+       "swing": 5.85,
+       "team": "GB",
+       "tier": 2,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 6.77,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 6.79,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.92,
+            false
+           ],
+           [
+            "rec yd",
+            36.7,
+            false
+           ],
+           [
+            "rec TD",
+            0.2,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 6.74,
+          "rank": 140,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 11.1,
+       "flags": [],
+       "floor": 1.8,
+       "id": "11762",
+       "kickoff": "2026-12-26T16:30:00-05:00",
+       "late": false,
+       "max": 6.79,
+       "min": 6.74,
+       "mine": false,
+       "mu": 6.77,
+       "n": 2,
+       "name": "Anthony Gould",
+       "opp": "CIN",
+       "pos": "WR",
+       "result": null,
+       "sigma": 0.82,
+       "slot": "FLEX",
+       "swing": 5.9,
+       "team": "IND",
+       "tier": 2,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 6.66,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 8.11,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            2.99,
+            false
+           ],
+           [
+            "rec yd",
+            28.44,
+            false
+           ],
+           [
+            "rec TD",
+            0.13,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 4.49,
+          "rank": 218,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 10.9,
+       "flags": [],
+       "floor": 1.8,
+       "id": "11593",
+       "kickoff": "2026-12-27T20:20:00-05:00",
+       "late": false,
+       "max": 8.11,
+       "min": 4.49,
+       "mine": false,
+       "mu": 6.66,
+       "n": 2,
+       "name": "Brevyn Spann-Ford",
+       "opp": "JAX",
+       "pos": "TE",
+       "result": null,
+       "sigma": 1.31,
+       "slot": "FLEX",
+       "swing": 5.77,
+       "team": "DAL",
+       "tier": 2,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 6.47,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 7.44,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            2.54,
+            false
+           ],
+           [
+            "rec yd",
+            34.62,
+            false
+           ],
+           [
+            "rec TD",
+            0.24,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 5.02,
+          "rank": 172,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 10.7,
+       "flags": [],
+       "floor": 1.6,
+       "id": "4981",
+       "kickoff": "2026-12-27T16:05:00-05:00",
+       "late": false,
+       "max": 7.44,
+       "min": 5.02,
+       "mine": false,
+       "mu": 6.47,
+       "n": 2,
+       "name": "Calvin Ridley",
+       "opp": "@LV",
+       "pos": "WR",
+       "result": null,
+       "sigma": 1.07,
+       "slot": "FLEX",
+       "swing": 5.79,
+       "team": "TEN",
+       "tier": 2,
+       "unavailable": []
+      }
+     ],
+     "tier": 2
+    },
+    {
+     "anchor_mu": 6.04,
+     "players": [
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 6.04,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.68,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            2.32,
+            false
+           ],
+           [
+            "rec yd",
+            24.6,
+            false
+           ],
+           [
+            "rec TD",
+            0.12,
+            false
+           ],
+           [
+            "rush yd",
+            1.2,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 6.57,
+          "rank": 145,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 10.1,
+       "flags": [],
+       "floor": 1.3,
+       "id": "3634",
+       "kickoff": "2026-12-25T13:00:00-05:00",
+       "late": false,
+       "max": 6.57,
+       "min": 5.68,
+       "mine": false,
+       "mu": 6.04,
+       "n": 2,
+       "name": "Kalif Raymond",
+       "opp": "GB",
+       "pos": "WR",
+       "result": null,
+       "sigma": 0.85,
+       "slot": "FLEX",
+       "swing": 5.62,
+       "team": "CHI",
+       "tier": 3,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 5.47,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.43,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.36,
+            false
+           ],
+           [
+            "rec yd",
+            16.13,
+            false
+           ],
+           [
+            "rec TD",
+            0.13,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 7.04,
+          "rank": 150,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 9.3,
+       "flags": [],
+       "floor": 1.0,
+       "id": "9479",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 7.04,
+       "min": 4.43,
+       "mine": false,
+       "mu": 5.47,
+       "n": 2,
+       "name": "Darnell Washington",
+       "opp": "CAR",
+       "pos": "TE",
+       "result": null,
+       "sigma": 1.1,
+       "slot": "FLEX",
+       "swing": 5.29,
+       "team": "PIT",
+       "tier": 3,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 5.39,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 6.02,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.86,
+            false
+           ],
+           [
+            "rec yd",
+            27.75,
+            false
+           ],
+           [
+            "rec TD",
+            0.23,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 4.46,
+          "rank": 178,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 9.3,
+       "flags": [],
+       "floor": 0.9,
+       "id": "13338",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 6.02,
+       "min": 4.46,
+       "mine": false,
+       "mu": 5.39,
+       "n": 2,
+       "name": "Kevin Coleman Jr.",
+       "opp": "LAC",
+       "pos": "WR",
+       "result": null,
+       "sigma": 0.93,
+       "slot": "FLEX",
+       "swing": 5.37,
+       "team": "MIA",
+       "tier": 3,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 5.27,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 6.6,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            2.21,
+            false
+           ],
+           [
+            "rec yd",
+            28.01,
+            false
+           ],
+           [
+            "rec TD",
+            0.26,
+            false
+           ],
+           [
+            "rush yd",
+            0.3,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 3.28,
+          "rank": 214,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 9.2,
+       "flags": [],
+       "floor": 0.8,
+       "id": "12483",
+       "kickoff": "2026-12-27T16:05:00-05:00",
+       "late": false,
+       "max": 6.6,
+       "min": 3.28,
+       "mine": false,
+       "mu": 5.27,
+       "n": 2,
+       "name": "Jack Bech",
+       "opp": "TEN",
+       "pos": "WR",
+       "result": null,
+       "sigma": 1.24,
+       "slot": "FLEX",
+       "swing": 5.32,
+       "team": "LV",
+       "tier": 3,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 5.13,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.93,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.03,
+            false
+           ],
+           [
+            "rec yd",
+            7.48,
+            false
+           ],
+           [
+            "rush yd",
+            27.68,
+            false
+           ],
+           [
+            "rush TD",
+            0.2,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 3.95,
+          "rank": 193,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 8.8,
+       "flags": [],
+       "floor": 1.0,
+       "id": "6828",
+       "kickoff": "2026-12-24T20:15:00-05:00",
+       "late": false,
+       "max": 5.93,
+       "min": 3.95,
+       "mine": false,
+       "mu": 5.13,
+       "n": 2,
+       "name": "A.J. Dillon",
+       "opp": "HOU",
+       "pos": "RB",
+       "result": null,
+       "sigma": 0.99,
+       "slot": "FLEX",
+       "swing": 4.97,
+       "team": "PHI",
+       "tier": 3,
+       "unavailable": []
+      }
+     ],
+     "tier": 3
+    },
+    {
+     "anchor_mu": 5.04,
+     "players": [
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 5.04,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.31,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.51,
+            false
+           ],
+           [
+            "rec yd",
+            22.7,
+            false
+           ],
+           [
+            "rec TD",
+            0.09,
+            false
+           ],
+           [
+            "rush yd",
+            0.11,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 6.14,
+          "rank": 154,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 8.9,
+       "flags": [],
+       "floor": 0.7,
+       "id": "6783",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 6.14,
+       "min": 4.31,
+       "mine": false,
+       "mu": 5.04,
+       "n": 2,
+       "name": "Jerry Jeudy",
+       "opp": "@BAL",
+       "pos": "WR",
+       "result": null,
+       "sigma": 0.97,
+       "slot": "FLEX",
+       "swing": 5.22,
+       "team": "CLE",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.99,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.94,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.43,
+            false
+           ],
+           [
+            "rec yd",
+            10.04,
+            false
+           ],
+           [
+            "rush yd",
+            18.3,
+            false
+           ],
+           [
+            "rush TD",
+            0.08,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 5.05,
+          "rank": 171,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 8.6,
+       "flags": [],
+       "floor": 0.9,
+       "id": "4663",
+       "kickoff": "2026-12-26T20:00:00-05:00",
+       "late": false,
+       "max": 5.05,
+       "min": 4.94,
+       "mine": false,
+       "mu": 4.99,
+       "n": 2,
+       "name": "Austin Ekeler",
+       "opp": "@MIN",
+       "pos": "RB",
+       "result": null,
+       "sigma": 0.82,
+       "slot": "FLEX",
+       "swing": 4.91,
+       "team": "WAS",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.9,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.64,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            2.02,
+            false
+           ],
+           [
+            "rec yd",
+            17.57,
+            false
+           ],
+           [
+            "rec TD",
+            0.06,
+            false
+           ],
+           [
+            "rush yd",
+            4.42,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 5.3,
+          "rank": 166,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 8.5,
+       "flags": [],
+       "floor": 0.8,
+       "id": "6039",
+       "kickoff": "2026-12-25T16:30:00-05:00",
+       "late": false,
+       "max": 5.3,
+       "min": 4.64,
+       "mine": false,
+       "mu": 4.9,
+       "n": 2,
+       "name": "Ty Johnson",
+       "opp": "@DEN",
+       "pos": "RB",
+       "result": null,
+       "sigma": 0.84,
+       "slot": "FLEX",
+       "swing": 4.88,
+       "team": "BUF",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.71,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.46,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.39,
+            false
+           ],
+           [
+            "rec yd",
+            10.64,
+            false
+           ],
+           [
+            "rec TD",
+            0.06,
+            false
+           ],
+           [
+            "rush yd",
+            13.26,
+            false
+           ],
+           [
+            "rush TD",
+            0.06,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 5.09,
+          "rank": 170,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 8.2,
+       "flags": [],
+       "floor": 0.7,
+       "id": "11370",
+       "kickoff": "2026-12-25T13:00:00-05:00",
+       "late": false,
+       "max": 5.09,
+       "min": 4.46,
+       "mine": false,
+       "mu": 4.71,
+       "n": 2,
+       "name": "Chris Brooks",
+       "opp": "@CHI",
+       "pos": "RB",
+       "result": null,
+       "sigma": 0.84,
+       "slot": "FLEX",
+       "swing": 4.8,
+       "team": "GB",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.5,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.46,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.25,
+            false
+           ],
+           [
+            "rec yd",
+            12.63,
+            false
+           ],
+           [
+            "rec TD",
+            0.22,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 4.56,
+          "rank": 194,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 8.0,
+       "flags": [],
+       "floor": 0.4,
+       "id": "5857",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 4.56,
+       "min": 4.46,
+       "mine": false,
+       "mu": 4.5,
+       "n": 2,
+       "name": "Noah Fant",
+       "opp": "ARI",
+       "pos": "TE",
+       "result": null,
+       "sigma": 0.82,
+       "slot": "FLEX",
+       "swing": 4.86,
+       "team": "NO",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.48,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.28,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.57,
+            false
+           ],
+           [
+            "rec yd",
+            9.98,
+            false
+           ],
+           [
+            "rec TD",
+            0.08,
+            false
+           ],
+           [
+            "rush yd",
+            10.16,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 4.78,
+          "rank": 174,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 7.9,
+       "flags": [],
+       "floor": 0.5,
+       "id": "8136",
+       "kickoff": "2026-12-26T20:00:00-05:00",
+       "late": false,
+       "max": 4.78,
+       "min": 4.28,
+       "mine": false,
+       "mu": 4.48,
+       "n": 2,
+       "name": "Rachaad White",
+       "opp": "@MIN",
+       "pos": "RB",
+       "result": null,
+       "sigma": 0.83,
+       "slot": "FLEX",
+       "swing": 4.7,
+       "team": "WAS",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.47,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.65,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.66,
+            false
+           ],
+           [
+            "rec yd",
+            16.8,
+            false
+           ],
+           [
+            "rec TD",
+            0.08,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 4.2,
+          "rank": 211,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 8.0,
+       "flags": [],
+       "floor": 0.4,
+       "id": "12473",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 4.65,
+       "min": 4.2,
+       "mine": false,
+       "mu": 4.47,
+       "n": 2,
+       "name": "Mitchell Evans",
+       "opp": "@PIT",
+       "pos": "TE",
+       "result": null,
+       "sigma": 0.83,
+       "slot": "FLEX",
+       "swing": 4.85,
+       "team": "CAR",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.47,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.88,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.62,
+            false
+           ],
+           [
+            "rec yd",
+            16.86,
+            false
+           ],
+           [
+            "rec TD",
+            0.13,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 3.86,
+          "rank": 216,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 8.0,
+       "flags": [],
+       "floor": 0.4,
+       "id": "8127",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 4.88,
+       "min": 3.86,
+       "mine": false,
+       "mu": 4.47,
+       "n": 2,
+       "name": "Charlie Kolar",
+       "opp": "@MIA",
+       "pos": "TE",
+       "result": null,
+       "sigma": 0.87,
+       "slot": "FLEX",
+       "swing": 4.85,
+       "team": "LAC",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.33,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.77,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.98,
+            false
+           ],
+           [
+            "rec yd",
+            20.81,
+            false
+           ],
+           [
+            "rec TD",
+            0.12,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 2.16,
+          "rank": 274,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 7.8,
+       "flags": [],
+       "floor": 0.3,
+       "id": "10231",
+       "kickoff": "2026-12-27T13:00:00-05:00",
+       "late": false,
+       "max": 5.77,
+       "min": 2.16,
+       "mine": false,
+       "mu": 4.33,
+       "n": 2,
+       "name": "Elijah Higgins",
+       "opp": "@NO",
+       "pos": "TE",
+       "result": null,
+       "sigma": 1.31,
+       "slot": "FLEX",
+       "swing": 4.78,
+       "team": "ARI",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.15,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.45,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.62,
+            false
+           ],
+           [
+            "rec yd",
+            15.57,
+            false
+           ],
+           [
+            "rec TD",
+            0.08,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 3.71,
+          "rank": 221,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 7.6,
+       "flags": [],
+       "floor": 0.2,
+       "id": "7828",
+       "kickoff": "2026-12-27T16:25:00-05:00",
+       "late": false,
+       "max": 4.45,
+       "min": 3.71,
+       "mine": false,
+       "mu": 4.15,
+       "n": 2,
+       "name": "Noah Gray",
+       "opp": "SF",
+       "pos": "TE",
+       "result": null,
+       "sigma": 0.84,
+       "slot": "FLEX",
+       "swing": 4.7,
+       "team": "KC",
+       "tier": 4,
+       "unavailable": []
+      },
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.15,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 5.4,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.83,
+            false
+           ],
+           [
+            "rec yd",
+            15.77,
+            false
+           ],
+           [
+            "rec TD",
+            0.18,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 2.27,
+          "rank": 269,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 7.6,
+       "flags": [],
+       "floor": 0.2,
+       "id": "6001",
+       "kickoff": "2026-12-26T16:30:00-05:00",
+       "late": false,
+       "max": 5.4,
+       "min": 2.27,
+       "mine": false,
+       "mu": 4.15,
+       "n": 2,
+       "name": "Drew Sample",
+       "opp": "@IND",
+       "pos": "TE",
+       "result": null,
+       "sigma": 1.2,
+       "slot": "FLEX",
+       "swing": 4.7,
+       "team": "CIN",
+       "tier": 4,
+       "unavailable": []
+      }
+     ],
+     "tier": 4
+    },
+    {
+     "anchor_mu": 4.02,
+     "players": [
+      {
+       "also": [],
+       "badge": null,
+       "breakdown": {
+        "est": false,
+        "mu": 4.02,
+        "parts": [
+         {
+          "kind": "projection",
+          "late": false,
+          "pts": 4.09,
+          "share": 0.6,
+          "source": "Sleeper",
+          "stats": [
+           [
+            "rec",
+            1.02,
+            false
+           ],
+           [
+            "rec yd",
+            21.17,
+            false
+           ],
+           [
+            "rec TD",
+            0.15,
+            false
+           ],
+           [
+            "rush yd",
+            0.51,
+            false
+           ]
+          ],
+          "zero": false
+         },
+         {
+          "censored": false,
+          "kind": "rank",
+          "late": false,
+          "list": "FLEX",
+          "pts": 3.93,
+          "rank": 195,
+          "share": 0.4,
+          "source": "FantasyPros",
+          "stats": [],
+          "zero": false
+         }
+        ]
+       },
+       "ceiling": 7.5,
+       "flags": [],
+       "floor": 0.0,
+       "id": "6427",
+       "kickoff": "2026-12-26T16:30:00-05:00",
+       "late": false,
+       "max": 4.09,
+       "min": 3.93,
+       "mine": false,
+       "mu": 4.02,
+       "n": 2,
+       "name": "Ashton Dulin",
+       "opp": "CIN",
+       "pos": "WR",
+       "result": null,
+       "sigma": 0.82,
+       "slot": "FLEX",
+       "swing": 4.78,
+       "team": "IND",
+       "tier": 5,
+       "unavailable": []
+      }
+     ],
+     "tier": 5
     }
    ]
   },
@@ -10165,7 +13547,7 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 9.18,
+        "mu": 9.19,
         "parts": [
          {
           "kind": "projection",
@@ -10269,8 +13651,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 8.93,
-          "rank": 16,
+          "pts": 9.12,
+          "rank": 15,
           "share": 0.0756,
           "source": "FantasyData",
           "stats": [],
@@ -10290,7 +13672,7 @@
          }
         ]
        },
-       "ceiling": 13.7,
+       "ceiling": 13.8,
        "flags": [],
        "floor": 4.6,
        "id": "6528",
@@ -10299,7 +13681,7 @@
        "max": 9.77,
        "min": 8.37,
        "mine": false,
-       "mu": 9.18,
+       "mu": 9.19,
        "n": 6,
        "name": "Joey Slye",
        "opp": "@LV",
@@ -10624,7 +14006,7 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 8.24,
+        "mu": 8.25,
         "parts": [
          {
           "kind": "projection",
@@ -10728,8 +14110,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 7.78,
-          "rank": 23,
+          "pts": 7.92,
+          "rank": 22,
           "share": 0.0756,
           "source": "FantasyData",
           "stats": [],
@@ -10751,14 +14133,14 @@
        },
        "ceiling": 12.6,
        "flags": [],
-       "floor": 3.8,
+       "floor": 3.9,
        "id": "10955",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 9.62,
        "min": 7.34,
        "mine": false,
-       "mu": 8.24,
+       "mu": 8.25,
        "n": 6,
        "name": "Chad Ryland",
        "opp": "@NO",
@@ -10775,7 +14157,7 @@
        "badge": null,
        "breakdown": {
         "est": true,
-        "mu": 7.97,
+        "mu": 7.96,
         "parts": [
          {
           "kind": "projection",
@@ -10884,8 +14266,8 @@
           "kind": "rank",
           "late": false,
           "list": "K",
-          "pts": 7.92,
-          "rank": 22,
+          "pts": 7.78,
+          "rank": 23,
           "share": 0.0756,
           "source": "FantasyData",
           "stats": [],
@@ -10914,7 +14296,7 @@
        "max": 8.72,
        "min": 7.41,
        "mine": false,
-       "mu": 7.97,
+       "mu": 7.96,
        "n": 6,
        "name": "Ryan Fitzgerald",
        "opp": "@PIT",
@@ -13000,13 +16382,13 @@
      "tier": 1
     },
     {
-     "anchor_mu": 15.8,
+     "anchor_mu": 15.82,
      "players": [
       {
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 15.02,
+        "base": 15.04,
         "est": true,
         "form": {
          "pts": 0.782,
@@ -13017,7 +16399,7 @@
           "week": 15
          }
         },
-        "mu": 15.8,
+        "mu": 15.82,
         "parts": [
          {
           "kind": "projection",
@@ -13138,8 +16520,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 16.01,
-          "rank": 13,
+          "pts": 16.19,
+          "rank": 11,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -13156,7 +16538,7 @@
        "max": 16.43,
        "min": 11.9,
        "mine": false,
-       "mu": 15.8,
+       "mu": 15.82,
        "n": 5,
        "name": "Christian Elliss",
        "opp": "@NYJ",
@@ -13172,7 +16554,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 15.0,
+        "base": 14.98,
         "est": true,
         "form": {
          "pts": 0.782,
@@ -13183,7 +16565,7 @@
           "week": 15
          }
         },
-        "mu": 15.79,
+        "mu": 15.76,
         "parts": [
          {
           "kind": "projection",
@@ -13314,8 +16696,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 14.95,
-          "rank": 21,
+          "pts": 14.67,
+          "rank": 22,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -13325,14 +16707,14 @@
        },
        "ceiling": 21.9,
        "flags": [],
-       "floor": 9.3,
+       "floor": 9.2,
        "id": "6131",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
        "max": 16.44,
        "min": 12.4,
        "mine": false,
-       "mu": 15.79,
+       "mu": 15.76,
        "n": 5,
        "name": "Mack Wilson Sr.",
        "opp": "@NO",
@@ -13695,7 +17077,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 14.66,
+        "base": 14.67,
         "est": true,
         "form": {
          "pts": 0.782,
@@ -13822,7 +17204,7 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 13.79,
+          "pts": 13.82,
           "rank": 29,
           "share": 0.1026,
           "source": "FantasyData",
@@ -14200,7 +17582,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 15.44,
+        "base": 15.46,
         "est": true,
         "form": {
          "pts": -0.231,
@@ -14211,7 +17593,7 @@
           "week": 15
          }
         },
-        "mu": 15.21,
+        "mu": 15.23,
         "parts": [
          {
           "kind": "projection",
@@ -14332,8 +17714,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 15.21,
-          "rank": 18,
+          "pts": 15.35,
+          "rank": 17,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -14350,7 +17732,7 @@
        "max": 16.59,
        "min": 13.12,
        "mine": false,
-       "mu": 15.21,
+       "mu": 15.23,
        "n": 5,
        "name": "Drue Tranquill",
        "opp": "SF",
@@ -14511,7 +17893,7 @@
        "name": "Eric Wilson",
        "opp": "WAS",
        "result": null,
-       "sigma": 1.52,
+       "sigma": 1.53,
        "slot": "LB",
        "swing": 8.35,
        "team": "MIN",
@@ -14522,7 +17904,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.83,
+        "base": 13.88,
         "est": true,
         "form": {
          "pts": 0.782,
@@ -14533,7 +17915,7 @@
           "week": 15
          }
         },
-        "mu": 14.61,
+        "mu": 14.66,
         "parts": [
          {
           "kind": "projection",
@@ -14654,8 +18036,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 2.91,
-          "rank": 93,
+          "pts": 3.36,
+          "rank": 92,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -14663,21 +18045,21 @@
          }
         ]
        },
-       "ceiling": 20.5,
+       "ceiling": 20.6,
        "flags": [],
        "floor": 8.3,
        "id": "6119",
        "kickoff": "2026-12-28T20:15:00-05:00",
        "late": false,
        "max": 18.54,
-       "min": 2.91,
+       "min": 3.36,
        "mine": false,
-       "mu": 14.61,
+       "mu": 14.66,
        "n": 5,
        "name": "Devin White",
        "opp": "NYG",
        "result": null,
-       "sigma": 4.7,
+       "sigma": 4.63,
        "slot": "LB",
        "swing": 7.9,
        "team": "DET",
@@ -14688,7 +18070,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.85,
+        "base": 13.86,
         "est": true,
         "form": {
          "pts": 0.641,
@@ -14699,7 +18081,7 @@
           "week": 15
          }
         },
-        "mu": 14.49,
+        "mu": 14.5,
         "parts": [
          {
           "kind": "projection",
@@ -14825,8 +18207,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 14.01,
-          "rank": 28,
+          "pts": 14.06,
+          "rank": 27,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -14845,7 +18227,7 @@
        "max": 15.97,
        "min": 10.68,
        "mine": false,
-       "mu": 14.49,
+       "mu": 14.5,
        "n": 5,
        "name": "Frankie Luvu",
        "opp": "@MIN",
@@ -14861,7 +18243,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 14.1,
+        "base": 14.09,
         "est": true,
         "form": {
          "pts": 0.259,
@@ -14872,7 +18254,7 @@
           "week": 15
          }
         },
-        "mu": 14.36,
+        "mu": 14.35,
         "parts": [
          {
           "kind": "projection",
@@ -14979,7 +18361,7 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 13.79,
+          "pts": 13.82,
           "rank": 32,
           "share": 0.2124,
           "source": "FantasyPros",
@@ -15003,8 +18385,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 16.1,
-          "rank": 12,
+          "pts": 16.01,
+          "rank": 13,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -15021,12 +18403,12 @@
        "max": 16.6,
        "min": 8.19,
        "mine": false,
-       "mu": 14.36,
+       "mu": 14.35,
        "n": 5,
        "name": "Tyrel Dodson",
        "opp": "@PIT",
        "result": null,
-       "sigma": 2.72,
+       "sigma": 2.71,
        "slot": "LB",
        "swing": 7.82,
        "team": "CAR",
@@ -15317,8 +18699,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 14.06,
-          "rank": 27,
+          "pts": 14.01,
+          "rank": 28,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -15540,7 +18922,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.13,
+        "base": 13.23,
         "est": true,
         "form": {
          "pts": 0.782,
@@ -15551,7 +18933,7 @@
           "week": 15
          }
         },
-        "mu": 13.91,
+        "mu": 14.01,
         "parts": [
          {
           "kind": "projection",
@@ -15677,8 +19059,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 14.16,
-          "rank": 24,
+          "pts": 15.16,
+          "rank": 19,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -15686,21 +19068,21 @@
          }
         ]
        },
-       "ceiling": 19.5,
+       "ceiling": 19.6,
        "flags": [],
-       "floor": 7.9,
+       "floor": 8.0,
        "id": "5726",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
-       "max": 14.29,
+       "max": 15.16,
        "min": 9.98,
        "mine": false,
-       "mu": 13.91,
+       "mu": 14.01,
        "n": 5,
        "name": "Robert Spillane",
        "opp": "@NYJ",
        "result": null,
-       "sigma": 1.71,
+       "sigma": 1.77,
        "slot": "LB",
        "swing": 7.52,
        "team": "NE",
@@ -15711,7 +19093,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.67,
+        "base": 13.62,
         "est": true,
         "form": {
          "pts": 0.232,
@@ -15722,7 +19104,7 @@
           "week": 15
          }
         },
-        "mu": 13.9,
+        "mu": 13.85,
         "parts": [
          {
           "kind": "projection",
@@ -15853,8 +19235,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 14.67,
-          "rank": 22,
+          "pts": 14.16,
+          "rank": 24,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -15862,21 +19244,21 @@
          }
         ]
        },
-       "ceiling": 19.4,
+       "ceiling": 19.3,
        "flags": [],
-       "floor": 8.1,
+       "floor": 8.0,
        "id": "12566",
        "kickoff": "2026-12-24T20:15:00-05:00",
        "late": false,
        "max": 15.21,
        "min": 8.42,
        "mine": false,
-       "mu": 13.9,
+       "mu": 13.85,
        "n": 5,
        "name": "Jihaad Campbell",
        "opp": "HOU",
        "result": null,
-       "sigma": 2.29,
+       "sigma": 2.28,
        "slot": "LB",
        "swing": 7.29,
        "team": "PHI",
@@ -15887,7 +19269,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.58,
+        "base": 13.57,
         "est": true,
         "form": {
          "pts": 0.24,
@@ -15898,7 +19280,7 @@
           "week": 15
          }
         },
-        "mu": 13.82,
+        "mu": 13.81,
         "parts": [
          {
           "kind": "projection",
@@ -16019,8 +19401,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 15.16,
-          "rank": 19,
+          "pts": 15.09,
+          "rank": 20,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -16034,10 +19416,10 @@
        "id": "8680",
        "kickoff": "2026-12-27T13:00:00-05:00",
        "late": false,
-       "max": 15.16,
+       "max": 15.15,
        "min": 9.27,
        "mine": false,
-       "mu": 13.82,
+       "mu": 13.81,
        "n": 5,
        "name": "Jack Gibbens",
        "opp": "@NO",
@@ -16053,7 +19435,7 @@
        "also": [],
        "badge": null,
        "breakdown": {
-        "base": 13.22,
+        "base": 13.21,
         "est": true,
         "form": {
          "pts": 0.477,
@@ -16064,7 +19446,7 @@
           "week": 15
          }
         },
-        "mu": 13.7,
+        "mu": 13.69,
         "parts": [
          {
           "kind": "projection",
@@ -16165,8 +19547,8 @@
           "kind": "rank",
           "late": false,
           "list": "LB",
-          "pts": 16.19,
-          "rank": 11,
+          "pts": 16.1,
+          "rank": 12,
           "share": 0.1026,
           "source": "FantasyData",
           "stats": [],
@@ -16183,7 +19565,7 @@
        "max": 17.02,
        "min": 6.15,
        "mine": false,
-       "mu": 13.7,
+       "mu": 13.69,
        "n": 5,
        "name": "Bryce Boettcher",
        "opp": "CIN",
@@ -16738,17 +20120,18 @@
  "sigma_out": {
   "DB": 5.228,
   "DL": 5.681,
+  "FLEX": 5.0,
   "K": 5.0,
   "LB": 5.625
  },
  "sources": {
   "cbs_k": {
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "group": "k",
    "kind": "projection",
    "label": "CBS",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "match": {
     "names": [
      "Andres Borregales NE K"
@@ -16776,11 +20159,11 @@
   },
   "espn_k": {
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "group": "k",
    "kind": "projection",
    "label": "ESPN",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "match": {
     "names": [],
     "rate": 1.0,
@@ -16806,43 +20189,43 @@
   },
   "espn_proj": {
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "kind": "projection",
    "label": "ESPN",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "match": {
     "names": [
      "Jeremiah Moon CAR DL",
      "Victor Dimukeje SF DL"
     ],
-    "rate": 0.9981006647673314,
+    "rate": 0.9980988593155894,
     "unmatched": 2
    },
    "merge": {
     "added": 0,
-    "deleted": 0,
+    "deleted": 1,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 603,
-    "updated": 0
+    "unchanged": 601,
+    "updated": 1
    },
-   "no_projection": 672,
+   "no_projection": 673,
    "observed_after": "2026-12-22T18:01:47-05:00",
    "published_at": null,
-   "rows": 603,
-   "rows_used": 603,
+   "rows": 602,
+   "rows_used": 602,
    "status": "ok",
    "week": 16,
    "zero_filled": 76
   },
   "fantasydata": {
-   "censored": 80,
+   "censored": 78,
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "kind": "rank",
    "label": "FantasyData",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "mapped": 300,
    "match": {
     "names": [],
@@ -16850,13 +20233,13 @@
     "unmatched": 0
    },
    "merge": {
-    "added": 3,
-    "deleted": 3,
+    "added": 8,
+    "deleted": 8,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 117,
-    "updated": 180
+    "unchanged": 83,
+    "updated": 209
    },
    "no_projection": 0,
    "observed_after": "2026-12-22T18:01:47-05:00",
@@ -16869,11 +20252,11 @@
   "fantasydata_k": {
    "censored": 3,
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "group": "k",
    "kind": "rank",
    "label": "FantasyData",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "mapped": 33,
    "match": {
     "names": [],
@@ -16886,8 +20269,8 @@
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 31,
-    "updated": 2
+    "unchanged": 29,
+    "updated": 4
    },
    "no_projection": 0,
    "observed_after": "2026-12-22T18:01:47-05:00",
@@ -16899,18 +20282,18 @@
   },
   "fp_dst": {
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "kind": "signal",
    "label": "FantasyPros D/ST",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "merge": {
     "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 25,
-    "updated": 7
+    "unchanged": 28,
+    "updated": 4
    },
    "no_projection": 0,
    "rows": 32,
@@ -16922,10 +20305,10 @@
   "fp_ecr": {
    "censored": 98,
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "kind": "rank",
    "label": "FantasyPros",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "mapped": 369,
    "match": {
     "names": [],
@@ -16938,8 +20321,8 @@
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 182,
-    "updated": 187
+    "unchanged": 369,
+    "updated": 0
    },
    "no_projection": 0,
    "observed_after": "2026-12-24T19:23:36+00:00",
@@ -16949,14 +20332,45 @@
    "status": "ok",
    "week": 16
   },
+  "fp_flex": {
+   "censored": 26,
+   "error": null,
+   "fetched_at": "2026-12-24T16:38:37-05:00",
+   "group": "flex",
+   "kind": "rank",
+   "label": "FantasyPros",
+   "last_success": "2026-12-24T16:38:37-05:00",
+   "mapped": 412,
+   "match": {
+    "names": [],
+    "rate": 1.0,
+    "unmatched": 0
+   },
+   "merge": {
+    "added": 412,
+    "deleted": 0,
+    "frozen": 0,
+    "late": 0,
+    "skipped_after_kickoff": 0,
+    "unchanged": 0,
+    "updated": 0
+   },
+   "no_projection": 0,
+   "observed_after": "2026-12-24T16:38:37-05:00",
+   "published_at": "2026-12-24T21:38:22+00:00",
+   "rows": 412,
+   "rows_used": 412,
+   "status": "ok",
+   "week": 16
+  },
   "fp_k": {
    "censored": 1,
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "group": "k",
    "kind": "rank",
    "label": "FantasyPros",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "mapped": 35,
    "match": {
     "names": [],
@@ -16969,12 +20383,12 @@
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 3,
-    "updated": 32
+    "unchanged": 35,
+    "updated": 0
    },
    "no_projection": 0,
-   "observed_after": "2026-12-24T19:47:58+00:00",
-   "published_at": "2026-12-24T19:47:58+00:00",
+   "observed_after": "2026-12-24T21:38:23+00:00",
+   "published_at": "2026-12-24T21:38:23+00:00",
    "rows": 35,
    "rows_used": 35,
    "status": "ok",
@@ -16983,10 +20397,10 @@
   "rotoballer": {
    "censored": 51,
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "kind": "rank",
    "label": "RotoBaller",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "mapped": 150,
    "match": {
     "names": [],
@@ -17013,11 +20427,11 @@
   "rotoballer_k": {
    "censored": 2,
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "group": "k",
    "kind": "rank",
    "label": "RotoBaller",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "mapped": 32,
    "match": {
     "names": [],
@@ -17041,21 +20455,45 @@
    "status": "ok",
    "week": 16
   },
+  "sleeper_flex": {
+   "error": null,
+   "fetched_at": "2026-12-24T16:38:37-05:00",
+   "group": "flex",
+   "kind": "projection",
+   "label": "Sleeper",
+   "last_success": "2026-12-24T16:38:37-05:00",
+   "merge": {
+    "added": 404,
+    "deleted": 0,
+    "frozen": 0,
+    "late": 0,
+    "skipped_after_kickoff": 0,
+    "unchanged": 0,
+    "updated": 0
+   },
+   "no_projection": 2359,
+   "observed_after": "2026-12-24T16:38:37-05:00",
+   "published_at": null,
+   "rows": 404,
+   "rows_used": 404,
+   "status": "ok",
+   "week": 16
+  },
   "sleeper_k": {
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "group": "k",
    "kind": "projection",
    "label": "Sleeper",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "merge": {
     "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 32,
-    "updated": 0
+    "unchanged": 30,
+    "updated": 2
    },
    "no_projection": 121,
    "observed_after": "2026-12-22T18:01:47-05:00",
@@ -17068,18 +20506,18 @@
   },
   "sleeper_proj": {
    "error": null,
-   "fetched_at": "2026-12-24T16:06:52-05:00",
+   "fetched_at": "2026-12-24T16:38:37-05:00",
    "kind": "projection",
    "label": "Sleeper",
-   "last_success": "2026-12-24T16:06:52-05:00",
+   "last_success": "2026-12-24T16:38:37-05:00",
    "merge": {
-    "added": 1,
-    "deleted": 4,
+    "added": 0,
+    "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 762,
-    "updated": 0
+    "unchanged": 718,
+    "updated": 45
    },
    "no_projection": 3592,
    "observed_after": "2026-12-22T18:01:47-05:00",

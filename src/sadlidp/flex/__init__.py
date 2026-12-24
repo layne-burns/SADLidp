@@ -1,10 +1,11 @@
-"""The offensive flex (SPEC.md D27): RB, WR and TE for a league that starts a FLEX, in that league's own
+"""The offensive flex (SPEC.md D27): RB, WR and TE for a league that asks for it, in that league's own
 scoring.
 
 The shared consensus is computed once, in the primary league's scoring (D26). A flex number can't be shared
 that way: SADL pays a full point per reception and a tight-end bonus, Crooked half a point. So the flex is a
-league's own stage. It runs after that league's page has been rendered, only where `[leagues.<key>] flex =
-true` and the league's roster has a FLEX slot, and it keeps every file under the league's week folder:
+league's own stage. It runs after that league's page has been rendered, only where the league's config table
+(`[leagues.<key>]`, or `[league]` for SADL) says `flex = true` and its roster starts an RB, WR or TE, and it keeps
+every file under the league's week folder (SADL's is `data/<season>/week<NN>/`):
 
     data/leagues/<key>/<season>/week<NN>/flex/sources/<source>.json   each source's rows, frozen at kickoff
     data/leagues/<key>/<season>/week<NN>/flex/frozen.json             each player's numbers at kickoff
@@ -25,20 +26,39 @@ from __future__ import annotations
 import traceback
 from collections.abc import Callable
 from datetime import datetime, timedelta
+from functools import cache
 from pathlib import Path
 
 from .. import storage
-from ..positions import FLEX
+from ..pool import player_status
+from ..positions import FLEX, FLEX_POSITIONS
 from ..sleeper import my_roster
 from . import board as boardmod
 from . import page
 
-__all__ = ["refresh_actuals", "run", "run_guarded", "wanted"]
+__all__ = ["league_cfg", "refresh_actuals", "run", "run_guarded", "wanted"]
 
 
 def wanted(table: dict | None, league: dict) -> bool:
-    """Does this league get a FLEX tab: its config table says `flex = true` and its roster starts a FLEX."""
-    return bool((table or {}).get("flex")) and FLEX in {str(p).upper() for p in league.get("roster_positions") or []}
+    """Does this league get a FLEX tab: its config table says `flex = true` and its roster starts an RB, WR or TE."""
+    slots = {str(p).upper() for p in league.get("roster_positions") or []}
+    return bool((table or {}).get("flex")) and bool(slots & {FLEX, *FLEX_POSITIONS})
+
+
+def league_cfg(cfg: dict, table: dict | None) -> dict:
+    """`cfg` with the league's own range numbers (`flex_swing` in its table) where it has any: how far a week swings
+    is measured in points, and a full point per catch makes bigger ones than half a point."""
+    own = (table or {}).get("flex_swing")
+    return {**cfg, "flex": {**(cfg.get("flex") or {}), "swing": own}} if own else cfg
+
+
+def with_todays_injuries(players: dict, rows: list | None) -> dict:
+    """`players` with each RB's, WR's and TE's injury tag as this sync's projection rows carry it. The players DB is
+    read once a day (Sleeper asks for no more), so on game day it can still say "Questionable" about a man ruled out
+    since: he has lost his projection, but the experts' list may still rank him, and he would be told to start."""
+    tags = {str(r.get("player_id")): r["player"]["injury_status"] for r in rows or []
+            if isinstance(r, dict) and "injury_status" in (r.get("player") or {})}  # fmt: skip
+    return {**players, **{pid: {**players[pid], "injury_status": tag} for pid, tag in tags.items() if pid in players}}
 
 
 def refresh_actuals(base: Path, sleeper, season: int, week: int, sched, now: datetime) -> list[int]:
@@ -65,13 +85,15 @@ def refresh_actuals(base: Path, sleeper, season: int, week: int, sched, now: dat
 
 
 def run(view, cfg: dict, log: Callable[[str], None] = print, *, client, sleeper, season: int, week: int,
-        now: datetime, players: dict, status_of, sched, crosswalk: dict | None, starters: list | None,
-        live_stats, prewaiver: bool) -> dict:  # fmt: skip
+        now: datetime, players: dict, sched, crosswalk: dict | None, starters: list | None, live_stats,
+        prewaiver: bool) -> dict:  # fmt: skip
     """Build one league's flex board and add its FLEX tab to the page data `render` just wrote. `view` is the
     league's `sync.LeagueView` (its rosters, scoring and folder); `starters` my real lineup this week, as the
     sync already read it (None when unknown). Two requests: Sleeper's flex projections and one FantasyPros page."""
     lwdir = storage.week_dir(view.base, season, week)
     fdir = lwdir / "flex"
+    players = with_todays_injuries(players, sleeper.flex_projections(season, week)[0])
+    status_of = cache(lambda pid: player_status(players.get(pid, {}), sched, week, now))
     made = boardmod.build(fdir, view.sc, cfg, client=client, sleeper=sleeper, season=season, week=week, now=now,
                           players=players, status_of=status_of, crosswalk=crosswalk, log=log)  # fmt: skip
     me = my_roster(view.rosters, view.user_id)
@@ -97,5 +119,6 @@ def run_guarded(view, cfg: dict, log: Callable[[str], None] = print, **kw) -> di
         return run(view, cfg, log, **kw)
     except Exception as e:
         log(traceback.format_exc())
-        log(f"sync: flex for league {view.key} failed ({type(e).__name__}: {e}); its page has no FLEX tab this sync")
+        name = view.key or "SADL"
+        log(f"sync: flex for league {name} failed ({type(e).__name__}: {e}); its page has no FLEX tab this sync")
         return {"status": "failed", "reason": f"{type(e).__name__}: {e}"}

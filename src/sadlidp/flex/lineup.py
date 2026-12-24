@@ -12,6 +12,9 @@ The odds use each player's own predictive spread, sqrt(σ_μ² + swing²), exact
 (roster.p_outscores). There is no UPGRADE at flex: a bench is a matter of byes and injuries weeks ahead, which
 one week's projection does not measure.
 
+A SUPER_FLEX also takes a quarterback, and this tab has no quarterback numbers. `this_weeks_slots` settles it before
+the rule runs: the slot is the quarterback's while one who can play is in it, and a FLEX otherwise.
+
 A player whose game has started is settled: if he is in your real lineup he keeps his slot, and if he is on
 your bench he can no longer start. With no lineup known, every comparable player counts, on his number at
 kickoff.
@@ -20,10 +23,26 @@ kickoff.
 from __future__ import annotations
 
 import math
+from collections.abc import Callable
 
 from ..pool import PlayerStatus
-from ..positions import FLEX, FLEX_POSITIONS
+from ..positions import FLEX, FLEX_POSITIONS, SUPER_FLEX
 from ..roster import p_outscores
+
+
+def this_weeks_slots(roster_positions: list | None, starters: list | None, pos: dict[str, str],
+                     can_play: Callable[[str], bool]) -> list[str]:  # fmt: skip
+    """The roster's slots with each SUPER_FLEX read as what it is this week: "QB" while your real lineup has a
+    quarterback there who can play, else FLEX (an RB, WR or TE is in it, nobody is, or its quarterback is out or on
+    bye). With no lineup known it is taken to be the quarterback's: in SADL's 2026 weeks 1 to 15 a second starting
+    quarterback projected above the best RB, WR or TE left over on 89% of rosters (docs/research/flex.md)."""
+    slots = [str(p).upper() for p in roster_positions or []]
+    for i, slot in enumerate(slots):
+        if slot == SUPER_FLEX:
+            pid = str(starters[i]) if starters and i < len(starters) else None
+            quarterback = pid is None or (pid != "0" and pid not in pos and can_play(pid))
+            slots[i] = "QB" if quarterback else FLEX
+    return slots
 
 
 def slots_needed(roster_positions: list | None) -> tuple[dict[str, int], int]:

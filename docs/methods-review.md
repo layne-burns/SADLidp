@@ -158,8 +158,8 @@ within a team's season, 544 team-games each); the σ floor, the 60:40 split and 
 | T1. Expected points-allowed tier points | Sleeper DEF archives 2024 and 2025, fit on one season, scored on the other | Paired within-week Spearman difference, SE by week | ≥ 2 SE better in both directions, MAE not worse by > 1 SE; owner adopts, never in Crooked's playoffs | **Run 2026-11-25: fails.** Fit 2024 → 2025 (537 team-games, 18 weeks): +0.017 ± 0.011 (t +1.6); fit 2025 → 2024 (541): −0.005 ± 0.009 (t −0.5). MAE −0.011 ± 0.020 and −0.003 ± 0.017. The tier of the mean stays. Re-test only with a third season that agrees in sign. |
 
 ### Offensive flex (added 2026-12-24 with SPEC D27)
-The flex is a league's own scope (Crooked's scoring): its own sources, files and checks. Nothing here touches a
-DL, LB, DB, K or DEF number. Registered live checks FX1 to FX3: `docs/status.md` §9. Full write-up:
+The flex is a league's own scope, in that league's scoring: its own sources, files and checks. Nothing here touches a
+DL, LB, DB, K or DEF number. Rows are in Crooked's scoring unless they say SADL. Registered live checks FX1 to FX3: `docs/status.md` §9. Full write-up:
 `docs/research/flex.md`.
 
 **Fitted on past seasons, checked out of season:** the swing line, swing² = a_pos + b_pos·μ (2024 and 2025
@@ -173,6 +173,11 @@ Sleeper archives; each season's fit predicts the other's spread within 0.97 to 1
 |---|---|---|---|---|
 | Sleeper's flex projection against results | 2024, 2025, 2026 archives in Crooked's scoring; best 150 who played, by week | Within-week rank correlation 0.478, 0.483, 0.481 (± 0.03 to 0.04); waiver band (ranks 101–175) 0.229 and 0.240 | Recorded as the size of the problem | — |
 | FantasyPros' flex ranking blended with the projection | 2026 weeks 1–15, players who kicked off after the list's last update | Blend − Sleeper +0.0128 ± 0.0049 (2 SE), ahead in 13 of 15 weeks; blend − experts +0.003 ± 0.006 | Adopted at the 60:40 prior with D27 | 6 live weeks settle (FX2) |
+| SADL: do Crooked's ranges hold in SADL's scoring? | 2021–26, players projected 5 or more | Real over stated spread RB 1.01, WR 1.04, TE 1.10; refitted in SADL points, 0.94 to 1.09 on the season left out | SADL gets its own line | FX1's margin excludes 1.00 |
+| SADL: experts' ranks and the tight-end bonus | 2021–26, 94 weeks | Mean result − number for TE: Sleeper −0.07 ± 0.35; blend +0.55 as built, +0.01 with the bonus added back (RB +0.13, WR −0.19) | Bonus added back | — |
+| SADL: blend against Sleeper alone within a position | Same | RB best 50 +0.002 ± 0.005; WR best 70 +0.011 ± 0.005; TE best 26 +0.007 ± 0.009 | 60:40 kept: never worse, and better at WR | FX2 |
+| SADL: is the superflex the second quarterback's? | 2026 weeks 1–15, every SADL roster: 155 roster-weeks with a second starting quarterback | He projects above the best RB/WR/TE left over in 89% (median gap 3.9 points), and then outscores him 67 ± 7% of the time, by 5.2 ± 2.0 points | The slot is his while he can play; not compared | A QB tab is built |
+| SADL: Sleeper's projection against results | 2024, 2025, 2026; best 150 who played | Within-week rank correlation 0.468, 0.467, 0.474; waiver band 0.25 to 0.27 | The page's note holds for both leagues | — |
 | The IDP swing model (Poisson mix of the stat line) for flex | — | Not tried: the projection's size alone predicts the spread within 10% out of season | Not used | FX1's margin excludes 1.00 |
 
 **Screened while adding team defenses (2026-11-25), by one analyst, not reproduced:**

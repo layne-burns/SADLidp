@@ -4,6 +4,11 @@
 username = "lbburnsy"
 names = ["SADL", "Slow Ass Draft League"]
 # league_id = ""            # optional override of the name match (SPEC §4.2)
+flex = true                 # also build its RB/WR/TE tab, in its own scoring (D27, flex/)
+
+[league.flex_swing]         # its ranges, in place of [flex.swing]: SADL pays a full point a catch and 1.5 to a TE.
+a = { RB = 3.73, WR = 5.38, TE = 3.50 }  # The same fit, on Sleeper's 2021–2026 archives in SADL's scoring. Fitted on
+b = { RB = 4.09, WR = 4.34, TE = 4.48 }  # five seasons, the sixth's real spread was 0.94 to 1.09 times the stated one.
 
 # Extra leagues (D26): each gets its own page (site/<key>/) from the same consensus, showing the slots its roster
 # starts; its files go under data/leagues/<key>/. It uses [league]'s username unless it names its own.

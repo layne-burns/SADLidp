@@ -25,6 +25,7 @@ ROOM_SLOTS = (K, DEF)  # no position limit: roster room decides an add (§6.7)
 # are in the league's own scoring and belong to that league alone (flex/), so the shared consensus never sees it.
 FLEX = "FLEX"
 FLEX_POSITIONS = ("RB", "WR", "TE")
+SUPER_FLEX = "SUPER_FLEX"  # SADL's: an RB, WR, TE or quarterback (flex/lineup.py `this_weeks_slots`)
 PAGE_SLOTS = SLOTS + (FLEX,)  # every slot a page can show, in page order
 # Evaluation pool sizes per group (SPEC §6.8, §6.5): the best `pool` by prediction among those who played,
 # `top` for the top-k hit rate, `min_cover` pool players a source must cover in a position-week to count.

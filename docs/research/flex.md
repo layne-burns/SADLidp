@@ -103,7 +103,7 @@ Ordered by what I expect them to be worth for the toilet bowl, largest first. "U
 
 ## 6. Known limits of the flex tab
 - Weights are priors (60:40, equal within a kind). Nothing was fitted to flex results except the swing line.
-- Only plain `FLEX` slots (RB/WR/TE). No SUPER_FLEX, no WR/RB-only flex, no QB.
+- `FLEX` slots (RB/WR/TE), and a SUPER_FLEX only as "the quarterback's" or "a FLEX" (section 8). No WR/RB-only flex, no QB.
 - No UPGRADE badge: a bench is about byes and injuries weeks ahead, which one week's projection does not measure.
 - A full roster means "you choose the drop": the model does not rank your bench across positions.
 - No recap of last week's flex suggestions, no Stats page, and the FAAB line does not count flex claims.
@@ -116,3 +116,17 @@ The scripts and saved responses were in the session's scratch folder and are cop
 pages, to the `26-crooked` repository's working branch: `REGISTERED.md`, `sizing.py` (S1 to S3), `s4.py`,
 `band.py`, `board.py` (an independent week-16 board: it agrees with the pipeline on all 442 players, the largest
 difference 0.19 points on a player projected 0.5).
+
+## 8. SADL's RB/WR/TE tab (added the same day)
+The owner's point: a flex slot asks for the best RB, WR or TE not already in one of the dedicated slots, so the rule
+carries over. It does. SADL's RB, WR and TE slots are filled by the same rule, and five checks (one analyst; rows in
+`docs/methods-review.md`) said what else had to change:
+- **Tight-end bonus.** SADL pays half a point more per tight-end catch. Sleeper's lines carry it; no expert list knows of
+  it. Mapped straight onto SADL points, ranks left tight ends 0.55 points too low; mapped without the bonus, with each
+  player's own projected bonus added back, 0.01.
+- **Ranges.** Crooked's line fits RB and WR in SADL points but is 10% too narrow for TE, so SADL has its own.
+- **The blend** is never worse than Sleeper alone within a position, and better at WR.
+- **Superflex.** On SADL's own rosters (2026 weeks 1–15, 155 roster-weeks with a second starting quarterback) he
+  projected above the best RB, WR or TE left over in 89%, and then outscored him 67 ± 7% of the time. So the slot is his
+  while he can play, and the tab says so. It does not compare the two: about one time in ten that would change the answer,
+  and it needs quarterback numbers (the QB tab, `docs/status.md` §10).

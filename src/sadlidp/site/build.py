@@ -13,6 +13,7 @@ import shutil
 import traceback
 from collections.abc import Callable
 from datetime import datetime
+from functools import partial
 from pathlib import Path
 
 from jinja2 import Environment, PackageLoader
@@ -234,6 +235,12 @@ def page_slots(data: dict) -> tuple[str, ...]:
     return tuple(s for s in PAGE_SLOTS if s in (data.get("positions") or {}) and s in (data.get("my_idps") or {}))
 
 
+def slot_label(data: dict, slot: str) -> str:
+    """What the page calls a slot: its own name, except the flex tab in a league with no FLEX spot. SADL's is there
+    for its RB, WR and TE spots, and is called that (`flex.label`, D27)."""
+    return ((data.get("flex") or {}).get("label") or slot) if slot == FLEX else slot
+
+
 def this_week(data: dict, slots: tuple[str, ...]) -> dict:
     """The page's opening card (SPEC §2): what the position panels already say, gathered across positions.
     `moves`: every suggestion with its slot, the ones you can act on first; `quiet`: the positions with none;
@@ -242,17 +249,17 @@ def this_week(data: dict, slots: tuple[str, ...]) -> dict:
     projected starter. Nothing here is computed anew: no number, no odds, no rule."""
     moves, quiet, heads, locked, byes, starters = [], [], [], [], [], []
     for slot in slots:
-        m = (data.get("my_idps") or {}).get(slot) or {}
+        m, label = (data.get("my_idps") or {}).get(slot) or {}, slot_label(data, slot)
         sugg = m.get("suggestions") or []
         moves += [{"slot": slot, "m": m, "s": s} for s in sugg]
         if not sugg:
-            quiet.append(slot)
+            quiet.append(label)
         players = m.get("players") or []
         for p in players:
             reasons = p.get("unavailable") or []
             if p.get("reserve") or p.get("taxi") or "locked" in reasons:
                 continue  # stashed, or already playing: nothing to decide
-            who = f"{p.get('name')} ({slot})"
+            who = f"{p.get('name')} ({p.get('pos') or slot})"  # a flex player's own position (RB, WR or TE)
             if reasons == ["bye"]:
                 heads.append(f"{who} is on bye.")
             elif reasons:
@@ -265,9 +272,9 @@ def this_week(data: dict, slots: tuple[str, ...]) -> dict:
         else:
             starters.append({"slot": slot, "p": starter})
         if not players:
-            heads.append(f"No {slot} rostered.")
+            heads.append(f"No {label} rostered.")
         elif starter is None and all(s.get("over") for s in sugg):  # else the move's own line says so
-            heads.append(f"You have no playable {slot} this week.")
+            heads.append(f"You have no playable {label} this week.")
         if m.get("starter_locked"):
             locked.append(slot)
         byes += [f"Bye ahead: {b['name']} ({b['team']}) has a bye in week {b['week']}." for b in m.get("byes") or []]
@@ -280,13 +287,13 @@ def this_week(data: dict, slots: tuple[str, ...]) -> dict:
     return {"moves": moves, "quiet": quiet, "heads": heads + byes, "starters": starters}
 
 
-def source_groups(sources: dict | None) -> list[dict]:
+def source_groups(sources: dict | None, flex: str = "Flex") -> list[dict]:
     """The Sources table in its groups (a kicker source carries `"group": "k"`, a team-defense source
     `"group": "def"`, a flex source `"group": "flex"`; anything else is an IDP source),
     each with how many of its sources have rows on this page (`used`) and the ones that don't (`out`)."""
     groups = []
     for key, title in (("idp", "IDP sources"), ("k", "Kicker sources"), ("def", "Team-defense sources"),
-                       ("flex", "Flex sources")):  # fmt: skip
+                       ("flex", f"{flex} sources")):  # fmt: skip
         rows = [(name, s or {}) for name, s in (sources or {}).items() if (s or {}).get("group", "idp") == key]
         if rows:
             out = [(name, s) for name, s in rows if not s.get("rows_used") or s.get("stale")]
@@ -363,8 +370,8 @@ def build_site(data_dir: Path | str = "data", site_dir: Path | str = "site", cfg
         results, provisional = final_results(wdir if primary else storage.week_dir(shared, season, week_of(wdir)), sc)
         if results is None:
             return data, None
-        if not primary:
-            results = {**results, **flex_results(wdir, sc)}
+        flex = flex_results(wdir, sc)  # a two-way player: SADL's own line for him first, an extra league's flex line
+        results = {**flex, **results} if primary else {**results, **flex}
         overlay_results(data, results)
         return data, {"provisional": provisional}
 
@@ -385,13 +392,15 @@ def build_site(data_dir: Path | str = "data", site_dir: Path | str = "site", cfg
                                        to_date.get(week - 1))  # fmt: skip
         data_name = f"data-{season}-{week:02d}.json"
         slots = page_slots(data)  # this page's own positions: no K on a week synced before kickers
+        label = partial(slot_label, data)
+        flex_word = "Flex" if label(FLEX) == FLEX else label(FLEX)  # its name inside a sentence
         at = [(n["season"], n["week"]) for n in nav].index((season, week))
         html = template.render(
             d=data, slots=slots, idp_slots=tuple(s for s in slots if s in IDP_SLOTS), all_slots=SLOTS,
             now=this_week(data, slots), nav=nav, here=(season, week), latest=(season, week) == latest,
             nav_prev=nav[at - 1] if at else None, nav_next=nav[at + 1] if at + 1 < len(nav) else None,
             final=final, data_href=data_name, card=card, dbnote=dbnote, knote=knote, tueq=tueq, faab=faab,
-            source_groups=source_groups(data.get("sources")), lg=lg,
+            source_groups=source_groups(data.get("sources"), flex_word), lg=lg, label=label, flex_word=flex_word,
         )  # fmt: skip
         (site / page_name(season, week)).write_text(html, encoding="utf-8")
         (site / data_name).write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")

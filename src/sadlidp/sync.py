@@ -18,7 +18,7 @@ equals the primary league's on every key its groups' lines carry. An extra leagu
 the primary league's files, page or banners.
 
 The offensive flex (D27) is not part of that one consensus: RB, WR and TE are scored differently in every
-league, so a league that asks for it (`[leagues.<key>] flex = true`) gets its own flex stage after its page is
+league, so a league that asks for it (`flex = true` in its config table) gets its own flex stage after its page is
 rendered (flex/), in its own scoring and with its own files. Nothing above that call knows flex exists.
 """
 
@@ -1344,7 +1344,8 @@ def run_sync(
         )
         return my_matchup.get("starters")
 
-    render(LeagueView(None, league, settings, user_id, rosters, page_slots, data_dir, sc), warnings)
+    primary = LeagueView(None, league, settings, user_id, rosters, page_slots, data_dir, sc)
+    my_starters = render(primary, warnings)
     backfilled = shared["backfilled"]
     live_stats = shared["live"][0]
     settles = sched.settles_at(week)
@@ -1367,6 +1368,19 @@ def run_sync(
     storage.write_json(wdir / "players.json", {"schema_version": 1, "players": week_players})
     storage.write_json(season_dir / "schedule.json", sched.to_json())
 
+    from . import flex as flexmod  # imported here, not at the top: flex/ builds on this module's helpers
+
+    def flex_tab(view: LeagueView, table: dict | None, starters: list | None) -> dict | None:
+        """The league's own FLEX tab, in its own scoring (D27), added to the page just rendered; None: not asked for."""
+        if not flexmod.wanted(table, view.league):
+            return None
+        return flexmod.run_guarded(
+            view, flexmod.league_cfg(cfg, table), log, client=client, sleeper=sleeper, season=season, week=week,
+            now=now, players=players, sched=sched, crosswalk=xwalk, starters=starters, live_stats=live_stats,
+            prewaiver=bool(window and window.kind == "pre-waiver"))  # fmt: skip
+
+    flex_tab(primary, cfg.get("league"), my_starters)
+
     # each extra league (D26): its own page from the same consensus; a failure stays with that league
     extra: dict[str, dict] = {}
     for key, table in (cfg.get("leagues") or {}).items():
@@ -1382,13 +1396,9 @@ def run_sync(
             page_warnings = [t for g, t in tagged if g is None or g in view.groups]
             starters = render(view, page_warnings)
             extra[key] = {"status": "rendered", "slots": list(view.slots), "warnings": page_warnings}
-            from . import flex as flexmod  # imported here, not at the top: flex/ builds on this module's helpers
-
-            if flexmod.wanted(table, view.league):  # the league's own FLEX tab, in its own scoring (D27)
-                extra[key]["flex"] = flexmod.run_guarded(
-                    view, cfg, log, client=client, sleeper=sleeper, season=season, week=week, now=now,
-                    players=players, status_of=status_of, sched=sched, crosswalk=xwalk, starters=starters,
-                    live_stats=shared["live"][0], prewaiver=bool(window and window.kind == "pre-waiver"))  # fmt: skip
+            flex_info = flex_tab(view, table, starters)
+            if flex_info is not None:
+                extra[key]["flex"] = flex_info
         except Exception as e:  # a failing extra league never touches the primary league's files or page
             log(traceback.format_exc())
             extra[key] = {"status": "failed", "reason": f"{type(e).__name__}: {e}"}

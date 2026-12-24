@@ -212,6 +212,7 @@ def test_the_sadl_site_is_the_same_with_flex_on(worlds, tmp_path):
             assert (tmp_path / "on" / path.relative_to(tmp_path / "off")).read_bytes() == path.read_bytes(), path.name
     crook = (tmp_path / "on" / "crooked" / "index.html").read_text()
     assert 'id="panel-FLEX"' in crook and "start at FLEX" in crook and "RB, WR and TE in one list" in crook
+    assert '<label for="tab-FLEX">FLEX</label>' in crook  # Crooked has a FLEX spot: its tab keeps the name
     assert "FLEX" not in (tmp_path / "off" / "crooked" / "index.html").read_text()
 
 
@@ -262,10 +263,22 @@ def test_flex_costs_two_requests_a_sync_and_reads_my_lineup_from_the_sync(tmp_pa
     assert cards[CORUM]["starts"] == "RB" and cards[MARKS]["starts"] is None
 
 
-def test_a_league_without_a_flex_slot_is_never_given_one():
+def test_a_player_ruled_out_since_the_players_db_was_read_is_not_started(tmp_path):
+    """Sleeper's players DB, read once a day, still calls LaPorta questionable. Today's projections say he is out and
+    have no number for him, but the experts' list still ranks him: on that alone he would start, Kelce being on bye."""
+    routes = flex_routes()
+    row = next(r for r in routes[FLEX_ROUTE] if r["player_id"] == LAPORTA)
+    row["player"]["injury_status"], row["stats"] = "Out", {}
+    routes[f"{V1}/players/nfl"][LAPORTA]["injury_status"] = "Questionable"
+    run_sync(CFG_ON, tmp_path / "data", tmp_path / "c", NOW, client=FlexClient(routes), log=lambda m: None)
+    laporta = {p["id"]: p for p in page_of(tmp_path / "data")["my_idps"]["FLEX"]["players"]}[LAPORTA]
+    assert laporta["mu"] is not None and laporta["unavailable"] == ["Out"] and laporta["starts"] is None
+
+
+def test_a_league_gets_the_tab_only_if_it_asks_and_starts_an_rb_wr_or_te():
     assert flex.wanted({"flex": True}, CROOKED) and not flex.wanted({}, CROOKED) and not flex.wanted(None, CROOKED)
-    superflex = {"roster_positions": ["QB", "RB", "WR", "TE", "SUPER_FLEX", "K", "BN"]}
-    assert not flex.wanted({"flex": True}, superflex)  # only a plain FLEX (RB/WR/TE) slot is modelled
+    assert flex.wanted({"flex": True}, {"roster_positions": ["QB", "RB", "WR", "TE", "SUPER_FLEX", "K", "BN"]})  # SADL
+    assert not flex.wanted({"flex": True}, {"roster_positions": ["QB", "SUPER_FLEX", "K", "DL", "LB", "DB", "BN"]})
 
 
 def test_past_weeks_flex_lines_are_saved_twice_and_read_in_league_points(tmp_path):

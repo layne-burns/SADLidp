@@ -15,7 +15,7 @@ from pathlib import Path
 
 from .. import scoring, storage, weeklog
 from ..pool import PlayerStatus, rostered_ids
-from ..positions import FLEX, FLEX_POSITIONS, player_name
+from ..positions import FLEX, FLEX_POSITIONS, SUPER_FLEX, player_name
 from ..schedule import Schedule
 from ..sleeper import open_spots
 from ..tiers import build_tiers, place
@@ -28,6 +28,7 @@ STAT_LABELS = (
     ("fum_lost", "fumble lost"), ("rec_2pt", "2-pt rec"), ("rush_2pt", "2-pt rush"),
 )  # fmt: skip
 LINEUP_ORDER = (*FLEX_POSITIONS, FLEX)  # RB, WR, TE, FLEX: the order your starters are listed in
+NO_FLEX_LABEL = "/".join(FLEX_POSITIONS)  # the tab's name in a league with no FLEX spot (SADL): what it is there for
 
 
 def breakdown(pid: str, board: Board, sc: dict) -> dict:
@@ -93,9 +94,10 @@ def fragment(board: Board, fdir: Path, *, league: dict, rosters: list[dict], me:
             panel_status[pid] = PlayerStatus(reasons, list(rec.get("flags", [])), st.kickoff, st.opponent)
         elif st.locked and pid in cons:
             panel_status[pid] = PlayerStatus(["locked"], list(st.flags), st.kickoff, st.opponent)
-    spots = open_spots(me, league.get("roster_positions"))
-    pnl = lineup.panel(me or {}, pos, cons, panel_status, order, league.get("roster_positions"), starters,
-                       threshold, spots, sigma_out)  # fmt: skip
+    roster_positions = league.get("roster_positions")
+    spots = open_spots(me, roster_positions)
+    slots = lineup.this_weeks_slots(roster_positions, starters, pos, lambda pid: status_of(pid).comparable)
+    pnl = lineup.panel(me or {}, pos, cons, panel_status, order, slots, starters, threshold, spots, sigma_out)
     badge_doc, tiers_doc = build_week_logs(fdir, {FLEX: pnl}, {FLEX: tiers}, cons, {FLEX: sigma_out}, kickoff_of,
                                            now, prewaiver=prewaiver, claimed=claimed,
                                            flags_of=lambda pid: status_of(pid).flags)  # fmt: skip
@@ -148,6 +150,10 @@ def fragment(board: Board, fdir: Path, *, league: dict, rosters: list[dict], me:
         mine_cards.append(out)
     mine_cards.sort(key=lambda x: (LINEUP_ORDER.index(x["starts"]) if x["starts"] else len(LINEUP_ORDER),
                                    -(x["mu"] if x["mu"] is not None else -1.0), x["id"]))  # fmt: skip
+    has_flex = FLEX in {str(slot).upper() for slot in roster_positions or []}
+    for x in mine_cards:
+        if x["starts"] == FLEX and not has_flex:
+            x["starts"] = "SUPERFLEX"  # the only spot of that kind his league has (`this_weeks_slots`)
     # several badges over the same player of yours are one move (§6.7): the likeliest stands for it
     moves: dict[str | None, list[tuple[str, dict]]] = {}
     for w, b in pnl["badges"].items():
@@ -191,6 +197,10 @@ def fragment(board: Board, fdir: Path, *, league: dict, rosters: list[dict], me:
     experts = [(info.get("report") or {}).get("lists", {}).get(FLEX, {}).get("experts")
                for info in board.sources.values()]  # fmt: skip
     note = {"rec": scoring.num(sc.get("rec")), "threshold": threshold, "swing": board.swing,
-            "experts": next((e for e in experts if e), None), "players": len(cons)}  # fmt: skip
+            "experts": next((e for e in experts if e), None), "players": len(cons),
+            "label": FLEX if has_flex else NO_FLEX_LABEL}  # fmt: skip
+    read_as = [use for slot, use in zip(roster_positions or [], slots, strict=True) if str(slot).upper() == SUPER_FLEX]
+    if read_as:  # the page says who fills the superflex this week: a quarterback, or this list
+        note["super_flex"] = read_as[0]
     return {"positions": positions, "mine": mine, "sigma_out": sigma_out, "note": note,
             "sources": {name: footer_info(info) for name, info in board.sources.items()}}  # fmt: skip

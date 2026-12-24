@@ -21,6 +21,7 @@ from sadlidp.sync import run_sync
 ROOT = Path(__file__).parents[2]
 FIXTURES = ROOT / "tests" / "fixtures"
 CFG = load_config(ROOT / "config" / "sadl.toml")
+CFG["league"].pop("flex", None)  # the shared pipeline alone: SADL's own FLEX tab (D27) is tested in test_flex_sadl.py
 # the LB and DB miss terms are off in the config (2026-11-17); tests of the term's machinery switch them on
 CFG_MISS = {**CFG, "form": {**CFG["form"], "miss": {"DL": 0.45, "LB": 0.40, "DB": 0.20}}}
 CFG_PLAIN = {**CFG, "form": {**CFG["form"], "enabled": False}}  # the consensus alone: no form from the week-4 snaps

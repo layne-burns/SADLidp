@@ -347,5 +347,32 @@ for 2027 unless noted). Every result goes in the ledger.
 - **FX3. Does a START pay?** Issued flex START suggestions: the share where the suggested player outscored the
   one he would have replaced, against the mean of the stated odds. Report only below 30 suggestions.
 
+## 10. Idea sweep (2026-12-24, owner request)
+Owner request, 2026-12-24: "look for even more ideas we may be missing ... leave as few stones unturned as possible."
+Write-up: `docs/research/idea-sweep.md` (111 ideas with their status; ten test packages each recomputed by a second
+analyst; two more tests by one analyst). Ledger rows: `docs/methods-review.md`, "Idea sweep".
+
+**No number in force was changed** (`docs/eval-protocol.md`: checkpoints only).
+
+**Found, not fixed:**
+- [ ] The Sunday-morning sync did not run in weeks 9–14: GitHub started 2 to 5 of the 13 scheduled runs on those Sundays,
+  none inside the window. Until fixed, press *Run workflow* after the inactive list on game days.
+- [ ] On Sundays with an early international game the window closes at 09:15 ET, before the main slate's inactive
+  lists. Wanted: one window per kickoff slot.
+- [ ] No result is recorded for the checks registered for the week-13 checkpoint (2026-12-15).
+
+**Season-end checkpoint agenda** (details and evidence: `docs/research/idea-sweep.md` §8):
+- [ ] Freeze the K and DEF weights at the 0.60 prior; stop the weekly update.
+- [ ] IDP priors for 2027: test "LB's Sleeper share 0.2 below DL and DB" on the frozen record.
+- [ ] START odds for free agents against rostered starters, graded on frozen μ.
+- [ ] Stated against realized odds by position, DB and K first.
+- [ ] Chance to play for Questionable players (0.56 / 0.79 / 0.89 by last practice), shown and used in START odds.
+- [ ] Shadow voices for 2027: the betting line for DEF; ESPN as a second flex projection (after its archive proof).
+- [ ] A QB tab for Crooked (specified in the write-up).
+- [ ] A DEF spread that grows with the rating.
+- [ ] Shadow flags: IDP first game back; Questionable flex.
+
 ## Owner questions still open
 - Vegas player props (would need an Odds API key): untested. Game lines (spread, total, implied points) were tested and rejected (ledger in `docs/methods-review.md`), apart from the DL game total, which stays shadow-only inside the DL matchup candidate.
+- Game-day syncs cannot rely on GitHub's schedule (§10). Options: keep pressing *Run workflow* by hand; or allow a trigger from outside GitHub. Which?
+- Keys that would open untested sources: an odds key (player props, timestamped lines) and FantasyPros' API key. Wanted?

@@ -181,3 +181,43 @@ Sleeper archives; each season's fit predicts the other's spread within 0.97 to 1
 |---|---|---|---|---|
 | Sleeper's own projected DEF total (`pts_std`) as the projection | 2024–25 archives; 2026 week 13 | It leaves out the points-allowed tier in 2024–25 (ours minus Sleeper's equals the tier's points, ±0.04), but not for every row in 2026 | Not used: the line is scored as published, tier included | — |
 
+
+### Idea sweep (added 2026-12-24)
+
+Full write-up: `docs/research/idea-sweep.md`. Archives: Sleeper projections and results 2021–2026, FantasyPros
+expert ranks 2021–2026 (a Friday copy each week; near-kickoff ranks 2023–2026), nflverse injuries, snaps and lines.
+Every archive result is conditional on playing. No number in force was changed.
+
+**Reproduced by a second analyst working from scratch:**
+
+| Idea | Seasons, sample | Result | Verdict | Re-test only if |
+|---|---|---|---|---|
+| Flex blend 0.6/0.4 against Sleeper alone | 2021–26, 94 weeks, best 150 who played | +0.0086 ± 0.0031, every season; weight chosen out of season is 0.6 (Friday ranks) or 0.5 (fresh ranks), neither beats 0.6 by 2 SE; real Crooked lineups −0.06 ± 0.66 points per roster-week | Design confirmed; no change | Flex's own live record (FX2) |
+| Full-PPR rank pages for a half-PPR league | Same | 0.0000 ± 0.0010 | No issue | — |
+| QB: experts against Sleeper on the same quarterbacks | 2021–26, best 32 a week | +0.002 ± 0.016; blend near kickoff +0.012 (t 2.5–2.9, secondary); swing² = 23.7 + 1.85 × value, held-out ratio 0.989 ± 0.029 | Experts alone add nothing; a QB tab is specified, not built | The tab is built |
+| IDP blend of Sleeper and FantasyPros, one weight per position | 2021–26, no ESPN (no history) | Per-position weights add +0.0015 ± 0.0017; least-squares Sleeper share LB 0.41, DL 0.66, DB 0.67, same order every season | Per-position α rejected again; the shares are candidates for 2027 priors | Tested on the frozen record at season end |
+| Kicker split | 2021–26 | Blend − Sleeper +0.011 ± 0.014, zero without 2024; weights 0.0–0.8 indistinguishable | The weekly 0.70 is noise | Season-end: freeze at 0.60 |
+| Defense split | 2021–26 | Expert list on top of Sleeper −0.001 ± 0.009; 0.43 against 0.60 −0.006 ± 0.005, all six seasons negative | The weekly 0.43 is probably slightly worse | Season-end: freeze at 0.60 |
+| Defense and kicker spread | 2021–26 | DEF 5.7 right on average, variance about 12.6 + 3.0 × value; K flat at about 4.95; a 2–3 point DEF gap wins 64.3 ± 2.2% | No change now | Season-end range check |
+| Streaming value | 2021–26 | Best available defense +2.14 ± 1.27 over a random available one by any sensible rule; kicker picks not told apart from random | Recorded | — |
+| Rank-to-points rule against a curve from history | 2021–26 | Curve worse on flex (+0.093 ± 0.031 mean absolute error); inside the blend +0.0007 ± 0.0022 | Rule kept | — |
+| Percent rostered (FantasyPros) as a voice | 2021–26 | Flex about +0.02 with a fair control; weekly change +0.004 ± 0.014; no benefit in waiver lists | Not used | — |
+| Freshness of the expert list | 2023–26; 2026 Crooked rosters | Last list − list two days earlier +0.010 ± 0.003; absentees at startable ranks 3.6% against 1.3%; 1.6 ± 0.6 points per roster-week on real rosters, about 0.6 for a day-old list; after the inactive lists at most 0.4 ± 0.3 more | Operational priority (the Sunday sync) | — |
+| Expert disagreement (sd, best, worst) as a signal | 2021–26; 10 live IDP weeks | Miss size −0.007 ± 0.019 near kickoff; no upside or bust signal; pair odds unchanged | Not used; σ_μ is agreement, not accuracy | — |
+| "Take the best projected free agent" on real rosters | 2026 weeks 1–15, both leagues | Crooked K and DEF +0.8 ± 2.5; SADL four slots +1.8 ± 5.7 | Not distinguishable from zero in one season | — |
+| START at 0.6 for free agents against rostered starters | 2026, Sleeper-only numbers | SADL defensive starters: flagged pairs won about half against 63% stated; not shown for the top pick, Crooked or the model's numbers | 0.6 kept | Graded on frozen μ at season end |
+| A calibration line per position | 2021–26 | Flex −0.041 ± 0.006 on absolute error, nothing on squared error, cannot reorder a position | Rejected again | — |
+| Chance to play from the final injury report | Built 2021–24, scored 2025–26 | Brier 0.076 against 0.103 for what the model implies; Questionable starters 0.56 / 0.79 / 0.89 after no / limited / full last practice, reappearing in both held-out seasons; DB-only rows not validated | Supported as a table; not built (the 2026 rejection had 11 cases) | Season-end |
+| Questionable and playing (flex) | 2021–26, 972 cases | −0.80 ± 0.39 against the last-hour projection, six of six seasons; lineup gain +0.23 ± 0.26 | A fact, not yet a gain: shadow | Graded through 2027 |
+| IDP first game back; IDP at home | 2021–26 | −1.6 ± 0.8 and −0.3 to −0.4 against Sleeper; neither seen against the blend (10 weeks), neither improves ordering | Suggestive only: shadow | Graded through 2027 |
+
+**Screened by one analyst, not reproduced:**
+
+| Idea | Seasons, sample | Result | Verdict | Re-test only if |
+|---|---|---|---|---|
+| ESPN as a second flex projection | 2021–26, 94 weeks, same rows | 0.6 × mean(Sleeper, ESPN) + 0.4 × experts − blend now: +0.0036 ± 0.0019 (t 3.8; five seasons ahead, 2022 flat); best 24 by each score −1.2 ± 2.5 points a week | Candidate, shadow only | Its archive is proven pre-game (copies of weeks 16–17 saved) |
+| Defense: opponent's implied points from the closing line | 2021–26, 94 weeks, fitted on other seasons | Projection + line − projection +0.016 ± 0.012 (t 2.6; five of six seasons); inside the blend +0.014 ± 0.009; best pick +0.1 ± 1.0 points | Candidate, shadow only | A live season |
+| Kicker: implied team points and an indoor game | Same | +0.022 ± 0.024 (t 1.8; four of six seasons) | Not supported, as in the 2022–25 screen above | — |
+| NFL.com projection archive as history | 86 weeks | 74 weeks were copied after the games (the stored projection correlates 0.73–0.87 with results); on the 12 clean weeks slightly worse than Sleeper, and the average no better | Rejected | — |
+| What a projected point is worth | 2026 weeks 1–15, 24 rosters | One point is about 1.3 (Crooked) or 1.0 (SADL) percentage points of win probability; projection lineup − manager's +0.66 ± 1.37 and +1.96 ± 1.85; Brier skill over a coin flip +0.013 ± 0.028 (registered margin not met) | Recorded as the scale for every other number | — |
+| Why Sunday syncs went missing | GitHub's run list, 10 Sundays | 2 to 7 of 13 scheduled runs started; none inside the window in weeks 9–14 | Cause: GitHub's schedule, not the gate | — |

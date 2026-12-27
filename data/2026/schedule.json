@@ -2058,7 +2058,7 @@
    "home": "IND",
    "kickoff": "2026-12-26T16:30:00-05:00",
    "spread_line": -9.5,
-   "total_line": 54.5,
+   "total_line": 53.5,
    "week": 16
   },
   {
@@ -2067,7 +2067,7 @@
    "home": "MIN",
    "kickoff": "2026-12-26T20:00:00-05:00",
    "spread_line": 7.0,
-   "total_line": 42.5,
+   "total_line": 41.5,
    "week": 16
   },
   {
@@ -2076,7 +2076,7 @@
    "home": "ATL",
    "kickoff": "2026-12-27T13:00:00-05:00",
    "spread_line": -3.0,
-   "total_line": 41.5,
+   "total_line": 40.5,
    "week": 16
   },
   {
@@ -2085,7 +2085,7 @@
    "home": "BAL",
    "kickoff": "2026-12-27T13:00:00-05:00",
    "spread_line": 3.0,
-   "total_line": 41.5,
+   "total_line": 42.5,
    "week": 16
   },
   {
@@ -2102,8 +2102,8 @@
    "game_id": "2026_16_ARI_NO",
    "home": "NO",
    "kickoff": "2026-12-27T13:00:00-05:00",
-   "spread_line": 6.5,
-   "total_line": 45.5,
+   "spread_line": 7.5,
+   "total_line": 44.5,
    "week": 16
   },
   {
@@ -2112,7 +2112,7 @@
    "home": "NYJ",
    "kickoff": "2026-12-27T13:00:00-05:00",
    "spread_line": 2.5,
-   "total_line": 40.5,
+   "total_line": 41.5,
    "week": 16
   },
   {
@@ -2139,7 +2139,7 @@
    "home": "KC",
    "kickoff": "2026-12-27T16:25:00-05:00",
    "spread_line": -2.5,
-   "total_line": 46.5,
+   "total_line": 47.5,
    "week": 16
   },
   {
@@ -2147,7 +2147,7 @@
    "game_id": "2026_16_JAX_DAL",
    "home": "DAL",
    "kickoff": "2026-12-27T20:20:00-05:00",
-   "spread_line": -3.5,
+   "spread_line": -3.0,
    "total_line": 55.5,
    "week": 16
   },
@@ -2210,7 +2210,7 @@
    "game_id": "2026_17_IND_CLE",
    "home": "CLE",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "spread_line": 6.0,
+   "spread_line": 6.5,
    "total_line": 40.5,
    "week": 17
   },
@@ -2237,8 +2237,8 @@
    "game_id": "2026_17_MIN_NYJ",
    "home": "NYJ",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "spread_line": -3.5,
-   "total_line": 42.5,
+   "spread_line": -3.0,
+   "total_line": 41.5,
    "week": 17
   },
   {

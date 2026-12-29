@@ -1,0 +1,186 @@
+{
+ "alpha": 0.5768,
+ "alpha_hat": 0.5706,
+ "alpha_hat_raw": 0.5706,
+ "alpha_n": 15,
+ "alpha_se": 0.117,
+ "computed_at": "2026-12-29T18:32:50-05:00",
+ "defenses": {
+  "alpha": 0.5232,
+  "alpha_hat": 0.4465,
+  "alpha_hat_raw": 0.4465,
+  "alpha_n": 4,
+  "alpha_se": 0.449,
+  "computed_at": "2026-12-29T18:32:50-05:00",
+  "from_weeks": [
+   12,
+   13,
+   14,
+   15
+  ],
+  "k": 4.0,
+  "method": "accuracy",
+  "prior_split": 0.6,
+  "priors": {
+   "fp_def": 2.0
+  },
+  "sources": {
+   "fp_def": {
+    "mean_r": 1.0117,
+    "n": 4,
+    "r_se": 0.0244,
+    "w": 2.0,
+    "w_data": 1.0
+   },
+   "sleeper_def": {
+    "mean_r": 1.0104,
+    "n": 4,
+    "r_se": 0.0121,
+    "w": 1.0,
+    "w_data": 1.0
+   }
+  }
+ },
+ "from_weeks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "k": 4.0,
+ "kickers": {
+  "alpha": 0.7111,
+  "alpha_hat": 0.8,
+  "alpha_hat_raw": 1.8226,
+  "alpha_n": 5,
+  "alpha_se": 1.8834,
+  "computed_at": "2026-12-29T18:32:50-05:00",
+  "from_weeks": [
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "k": 4.0,
+  "method": "accuracy",
+  "prior_split": 0.6,
+  "priors": {
+   "fantasydata_k": 1.0,
+   "fp_k": 2.0,
+   "rotoballer_k": 1.0
+  },
+  "sources": {
+   "cbs_k": {
+    "mean_r": 1.0221,
+    "n": 5,
+    "r_se": 0.0619,
+    "w": 0.9984,
+    "w_data": 0.9971
+   },
+   "espn_k": {
+    "mean_r": 1.0565,
+    "n": 5,
+    "r_se": 0.0507,
+    "w": 0.9804,
+    "w_data": 0.9646
+   },
+   "fantasydata_k": {
+    "mean_r": 1.0138,
+    "n": 5,
+    "r_se": 0.0115,
+    "w": 1.0018,
+    "w_data": 1.0032
+   },
+   "fp_k": {
+    "mean_r": 1.0263,
+    "n": 5,
+    "r_se": 0.0185,
+    "w": 1.99,
+    "w_data": 0.991
+   },
+   "rotoballer_k": {
+    "mean_r": 1.0112,
+    "n": 5,
+    "r_se": 0.0423,
+    "w": 1.0032,
+    "w_data": 1.0058
+   },
+   "sleeper_k": {
+    "mean_r": 0.9816,
+    "n": 5,
+    "r_se": 0.019,
+    "w": 1.0212,
+    "w_data": 1.0382
+   }
+  }
+ },
+ "method": "accuracy",
+ "prior_split": 0.6,
+ "priors": {
+  "fantasydata": 1.0,
+  "fp_ecr": 2.0,
+  "rotoballer": 1.0
+ },
+ "projection_rule": {
+  "n": 15,
+  "raw": 0.225,
+  "rule": "ls",
+  "se": 0.0594,
+  "share": 0.2829,
+  "sources": [
+   "sleeper_proj",
+   "espn_proj"
+  ]
+ },
+ "schema_version": 1,
+ "sources": {
+  "espn_proj": {
+   "mean_r": 1.0056,
+   "n": 15,
+   "r_se": 0.0067,
+   "w": 1.4342,
+   "w_data": 1.0288
+  },
+  "fantasydata": {
+   "mean_r": 1.0667,
+   "n": 10,
+   "r_se": 0.0129,
+   "w": 0.9842,
+   "w_data": 0.9779
+  },
+  "fp_ecr": {
+   "mean_r": 1.0153,
+   "n": 14,
+   "r_se": 0.0064,
+   "w": 2.0426,
+   "w_data": 1.0274
+  },
+  "rotoballer": {
+   "mean_r": 1.0487,
+   "n": 15,
+   "r_se": 0.0125,
+   "w": 0.9958,
+   "w_data": 0.9947
+  },
+  "sleeper_proj": {
+   "mean_r": 1.0651,
+   "n": 15,
+   "r_se": 0.0095,
+   "w": 0.5658,
+   "w_data": 0.9712
+  }
+ },
+ "week": 17
+}

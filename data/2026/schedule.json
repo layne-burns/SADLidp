@@ -2184,7 +2184,7 @@
    "home": "LAC",
    "kickoff": "2027-01-02T20:00:00-05:00",
    "spread_line": -7.5,
-   "total_line": 43.5,
+   "total_line": 44.5,
    "week": 17
   },
   {
@@ -2192,8 +2192,8 @@
    "game_id": "2026_17_NO_ATL",
    "home": "ATL",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "spread_line": -3.0,
-   "total_line": 44.5,
+   "spread_line": -2.5,
+   "total_line": 45.5,
    "week": 17
   },
   {
@@ -2210,8 +2210,8 @@
    "game_id": "2026_17_IND_CLE",
    "home": "CLE",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "spread_line": 4.5,
-   "total_line": 40.5,
+   "spread_line": 6.5,
+   "total_line": 41.5,
    "week": 17
   },
   {
@@ -2219,7 +2219,7 @@
    "game_id": "2026_17_NYG_DAL",
    "home": "DAL",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "spread_line": 3.5,
+   "spread_line": 3.0,
    "total_line": 53.5,
    "week": 17
   },
@@ -2228,7 +2228,7 @@
    "game_id": "2026_17_BUF_MIA",
    "home": "MIA",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "spread_line": -17.5,
+   "spread_line": -16.5,
    "total_line": 43.5,
    "week": 17
   },
@@ -2237,8 +2237,8 @@
    "game_id": "2026_17_MIN_NYJ",
    "home": "NYJ",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "spread_line": -4.5,
-   "total_line": 37.5,
+   "spread_line": -3.5,
+   "total_line": 38.5,
    "week": 17
   },
   {
@@ -2256,7 +2256,7 @@
    "home": "TEN",
    "kickoff": "2027-01-03T13:00:00-05:00",
    "spread_line": -2.5,
-   "total_line": 37.5,
+   "total_line": 38.5,
    "week": 17
   },
   {
@@ -2273,7 +2273,7 @@
    "game_id": "2026_17_DET_CHI",
    "home": "CHI",
    "kickoff": "2027-01-03T16:25:00-05:00",
-   "spread_line": 5.5,
+   "spread_line": 6.0,
    "total_line": 49.5,
    "week": 17
   },
@@ -2283,7 +2283,7 @@
    "home": "SF",
    "kickoff": "2027-01-03T16:25:00-05:00",
    "spread_line": 16.5,
-   "total_line": 40.5,
+   "total_line": 41.5,
    "week": 17
   },
   {
@@ -2291,7 +2291,7 @@
    "game_id": "2026_17_DEN_NE",
    "home": "NE",
    "kickoff": "2027-01-03T20:20:00-05:00",
-   "spread_line": -3.0,
+   "spread_line": -2.5,
    "total_line": 38.5,
    "week": 17
   },
@@ -2301,7 +2301,7 @@
    "home": "GB",
    "kickoff": "2027-01-04T20:15:00-05:00",
    "spread_line": 3.5,
-   "total_line": 41.5,
+   "total_line": 40.5,
    "week": 17
   },
   {

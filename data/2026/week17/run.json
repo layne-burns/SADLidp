@@ -11,8 +11,8 @@
    "LB": 0.0
   },
   "players": {
-   "miss": 270,
-   "snap": 768
+   "miss": 269,
+   "snap": 761
   },
   "snap": {
    "DB": 4.0,
@@ -20,36 +20,36 @@
    "LB": 5.5
   },
   "snap_avg": {
-   "DB": 0.91,
+   "DB": 0.937,
    "DL": 0.718,
-   "LB": 0.868
+   "LB": 0.878
   }
  },
- "generated_at": "2026-12-29T18:32:50-05:00",
+ "generated_at": "2026-12-31T16:22:22-05:00",
  "impute_priors": 2025,
  "schedule": "nflverse",
  "season": 2026,
  "settles_at": "2027-01-09T00:15:00-05:00",
  "sleeper_week": {
-  "display_week": 16,
+  "display_week": 17,
   "week": 17
  },
  "sources": {
   "cbs_k": {
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "group": "k",
    "kind": "projection",
    "label": "CBS",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "merge": {
-    "added": 33,
+    "added": 1,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 15,
+    "updated": 18
    },
    "no_projection": 0,
    "observed_after": "2026-12-29T18:32:50-05:00",
@@ -63,14 +63,14 @@
     ],
     "match": {
      "by_method": {
-      "name_team_slot": 32,
+      "name_team_slot": 33,
       "nickname": 1,
       "unmatched": 1
      },
      "conflicts": [],
-     "matched": 33,
-     "teamed": 34,
-     "teamed_match_rate": 0.9705882352941176,
+     "matched": 34,
+     "teamed": 35,
+     "teamed_match_rate": 0.9714285714285714,
      "unmatched": [
       {
        "how": "unmatched",
@@ -80,31 +80,31 @@
       }
      ]
     },
-    "players": 34,
+    "players": 35,
     "unread_rows": 0,
     "unresolved_teams": {}
    },
-   "rows": 33,
-   "rows_used": 33,
+   "rows": 34,
+   "rows_used": 34,
    "status": "ok",
    "week": 17,
    "zero_filled": 0
   },
   "espn_k": {
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "group": "k",
    "kind": "projection",
    "label": "ESPN",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "merge": {
-    "added": 32,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 30,
+    "updated": 2
    },
    "no_projection": 16,
    "observed_after": "2026-12-29T18:32:50-05:00",
@@ -138,20 +138,20 @@
   },
   "espn_proj": {
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "kind": "projection",
    "label": "ESPN",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "merge": {
-    "added": 610,
-    "deleted": 0,
+    "added": 11,
+    "deleted": 15,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 427,
+    "updated": 168
    },
-   "no_projection": 679,
+   "no_projection": 683,
    "observed_after": "2026-12-29T18:32:50-05:00",
    "published_at": null,
    "report": {
@@ -164,16 +164,16 @@
     },
     "duplicates": 0,
     "imputed": {
-     "idp_def_td": 610,
-     "idp_qb_hit": 610,
-     "idp_safe": 610,
-     "idp_tkl_loss": 610
+     "idp_def_td": 606,
+     "idp_qb_hit": 606,
+     "idp_safe": 606,
+     "idp_tkl_loss": 606
     },
     "match": {
      "by_method": {
-      "name": 21,
+      "name": 20,
       "name_team": 18,
-      "name_team_slot": 748,
+      "name_team_slot": 749,
       "nickname": 1,
       "no_team": 251,
       "source_id": 501,
@@ -181,8 +181,8 @@
      },
      "conflicts": [],
      "matched": 1289,
-     "teamed": 1068,
-     "teamed_match_rate": 0.99812734082397,
+     "teamed": 1069,
+     "teamed_match_rate": 0.9981290926099158,
      "unmatched": [
       {
        "how": "unmatched",
@@ -202,30 +202,30 @@
     "players": 1542,
     "unresolved_teams": {},
     "why_incomplete": null,
-    "with_projection": 610
+    "with_projection": 606
    },
-   "rows": 610,
-   "rows_used": 610,
+   "rows": 606,
+   "rows_used": 606,
    "status": "ok",
    "week": 17,
    "zero_filled": 76
   },
   "fantasydata": {
-   "censored": 78,
+   "censored": 79,
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "kind": "rank",
    "label": "FantasyData",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "mapped": 300,
    "merge": {
-    "added": 300,
-    "deleted": 0,
+    "added": 44,
+    "deleted": 44,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 5,
+    "updated": 251
    },
    "no_projection": 0,
    "observed_after": "2026-12-29T18:32:50-05:00",
@@ -274,22 +274,22 @@
    "week": 17
   },
   "fantasydata_k": {
-   "censored": 2,
+   "censored": 1,
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "group": "k",
    "kind": "rank",
    "label": "FantasyData",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "mapped": 34,
    "merge": {
-    "added": 34,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 19,
+    "updated": 15
    },
    "no_projection": 0,
    "observed_after": "2026-12-29T18:32:50-05:00",
@@ -299,7 +299,7 @@
     "lists": {
      "K": {
       "depth": 34,
-      "dropped_unprojected": 6,
+      "dropped_unprojected": 5,
       "error": null,
       "players": 34,
       "status": "ok",
@@ -326,31 +326,31 @@
   "fp_def": {
    "censored": 0,
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "group": "def",
    "kind": "rank",
    "label": "FantasyPros",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "mapped": 32,
    "merge": {
-    "added": 32,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
     "unchanged": 0,
-    "updated": 0
+    "updated": 32
    },
    "no_projection": 0,
-   "observed_after": "2026-12-29T18:32:50-05:00",
-   "published_at": "2026-12-29T23:13:17+00:00",
+   "observed_after": "2026-12-31T20:57:54+00:00",
+   "published_at": "2026-12-31T20:57:54+00:00",
    "report": {
     "archive": false,
     "lists": {
      "DEF": {
       "depth": 32,
       "error": null,
-      "experts": 26,
+      "experts": 24,
       "players": 32,
       "status": "ok",
       "week": 17
@@ -375,18 +375,18 @@
   },
   "fp_dst": {
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "kind": "signal",
    "label": "FantasyPros D/ST",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "merge": {
-    "added": 32,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 8,
+    "updated": 24
    },
    "no_projection": 0,
    "rows": 32,
@@ -396,99 +396,100 @@
    "week": 17
   },
   "fp_ecr": {
-   "censored": 69,
+   "censored": 124,
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "kind": "rank",
    "label": "FantasyPros",
-   "last_success": "2026-12-29T18:32:50-05:00",
-   "mapped": 230,
+   "last_success": "2026-12-31T16:22:22-05:00",
+   "mapped": 427,
    "merge": {
-    "added": 230,
-    "deleted": 0,
+    "added": 198,
+    "deleted": 1,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
     "unchanged": 0,
-    "updated": 0
+    "updated": 229
    },
    "no_projection": 0,
-   "observed_after": "2026-12-29T18:32:50-05:00",
-   "published_at": "2026-12-29T23:07:17+00:00",
+   "observed_after": "2026-12-31T20:10:00+00:00",
+   "published_at": "2026-12-31T20:10:00+00:00",
    "report": {
     "archive": false,
     "lists": {
      "DB": {
-      "depth": 81,
+      "depth": 174,
       "error": null,
-      "experts": 5,
-      "players": 81,
+      "experts": 14,
+      "players": 174,
       "status": "ok",
       "week": 17
      },
      "DL": {
-      "depth": 83,
+      "depth": 166,
       "error": null,
-      "experts": 5,
-      "players": 83,
+      "experts": 14,
+      "players": 166,
       "status": "ok",
       "week": 17
      },
      "LB": {
-      "depth": 83,
+      "depth": 152,
       "error": null,
-      "experts": 5,
-      "players": 83,
+      "experts": 14,
+      "players": 152,
       "status": "ok",
       "week": 17
      }
     },
     "match": {
      "by_method": {
-      "name_team_slot": 41,
-      "source_id": 206
+      "name_team": 2,
+      "name_team_slot": 102,
+      "source_id": 388
      },
      "conflicts": [],
-     "matched": 247,
-     "teamed": 247,
+     "matched": 492,
+     "teamed": 492,
      "teamed_match_rate": 1.0,
      "unmatched": []
     },
     "unresolved_teams": {}
    },
-   "rows": 230,
-   "rows_used": 230,
+   "rows": 427,
+   "rows_used": 427,
    "status": "ok",
    "week": 17
   },
   "fp_k": {
    "censored": 1,
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "group": "k",
    "kind": "rank",
    "label": "FantasyPros",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "mapped": 34,
    "merge": {
-    "added": 34,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
     "unchanged": 0,
-    "updated": 0
+    "updated": 34
    },
    "no_projection": 0,
-   "observed_after": "2026-12-29T18:32:50-05:00",
-   "published_at": "2026-12-29T23:07:17+00:00",
+   "observed_after": "2026-12-31T20:57:54+00:00",
+   "published_at": "2026-12-31T20:57:54+00:00",
    "report": {
     "archive": false,
     "lists": {
      "K": {
       "depth": 34,
       "error": null,
-      "experts": 22,
+      "experts": 23,
       "players": 34,
       "status": "ok",
       "week": 17
@@ -513,36 +514,15 @@
    "week": 17
   },
   "rotoballer": {
-   "error": "no week-17 article in the feed's first 3 pages",
-   "expected_by": "2026-12-31T12:00:00-05:00",
-   "fetched_at": "2026-12-29T18:32:50-05:00",
-   "kind": "rank",
-   "label": "RotoBaller",
-   "last_success": null,
-   "no_projection": 0,
-   "pending": true,
-   "published_at": null,
-   "report": {
-    "archive": false,
-    "article": null
-   },
-   "rows": 0,
-   "rows_used": 0,
-   "stale": true,
-   "status": "not_yet_published",
-   "week": 17
-  },
-  "rotoballer_k": {
-   "censored": 2,
+   "censored": 52,
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
-   "group": "k",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "kind": "rank",
    "label": "RotoBaller",
-   "last_success": "2026-12-29T18:32:50-05:00",
-   "mapped": 32,
+   "last_success": "2026-12-31T16:22:22-05:00",
+   "mapped": 150,
    "merge": {
-    "added": 32,
+    "added": 150,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
@@ -551,8 +531,71 @@
     "updated": 0
    },
    "no_projection": 0,
-   "observed_after": "2026-12-29T18:32:50-05:00",
-   "published_at": "2026-12-29T06:35:12-05:00",
+   "observed_after": "2026-12-31T16:22:22-05:00",
+   "published_at": "2026-12-31T09:40:52-05:00",
+   "report": {
+    "archive": false,
+    "article": "https://www.rotoballer.com/week-17-idp-rankings-streamers-start-sit-fantasy-football-2026/2034767",
+    "dropped_after_kickoff": 0,
+    "lists": {
+     "DB": {
+      "depth": 50,
+      "error": null,
+      "players": 50,
+      "status": "ok"
+     },
+     "DL": {
+      "depth": 50,
+      "error": null,
+      "players": 50,
+      "status": "ok"
+     },
+     "LB": {
+      "depth": 50,
+      "error": null,
+      "players": 50,
+      "status": "ok"
+     }
+    },
+    "match": {
+     "by_method": {
+      "name_team_slot": 149,
+      "nickname": 1
+     },
+     "conflicts": [],
+     "matched": 150,
+     "teamed": 150,
+     "teamed_match_rate": 1.0,
+     "unmatched": []
+    },
+    "unresolved_teams": {}
+   },
+   "rows": 150,
+   "rows_used": 150,
+   "status": "ok",
+   "week": 17
+  },
+  "rotoballer_k": {
+   "censored": 2,
+   "error": null,
+   "fetched_at": "2026-12-31T16:22:22-05:00",
+   "group": "k",
+   "kind": "rank",
+   "label": "RotoBaller",
+   "last_success": "2026-12-31T16:22:22-05:00",
+   "mapped": 32,
+   "merge": {
+    "added": 0,
+    "deleted": 0,
+    "frozen": 0,
+    "late": 0,
+    "skipped_after_kickoff": 0,
+    "unchanged": 32,
+    "updated": 0
+   },
+   "no_projection": 0,
+   "observed_after": "2026-12-30T08:35:12-05:00",
+   "published_at": "2026-12-30T08:35:12-05:00",
    "report": {
     "archive": false,
     "article": "https://www.rotoballer.com/week-17-kicker-streamers-starters-and-rankings-2026-fantasy-tiers-rankings/2033147",
@@ -584,19 +627,19 @@
   },
   "sleeper_def": {
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "group": "def",
    "kind": "projection",
    "label": "Sleeper",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "merge": {
-    "added": 32,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
     "unchanged": 0,
-    "updated": 0
+    "updated": 32
    },
    "no_projection": 0,
    "observed_after": "2026-12-29T18:32:50-05:00",
@@ -610,19 +653,19 @@
   },
   "sleeper_k": {
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "group": "k",
    "kind": "projection",
    "label": "Sleeper",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "merge": {
-    "added": 32,
+    "added": 0,
     "deleted": 0,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 10,
+    "updated": 22
    },
    "no_projection": 121,
    "observed_after": "2026-12-29T18:32:50-05:00",
@@ -636,25 +679,25 @@
   },
   "sleeper_proj": {
    "error": null,
-   "fetched_at": "2026-12-29T18:32:50-05:00",
+   "fetched_at": "2026-12-31T16:22:22-05:00",
    "kind": "projection",
    "label": "Sleeper",
-   "last_success": "2026-12-29T18:32:50-05:00",
+   "last_success": "2026-12-31T16:22:22-05:00",
    "merge": {
-    "added": 769,
-    "deleted": 0,
+    "added": 14,
+    "deleted": 17,
     "frozen": 0,
     "late": 0,
     "skipped_after_kickoff": 0,
-    "unchanged": 0,
-    "updated": 0
+    "unchanged": 319,
+    "updated": 433
    },
-   "no_projection": 3586,
+   "no_projection": 3589,
    "observed_after": "2026-12-29T18:32:50-05:00",
    "published_at": null,
    "report": {},
-   "rows": 769,
-   "rows_used": 769,
+   "rows": 766,
+   "rows_used": 766,
    "status": "ok",
    "week": 17,
    "zero_filled": 0
@@ -679,16 +722,16 @@
    "lo": -0.88,
    "model": "poisson-bands-2026-11-21",
    "no_var": 1,
-   "players": 33
+   "players": 34
   },
   "lo": -0.8,
   "mean": {
-   "DB": 6.07,
-   "DL": 5.63,
-   "K": 4.99,
-   "LB": 6.21
+   "DB": 6.08,
+   "DL": 5.61,
+   "K": 4.97,
+   "LB": 6.2
   },
-  "players": 787
+  "players": 783
  },
  "warnings": [],
  "week": 17,
@@ -878,5 +921,5 @@
   },
   "week": 17
  },
- "window": "2026-w17-prewaiver"
+ "window": "2026-w17-thursday"
 }

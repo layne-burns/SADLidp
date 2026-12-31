@@ -1,6 +1,23 @@
 {
- "fetched_at": "2026-12-29T18:32:50-05:00",
+ "fetched_at": "2026-12-31T16:22:22-05:00",
  "leg": 17,
  "schema_version": 1,
- "transactions": []
+ "transactions": [
+  {
+   "adds": null,
+   "bid": null,
+   "created": 1798749857551,
+   "drops": {
+    "6011": 8
+   },
+   "leg": 17,
+   "roster_ids": [
+    8
+   ],
+   "status": "complete",
+   "status_updated": 1798749857551,
+   "transaction_id": "1444465232314384384",
+   "type": "free_agent"
+  }
+ ]
 }

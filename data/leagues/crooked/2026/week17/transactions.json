@@ -1,6 +1,61 @@
 {
- "fetched_at": "2026-12-29T18:32:50-05:00",
+ "fetched_at": "2026-12-31T16:22:22-05:00",
  "leg": 17,
  "schema_version": 1,
- "transactions": []
+ "transactions": [
+  {
+   "adds": {
+    "11603": 1
+   },
+   "bid": null,
+   "created": 1798639273514,
+   "drops": {
+    "TB": 1
+   },
+   "leg": 17,
+   "roster_ids": [
+    1
+   ],
+   "status": "complete",
+   "status_updated": 1798639273514,
+   "transaction_id": "1444001409241448448",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "7553": 1
+   },
+   "bid": null,
+   "created": 1798639295042,
+   "drops": {
+    "13421": 1
+   },
+   "leg": 17,
+   "roster_ids": [
+    1
+   ],
+   "status": "complete",
+   "status_updated": 1798639295042,
+   "transaction_id": "1444001499540643840",
+   "type": "free_agent"
+  },
+  {
+   "adds": {
+    "11593": 11
+   },
+   "bid": null,
+   "created": 1798673541489,
+   "drops": {
+    "12535": 11
+   },
+   "leg": 17,
+   "roster_ids": [
+    11
+   ],
+   "status": "complete",
+   "status_updated": 1798673541489,
+   "transaction_id": "1444145139546075136",
+   "type": "free_agent"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T18:32:50-05:00",
+ "fetched_at": "2026-12-31T16:22:22-05:00",
  "leg": 16,
  "schema_version": 1,
  "transactions": [
@@ -88,6 +88,22 @@
    "status_updated": 1798248646317,
    "transaction_id": "1442363000026574848",
    "type": "free_agent"
+  },
+  {
+   "adds": {
+    "11760": 8
+   },
+   "bid": 0,
+   "created": 1798339065624,
+   "drops": null,
+   "leg": 16,
+   "roster_ids": [
+    8
+   ],
+   "status": "complete",
+   "status_updated": 1798618590542,
+   "transaction_id": "1442742246091812864",
+   "type": "waiver"
   }
  ]
 }
